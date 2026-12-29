@@ -1,0 +1,4 @@
+level,frames,median_features,median_cells,over100,attempts,matches,geometry,parallax,accepted
+0p8,511,278,11,486,247,234,13,0,0
+0p8,740,372.0,11.0,715,363,347,13,3,0
+0p9,511,347,11,500,261,235,24,1,1

@@ -1,7 +1,7 @@
 """Re-extract unmodified supporting frames from the official ETH3D mono ZIPs."""
 import hashlib,sys,zipfile,csv
 from pathlib import Path
-selection={'plant_scene_1':[0,190,380,455,508,509,510,544,590,739],'ceiling_2':[1282,1350,1414],'sofa_shake':[100,250,400]}
+selection={'plant_scene_1':[0,190,380,455,508,509,510,544,590,739],'ceiling_2':[1282,1350,1414],'sofa_shake':[100,250,400],'camera_shake_3':[55,138,230]}
 records=[]
 for seq,indices in selection.items():
  with zipfile.ZipFile(Path(sys.argv[1])/(seq+'.zip')) as z:

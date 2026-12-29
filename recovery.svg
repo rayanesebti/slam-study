@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img"><title>ORB-SLAM3 tracking state before, during and after software attenuation</title><rect width="100%" height="100%" fill="#faf9f6"/>
+<text x="40" y="55" font-family="Georgia, serif" font-size="34" fill="#20201f" text-anchor="start" font-weight="700">What happened when brightness returned?</text>
+<text x="40" y="94" font-family="Arial, sans-serif" font-size="20" fill="#555450" text-anchor="start" font-weight="400">plant_scene_1   /   ORB-SLAM3   /   All five repeats</text>
+<rect x="615.5240675278337" y="165" width="245.79602894050015" height="8" fill="#a54220"/>
+<text x="738.4220819980839" y="151" font-family="Arial, sans-serif" font-size="19" fill="#a54220" text-anchor="middle" font-weight="700">RGB × 0.60   ·   14–20 s</text>
+<rect x="42.0" y="183" width="390.6386732300373" height="65" fill="#d4d1c9"/>
+<text x="238.31933661501864" y="223" font-family="Arial, sans-serif" font-size="22" fill="#20201f" text-anchor="middle" font-weight="700">Initializing</text>
+<rect x="434.6386732300373" y="183" width="209.42145429317122" height="65" fill="#20201f"/>
+<text x="540.349400376623" y="223" font-family="Arial, sans-serif" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">Tracking</text>
+<rect x="646.0601275232085" y="183" width="509.9398724767915" height="65" fill="#a54220"/>
+<text x="902.0300637616042" y="223" font-family="Arial, sans-serif" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">No confirmed recovery</text>
+<rect x="41.0" y="250" width="1" height="10" fill="#20201f"/>
+<text x="42.0" y="283" font-family="Arial, sans-serif" font-size="18" fill="#555450" text-anchor="start" font-weight="400">0 s</text>
+<rect x="433.6386732300373" y="250" width="1" height="10" fill="#20201f"/>
+<text x="434.6386732300373" y="283" font-family="Arial, sans-serif" font-size="18" fill="#555450" text-anchor="middle" font-weight="400">9.58</text>
+<rect x="645.0601275232085" y="250" width="1" height="10" fill="#20201f"/>
+<text x="646.0601275232085" y="283" font-family="Arial, sans-serif" font-size="18" fill="#555450" text-anchor="middle" font-weight="400">14.75</text>
+<rect x="860.3200964683339" y="250" width="1" height="10" fill="#20201f"/>
+<text x="861.3200964683339" y="283" font-family="Arial, sans-serif" font-size="18" fill="#555450" text-anchor="middle" font-weight="400">20</text>
+<rect x="1157.0" y="250" width="1" height="10" fill="#20201f"/>
+<text x="1158.0" y="283" font-family="Arial, sans-serif" font-size="18" fill="#555450" text-anchor="end" font-weight="400">27.24 s</text>
+<text x="42" y="342" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="start" font-weight="700">Loss began 0.75 s after dimming. All 197 frames after restoration remained in initialization.</text>
+<text x="42" y="376" font-family="Arial, sans-serif" font-size="19" fill="#555450" text-anchor="start" font-weight="400">Later recovery is unknown because the recording ends at 27.24 s.</text>
+</svg>

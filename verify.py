@@ -2,6 +2,18 @@
 from analysis import *
 import math,re
 def check():
+ assert stability=={'stable_label_and_timing':168,'stable_label_timing_sensitive':25,'label_sensitive':140}
+ assert [list(a[m] for m in models) for a in controls]==[[5,1,'no submap'],[8,1,'no submap'],[16,1,7]]
+ assert [round(a['span_m']*100,2) for a in controls]==[0,3.23,51.67]
+ assert rotation['inliers'][1]==554 and round(max(rotation['angles_deg']),3)==1.119 and np.linalg.norm(rotation['translation_t21'])>0
+ assert [round(a['MASt_fraction'],3) for a in learned]==[.556,.568]
+ assert all(a['MASt_calls']==739 for a in learned)
+ assert [[round(a[k],1) for k in ['registered_cm','optimized_cm']] for a in learned]==[[13.6,5.2],[13.5,4.7]]
+ assert sorted((a['matched_run'],a['recently_lost'],round(a['rmse_cm'],2)) for a in blur)==[(84,0,.18),(163,164,6.78),(163,164,26.5)]
+ assert all(v in (D/'ORIENTATION_AUDIT.md').read_text(encoding='utf8') for v in ('0.01059 m','178.249°','1.371°','11.133–11.686 s'))
+ assert all(sum(a['kind']=='baseline' and a['cohort'] not in ['held-out-natural','development','targeted-synthetic'] and a['model']==m for a in runs)==37 for m in models)
+ assert all(sum(r['sequence']==s and r['model']==m and r['F03']==1 for r in labels)==5 for s,m in [('camera_shake_3',models[1]),('kidnap_1',models[0])])
+ print('Reconciled 120 natural runs and 33 original evidence and source files. Checked supplemental diagnostics and synthetic controls.')
  assert len(natural)==8 and sum(cohorts['diagnostic',m] for m in models)==27
  assert sum(cohorts['baseline',m] for m in models)==247
  assert all(cohorts['diagnostic',m]==9 for m in models)

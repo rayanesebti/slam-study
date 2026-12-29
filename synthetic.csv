@@ -1,0 +1,4 @@
+control,span_m,median_deg,ORB-SLAM3,MASt3R-SLAM,VGGT-SLAM
+rotation,0.0,0.0,5,1,no submap
+low,0.032294021468639,0.02234461676613186,8,1,no submap
+translation_control,0.516704343498225,0.3556907469410431,16,1,7

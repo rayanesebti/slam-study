@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img"><title>Failure labels on the eight repeated ETH3D recordings</title><rect width="100%" height="100%" fill="#faf9f6"/>
+<text x="40" y="54" font-family="Georgia, serif" font-size="34" fill="#20201f" text-anchor="start" font-weight="700">When do the same failures recur?</text>
+<text x="40" y="90" font-family="Arial, sans-serif" font-size="21" fill="#555450" text-anchor="start" font-weight="400">Each cell counts runs with evidence out of five attempts on the same recording.</text>
+<text x="540" y="144" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">Loss without recovery</text>
+<text x="930" y="144" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">Sustained pose error</text>
+<rect x="399" y="158" width="282" height="2" fill="#20201f"/>
+<rect x="714" y="158" width="430" height="2" fill="#20201f"/>
+<text x="40" y="192" font-family="Arial, sans-serif" font-size="18" fill="#555450" text-anchor="start" font-weight="700">Recording</text>
+<text x="468" y="192" font-family="Arial, sans-serif" font-size="16" fill="#555450" text-anchor="middle" font-weight="700">ORB-SLAM3</text>
+<text x="40" y="233" font-family="Arial, sans-serif" font-size="20" fill="#20201f" text-anchor="start" font-weight="400">camera_shake_3</text>
+<rect x="399" y="207" width="138" height="37" fill="#762609"/>
+<text x="468" y="233" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="40" y="275" font-family="Arial, sans-serif" font-size="20" fill="#20201f" text-anchor="start" font-weight="400">ceiling_2</text>
+<rect x="399" y="249" width="138" height="37" fill="#762609"/>
+<text x="468" y="275" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="40" y="317" font-family="Arial, sans-serif" font-size="20" fill="#20201f" text-anchor="start" font-weight="400">einstein_flashlight</text>
+<rect x="399" y="291" width="138" height="37" fill="#762609"/>
+<text x="468" y="317" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="40" y="359" font-family="Arial, sans-serif" font-size="20" fill="#20201f" text-anchor="start" font-weight="400">einstein_global_light_changes_2</text>
+<rect x="399" y="333" width="138" height="37" fill="#ebe9e4"/>
+<text x="468" y="359" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<text x="40" y="401" font-family="Arial, sans-serif" font-size="20" fill="#20201f" text-anchor="start" font-weight="400">kidnap_1</text>
+<rect x="399" y="375" width="138" height="37" fill="#ebe9e4"/>
+<text x="468" y="401" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<text x="40" y="443" font-family="Arial, sans-serif" font-size="20" fill="#20201f" text-anchor="start" font-weight="400">planar_2</text>
+<rect x="399" y="417" width="138" height="37" fill="#f7d5bc"/>
+<text x="468" y="443" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">1</text>
+<text x="40" y="485" font-family="Arial, sans-serif" font-size="20" fill="#20201f" text-anchor="start" font-weight="400">plant_scene_1</text>
+<rect x="399" y="459" width="138" height="37" fill="#eab18c"/>
+<text x="468" y="485" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">2</text>
+<text x="40" y="527" font-family="Arial, sans-serif" font-size="20" fill="#20201f" text-anchor="start" font-weight="400">sofa_shake</text>
+<rect x="399" y="501" width="138" height="37" fill="#ebe9e4"/>
+<text x="468" y="527" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<text x="612" y="192" font-family="Arial, sans-serif" font-size="16" fill="#555450" text-anchor="middle" font-weight="700">MASt3R-SLAM</text>
+<rect x="543" y="207" width="138" height="37" fill="#ebe9e4"/>
+<text x="612" y="233" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="543" y="249" width="138" height="37" fill="#ebe9e4"/>
+<text x="612" y="275" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="543" y="291" width="138" height="37" fill="#762609"/>
+<text x="612" y="317" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="543" y="333" width="138" height="37" fill="#ebe9e4"/>
+<text x="612" y="359" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="543" y="375" width="138" height="37" fill="#762609"/>
+<text x="612" y="401" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="543" y="417" width="138" height="37" fill="#ebe9e4"/>
+<text x="612" y="443" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="543" y="459" width="138" height="37" fill="#ebe9e4"/>
+<text x="612" y="485" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="543" y="501" width="138" height="37" fill="#ebe9e4"/>
+<text x="612" y="527" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<text x="783" y="192" font-family="Arial, sans-serif" font-size="16" fill="#555450" text-anchor="middle" font-weight="700">ORB-SLAM3</text>
+<rect x="714" y="207" width="138" height="37" fill="#22221f"/>
+<text x="783" y="233" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="714" y="249" width="138" height="37" fill="#22221f"/>
+<text x="783" y="275" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="714" y="291" width="138" height="37" fill="#22221f"/>
+<text x="783" y="317" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="714" y="333" width="138" height="37" fill="#ebe9e4"/>
+<text x="783" y="359" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="714" y="375" width="138" height="37" fill="#777773"/>
+<text x="783" y="401" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<rect x="714" y="417" width="138" height="37" fill="#22221f"/>
+<text x="783" y="443" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="714" y="459" width="138" height="37" fill="#ebe9e4"/>
+<text x="783" y="485" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="714" y="501" width="138" height="37" fill="#ebe9e4"/>
+<text x="783" y="527" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<text x="929" y="192" font-family="Arial, sans-serif" font-size="16" fill="#555450" text-anchor="middle" font-weight="700">MASt3R-SLAM</text>
+<rect x="860" y="207" width="138" height="37" fill="#ebe9e4"/>
+<text x="929" y="233" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="860" y="249" width="138" height="37" fill="#22221f"/>
+<text x="929" y="275" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="860" y="291" width="138" height="37" fill="#22221f"/>
+<text x="929" y="317" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="860" y="333" width="138" height="37" fill="#ebe9e4"/>
+<text x="929" y="359" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="860" y="375" width="138" height="37" fill="#ebe9e4"/>
+<text x="929" y="401" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="860" y="417" width="138" height="37" fill="#ebe9e4"/>
+<text x="929" y="443" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="860" y="459" width="138" height="37" fill="#ebe9e4"/>
+<text x="929" y="485" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="860" y="501" width="138" height="37" fill="#ebe9e4"/>
+<text x="929" y="527" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<text x="1075" y="192" font-family="Arial, sans-serif" font-size="16" fill="#555450" text-anchor="middle" font-weight="700">VGGT-SLAM</text>
+<rect x="1006" y="207" width="138" height="37" fill="#22221f"/>
+<text x="1075" y="233" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="1006" y="249" width="138" height="37" fill="#22221f"/>
+<text x="1075" y="275" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="1006" y="291" width="138" height="37" fill="#22221f"/>
+<text x="1075" y="317" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="1006" y="333" width="138" height="37" fill="#ebe9e4"/>
+<text x="1075" y="359" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="1006" y="375" width="138" height="37" fill="#22221f"/>
+<text x="1075" y="401" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="1006" y="417" width="138" height="37" fill="#22221f"/>
+<text x="1075" y="443" font-family="Arial, sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<rect x="1006" y="459" width="138" height="37" fill="#ebe9e4"/>
+<text x="1075" y="485" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<rect x="1006" y="501" width="138" height="37" fill="#ebe9e4"/>
+<text x="1075" y="527" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
+<text x="40" y="576" font-family="Arial, sans-serif" font-size="18" fill="#555450" text-anchor="start" font-weight="400">Zero includes unsupported intervals. VGGT-SLAM provides no comparable tracker state for the recovery test.</text>
+</svg>

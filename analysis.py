@@ -147,3 +147,42 @@ perturbations=[]
 for s in [plant,plant+'_brightness_0p9',plant+'_brightness_0p8',plant+'_brightness_0p4',plant+'_directional_blur_13',plant+'_temporal_4','planar_2_brightness_0p4','planar_2_temporal_4']:
  perturbations.append(dict(sequence=s,**{m:counts(s,m) for m in models}))
 save('interventions',perturbations)
+
+# Independent reconciliation with each saved natural-run summary.
+summaries=read('run_summaries')
+assert len(summaries)==120
+stability=Counter()
+for a in summaries:
+ rec,=[q for q in labels if (q['sequence'],q['model'],q['attempt'])==(a['sequence'],a['model'],a['seed'])]
+ assert int(rec['matched'])==a['coverage']['exported_gt_evaluable_inputs']
+ assert {k for k in tags if rec[k]==1}=={k for k,v in a['labels'].items() if v}
+ if a['seed']==0:stability.update(a['sensitivity_stability'])
+assert len({(a['sequence'],a['model'],a['seed']) for a in summaries})==120
+save('sensitivity',[dict(classification=k,records=v) for k,v in sorted(stability.items())])
+save('cohort_counts',[dict(cohort=k,**{m:sum(v['cohort']==k and v['model']==m for v in runs) for m in models}) for k in sorted({v['cohort'] for v in runs})])
+controls=[]
+for keyname,v in read('SYNTHETIC_GT_CHECK').items():
+ seq='targeted_planar_'+keyname
+ data={t['model']:t['coverage']['exported_gt_evaluable_inputs'] for t in read('SYNTHETIC_RESULTS')['results'] if t['sequence']==seq}
+ assert all(counts(seq,m)==([data[m]] if m in data else []) for m in models)
+ controls.append(dict(control=keyname,span_m=v['span_m'],median_deg=v['adjacent_parallax_median_deg'],**{m:data.get(m,'no submap') for m in models}))
+controls.sort(key=lambda a:a['span_m'])
+save('synthetic',controls)
+rotation=next(v['full']['accepted'][0] for k,v in read('ORB_SYNTHETIC_CHECKRT')['trials'].items() if 'planar_rotation' in k)
+learned=[]
+for l in levels:
+ a=read('MAST_OBSERVER_plant_scene_1_brightness_'+l)
+ last=read('VGGT_STAGES_plant_scene_1_brightness_'+l)['submaps'][-1]
+ learned.append(dict(level=l,MASt_calls=a['tracking_calls']['usable'],MASt_fraction=a['native_match_fraction']['median'],VGGT_submap=last['submap'],**{k+'_cm':100*last['metrics'][k]['fixed_final_fit']['translation_m']['rmse'] for k in ['registered','optimized']}))
+save('learned_diagnostics',learned)
+blur=[]
+for r in json.loads(Path('upstream/gpu_mission/CONTROLLED_COMPARISONS.json').read_text(encoding='utf8')):
+ if r['sequence'].startswith('planar_2_directional'):
+  a=r['models'][models[0]]
+  for k,v in a['estimates'].items():blur.append(dict(sequence=r['sequence'],matched_run=a['coverage']['exported_gt_evaluable_inputs'],recently_lost=a['coverage']['tracker_states'].get('recently_lost',0),map=k,rmse_cm=v['global_ape_m']['rmse']*100))
+save('planar_blur',blur)
+# Check the traced files directly against the original Git blob identifiers.
+with open('source_map.tsv',encoding='utf8') as f:
+ for row in csv.DictReader(f,delimiter='\t'):
+  b=Path(row['companion_path']).read_bytes()
+  assert hashlib.sha1(('blob %d\0'%len(b)).encode()+b).hexdigest()==row['git_blob'],row

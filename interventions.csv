@@ -1,0 +1,9 @@
+sequence,ORB-SLAM3,MASt3R-SLAM,VGGT-SLAM
+plant_scene_1,"[92, 94, 99, 101, 102]","[15, 15, 15, 15, 15]","[39, 39, 39, 39, 39]"
+plant_scene_1_brightness_0p9,"[66, 67, 70, 71, 76]","[14, 14, 14, 14, 14]","[38, 38, 38, 38, 38]"
+plant_scene_1_brightness_0p8,"[0, 0, 0, 0, 0]","[14, 14, 14, 14, 14]","[37, 37, 37, 37, 37]"
+plant_scene_1_brightness_0p4,[0],[13],[36]
+plant_scene_1_directional_blur_13,[0],[15],[42]
+plant_scene_1_temporal_4,[0],[14],[31]
+planar_2_brightness_0p4,[101],[13],[49]
+planar_2_temporal_4,[69],[13],[42]
