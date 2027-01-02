@@ -10,10 +10,11 @@ def check():
  assert all(a['MASt_calls']==739 for a in learned)
  assert [[round(a[k],1) for k in ['registered_cm','optimized_cm']] for a in learned]==[[13.6,5.2],[13.5,4.7]]
  assert sorted((a['matched_run'],a['recently_lost'],round(a['rmse_cm'],2)) for a in blur)==[(84,0,.18),(163,164,6.78),(163,164,26.5)]
- assert all(v in (D/'ORIENTATION_AUDIT.md').read_text(encoding='utf8') for v in ('0.01059 m','178.249°','1.371°','11.133–11.686 s'))
+ cam=next(r for r in csvread('accuracy') if r['id']=='1' and r['view']=='global')
+ assert int(cam['n'])==11 and round(float(cam['position_m'])*100,2)==1.06 and round(float(cam['rotation_deg']),2)==178.25
  assert all(sum(a['kind']=='baseline' and a['cohort'] not in ['held-out-natural','development','targeted-synthetic'] and a['model']==m for a in runs)==37 for m in models)
  assert all(sum(r['sequence']==s and r['model']==m and r['F03']==1 for r in labels)==5 for s,m in [('camera_shake_3',models[1]),('kidnap_1',models[0])])
- print('Reconciled 120 natural runs and 33 original evidence and source files. Checked supplemental diagnostics and synthetic controls.')
+ print('Reconciled 120 repeated trials against the per-run observations. Checked supplemental diagnostics and synthetic controls.')
  assert len(natural)==8 and sum(cohorts['diagnostic',m] for m in models)==27
  assert sum(cohorts['baseline',m] for m in models)==247
  assert all(cohorts['diagnostic',m]==9 for m in models)
@@ -48,7 +49,7 @@ def check():
  vg=next(r for r in read('gpu_mission_agreement') if r['model']==models[2] and r['sequence']=='ceiling_2')
  assert vg['same_export_keys'] and vg['max_native_center_delta']==vg['max_orientation_delta_deg']==0 and vg['baseline_exports']==229
  assert [int(a) for s,a,b in support]==[1,3,0,1,2,0,0,0] and all(int(b)==0 for s,a,b in support)
- assert len(labels)==len(set(r['trial'] for r in labels))==120 and len(patterns)==24
+ assert len(labels)==len(set(r['id'] for r in labels))==120 and len(patterns)==24
  assert [[total(m,k) for k in ['F01','F02','F03','F04','F06','F13']] for m in models]==[[5,30,19,18,10,23],[0,0,5,10,5,10],['NA']*4+[10,25]]
  assert {r['sequence'] for r in natural if all(p['F13']==5 for p in patterns if p['sequence']==r['sequence'])}=={'ceiling_2','einstein_flashlight'}
  assert [r['F04'] for r in patterns if r['sequence'] in ['camera_shake_3','kidnap_1']]==[5,0,'NA',0,5,'NA']

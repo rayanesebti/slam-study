@@ -98,7 +98,11 @@ summary=dict(cohorts={str(k):v for k,v in cohorts.items()},paired_pass= {str(k):
 if __name__=='__main__':print('Verified',len(runs),'runs,',len(all_attempts),'matching attempts,',len(paired),'common adjacent pairs and',len(stages),'submaps.')
 # Additional evidence rows reproduce secondary statements from the supplied summary level.
 import re
-support=re.findall(r'^- (\w+) has 3 evaluated models, (\d+) exact three-way matched poses and (\d+) ticks', (D/'MORNING_REPORT.md').read_text(encoding='utf8'),re.M)
+grid=csvread('grid')
+overlap=csvread('overlap')
+assert len(overlap)==40 and sum(int(x['common'])>0 for x in overlap)==21 and max(int(x['common']) for x in overlap)==3
+assert [sum(int(x['common'])>0 for x in grid if float(x['cap'])==cap and float(x['phase'])==phase) for phase in [0,.05] for cap in [.25,.5,1]]==[0,15,22]*2
+support=[(x['seq'],x['common'],next(g['common'] for g in grid if g['sequence']==x['seq'] and g['attempt']=='0' and g['cap']=='0.25' and g['phase']=='0.0')) for x in overlap if x['repeat']=='0']
 assert len(support)==8
 save('seed_zero_overlap',[dict(sequence=s,exact=int(a),grid=int(b)) for s,a,b in support])
 save('late_recovery',[dict(model=m,attempt=a['attempt'],first_tracking_s=a['first_tracking_s'],post_supported=a['phases']['post']['supported_geometry'],post_states=a['phases']['post']['tracker_states'],matched=a['matched']) for m in models for a in recovery[m]])
@@ -115,7 +119,7 @@ for rec in natural:
   for a in g['attempts']:
    tr,=[t for t in runs if t['model']==m and t['sequence']==s and t['cohort']=='held-out-natural' and int(t['requested_seed'])==a['seed']]
    flags={k:'NA' if k in tags[:4] and a['operational_states'] is None else int(a['labels'].get(k,0)>0) for k in tags}
-   row.append(dict(sequence=s,model=m,attempt=a['seed'],trial=tr['trial'],matched=tr['gt_matched'],**flags))
+   row.append(dict(sequence=s,model=m,attempt=a['seed'],id=runs.index(tr),matched=tr['gt_matched'],**flags))
   labels+=row
   patterns.append(dict(sequence=s,model=m,**{k:sum(v[k] for v in row) if row[0][k]!='NA' else 'NA' for k in tags}))
 save('run_labels',labels);save('patterns',patterns)
@@ -186,3 +190,6 @@ with open('source_map.tsv',encoding='utf8') as f:
  for row in csv.DictReader(f,delimiter='\t'):
   b=Path(row['companion_path']).read_bytes()
   assert hashlib.sha1(('blob %d\0'%len(b)).encode()+b).hexdigest()==row['git_blob'],row
+
+from checks import summarize
+summarize(csvread,save,models,labels,contrasts)

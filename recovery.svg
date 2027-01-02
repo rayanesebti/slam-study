@@ -20,5 +20,5 @@
 <rect x="1157.0" y="250" width="1" height="10" fill="#20201f"/>
 <text x="1158.0" y="283" font-family="Arial, sans-serif" font-size="18" fill="#555450" text-anchor="end" font-weight="400">27.24 s</text>
 <text x="42" y="342" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="start" font-weight="700">Loss began 0.75 s after dimming. All 197 frames after restoration remained in initialization.</text>
-<text x="42" y="376" font-family="Arial, sans-serif" font-size="19" fill="#555450" text-anchor="start" font-weight="400">Later recovery is unknown because the recording ends at 27.24 s.</text>
+<text x="42" y="376" font-family="Arial, sans-serif" font-size="19" fill="#555450" text-anchor="start" font-weight="400">Four of five unchanged runs also lost tracking near 15 s. All four resumed tracking by 17.26 s.</text>
 </svg>

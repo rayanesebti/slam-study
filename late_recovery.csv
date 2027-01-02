@@ -1,0 +1,16 @@
+model,attempt,first_tracking_s,post_supported,post_states,matched
+ORB-SLAM3,1,9.584496020999723,0,{'initializing': 197},22
+ORB-SLAM3,2,9.584496020999723,0,{'initializing': 197},29
+ORB-SLAM3,3,9.584496020999723,0,{'initializing': 197},30
+ORB-SLAM3,4,9.584496020999723,0,{'initializing': 197},26
+ORB-SLAM3,5,9.584496020999723,0,{'initializing': 197},26
+MASt3R-SLAM,1,0.0,4,{'tracking': 197},14
+MASt3R-SLAM,2,0.0,4,{'tracking': 197},14
+MASt3R-SLAM,3,0.0,4,{'tracking': 197},14
+MASt3R-SLAM,4,0.0,4,{'tracking': 197},14
+MASt3R-SLAM,5,0.0,4,{'tracking': 197},14
+VGGT-SLAM,1,,12,,39
+VGGT-SLAM,2,,12,,39
+VGGT-SLAM,3,,12,,39
+VGGT-SLAM,4,,12,,39
+VGGT-SLAM,5,,12,,39

@@ -1,0 +1,4 @@
+sequence,matched_run,recently_lost,map,rmse_cm
+planar_2_directional_blur_25,163,164,map_0,26.504082607720047
+planar_2_directional_blur_25,163,164,map_1,6.782667846400886
+planar_2_directional_blur_5,84,0,map_0,0.17827809069382233

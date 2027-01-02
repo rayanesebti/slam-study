@@ -1,0 +1,275 @@
+id,kind,cohort,model,sequence,requested_seed,profile,inputs,gt_matched,exports,gt,maps,tracking,start,end,n,labels
+0,baseline,development,MASt3R-SLAM,camera_shake_1,0,0803a2deece3,318,43,43,318,1,0.9748427672955975,0.0,11.685655354999653,2,F06
+1,baseline,development,ORB-SLAM3,camera_shake_1,0,0803a2deece3,318,11,11,318,1,0.04716981132075472,11.169569491999937,11.685655354999653,2,F02 F13
+2,baseline,development,VGGT-SLAM,camera_shake_1,0,0803a2deece3,318,133,133,318,1,,,11.685655354999653,6,F06 F11
+3,baseline,development,MASt3R-SLAM,ceiling_1,0,0803a2deece3,1595,57,82,1129,1,1.0,0.0,58.83405661600045,17,F09 F10 F13
+4,baseline,development,ORB-SLAM3,ceiling_1,0,0803a2deece3,1595,301,382,1129,3,0.6037617554858934,0.11059021899927757,58.83405661600045,50,F03 F04 F05 F08 F09 F10 F11 F13
+5,baseline,development,VGGT-SLAM,ceiling_1,0,0803a2deece3,1595,149,200,1129,1,,,58.83405661600045,69,F06 F07 F08 F09 F10 F11 F13
+6,baseline,development,MASt3R-SLAM,desk_3,0,0803a2deece3,2061,129,138,1933,1,1.0,0.0,76.08532261899973,4,F13
+7,baseline,development,ORB-SLAM3,desk_3,0,0803a2deece3,2061,568,621,1933,2,0.8874332848131975,1.1427545550000104,76.08532261899973,6,F03 F06 F09
+8,baseline,development,VGGT-SLAM,desk_3,0,0803a2deece3,2061,272,293,1933,1,,,76.08532261899973,11,F06 F08 F09 F13
+9,baseline,held-out-natural,MASt3R-SLAM,camera_shake_3,0,0803a2deece3,285,51,51,285,1,0.9614035087719298,0.0,10.727210283000204,2,F03
+10,baseline,held-out-natural,ORB-SLAM3,camera_shake_3,0,0803a2deece3,285,17,17,285,1,0.08771929824561403,9.436995983000088,10.727210283000204,4,F02 F04 F13
+11,baseline,held-out-natural,VGGT-SLAM,camera_shake_3,0,0803a2deece3,285,110,110,285,1,,,10.727210283000204,10,F06 F07 F10 F11 F13
+12,baseline,held-out-natural,MASt3R-SLAM,camera_shake_3,1,0803a2deece3,285,51,51,285,1,0.9578947368421052,0.0,10.727210283000204,2,F03
+13,baseline,held-out-natural,ORB-SLAM3,camera_shake_3,1,0803a2deece3,285,20,20,285,1,0.08771929824561403,9.436995983000088,10.727210283000204,4,F02 F04 F13
+14,baseline,held-out-natural,VGGT-SLAM,camera_shake_3,1,0803a2deece3,285,110,110,285,1,,,10.727210283000204,10,F06 F07 F10 F11 F13
+15,baseline,held-out-natural,MASt3R-SLAM,camera_shake_3,2,0803a2deece3,285,51,51,285,1,0.9578947368421052,0.0,10.727210283000204,2,F03
+16,baseline,held-out-natural,ORB-SLAM3,camera_shake_3,2,0803a2deece3,285,17,17,285,1,0.08771929824561403,9.436995983000088,10.727210283000204,4,F02 F04 F13
+17,baseline,held-out-natural,VGGT-SLAM,camera_shake_3,2,0803a2deece3,285,110,110,285,1,,,10.727210283000204,10,F06 F07 F10 F11 F13
+18,baseline,held-out-natural,MASt3R-SLAM,camera_shake_3,3,0803a2deece3,285,51,51,285,1,0.9614035087719298,0.0,10.727210283000204,2,F03
+19,baseline,held-out-natural,ORB-SLAM3,camera_shake_3,3,0803a2deece3,285,17,17,285,1,0.08771929824561403,9.436995983000088,10.727210283000204,4,F02 F04 F13
+20,baseline,held-out-natural,VGGT-SLAM,camera_shake_3,3,0803a2deece3,285,110,110,285,1,,,10.727210283000204,10,F06 F07 F10 F11 F13
+21,baseline,held-out-natural,MASt3R-SLAM,camera_shake_3,4,0803a2deece3,285,51,51,285,1,0.9578947368421052,0.0,10.727210283000204,2,F03
+22,baseline,held-out-natural,ORB-SLAM3,camera_shake_3,4,0803a2deece3,285,17,17,285,1,0.08771929824561403,9.436995983000088,10.727210283000204,4,F02 F04 F13
+23,baseline,held-out-natural,VGGT-SLAM,camera_shake_3,4,0803a2deece3,285,110,110,285,1,,,10.727210283000204,10,F06 F07 F10 F11 F13
+24,baseline,held-out-natural,MASt3R-SLAM,ceiling_2,0,0803a2deece3,1535,78,78,1532,1,0.993485342019544,0.0,56.54852342599952,14,F06 F09 F10 F13
+25,baseline,held-out-natural,ORB-SLAM3,ceiling_2,0,0803a2deece3,1535,198,199,1532,1,0.43127035830618893,4.239296197998556,56.54852342599952,34,F02 F04 F06 F08 F09 F10 F13
+26,baseline,held-out-natural,VGGT-SLAM,ceiling_2,0,0803a2deece3,1535,229,229,1532,1,,,56.54852342599952,96,F06 F07 F08 F09 F10 F11 F13
+27,baseline,held-out-natural,MASt3R-SLAM,ceiling_2,1,0803a2deece3,1535,82,82,1532,1,0.9941368078175896,0.0,56.54852342599952,13,F06 F09 F10 F13
+28,baseline,held-out-natural,ORB-SLAM3,ceiling_2,1,0803a2deece3,1535,214,215,1532,1,0.43127035830618893,4.239296197998556,56.54852342599952,37,F02 F04 F06 F07 F08 F09 F10 F11 F13
+29,baseline,held-out-natural,VGGT-SLAM,ceiling_2,1,0803a2deece3,1535,229,229,1532,1,,,56.54852342599952,96,F06 F07 F08 F09 F10 F11 F13
+30,baseline,held-out-natural,MASt3R-SLAM,ceiling_2,2,0803a2deece3,1535,82,82,1532,1,0.9941368078175896,0.0,56.54852342599952,13,F06 F09 F10 F13
+31,baseline,held-out-natural,ORB-SLAM3,ceiling_2,2,0803a2deece3,1535,212,212,1532,1,0.4293159609120521,4.239296197998556,56.54852342599952,41,F02 F04 F05 F06 F07 F08 F09 F10 F11 F13
+32,baseline,held-out-natural,VGGT-SLAM,ceiling_2,2,0803a2deece3,1535,229,229,1532,1,,,56.54852342599952,96,F06 F07 F08 F09 F10 F11 F13
+33,baseline,held-out-natural,MASt3R-SLAM,ceiling_2,3,0803a2deece3,1535,82,82,1532,1,0.9941368078175896,0.0,56.54852342599952,13,F06 F09 F10 F13
+34,baseline,held-out-natural,ORB-SLAM3,ceiling_2,3,0803a2deece3,1535,216,217,1532,1,0.43127035830618893,4.239296197998556,56.54852342599952,37,F02 F04 F06 F07 F08 F09 F10 F13
+35,baseline,held-out-natural,VGGT-SLAM,ceiling_2,3,0803a2deece3,1535,229,229,1532,1,,,56.54852342599952,96,F06 F07 F08 F09 F10 F11 F13
+36,baseline,held-out-natural,MASt3R-SLAM,ceiling_2,4,0803a2deece3,1535,82,82,1532,1,0.9941368078175896,0.0,56.54852342599952,13,F06 F09 F10 F13
+37,baseline,held-out-natural,ORB-SLAM3,ceiling_2,4,0803a2deece3,1535,141,141,1532,1,0.43127035830618893,4.239296197998556,56.54852342599952,12,F02 F04 F06 F08 F09 F10 F11 F13
+38,baseline,held-out-natural,VGGT-SLAM,ceiling_2,4,0803a2deece3,1535,229,229,1532,1,,,56.54852342599952,96,F06 F07 F08 F09 F10 F11 F13
+39,baseline,held-out-natural,MASt3R-SLAM,einstein_flashlight,0,0803a2deece3,1851,15,15,1766,1,0.04213938411669368,0.0,68.34475851100069,5,F04 F07 F13
+40,baseline,held-out-natural,ORB-SLAM3,einstein_flashlight,0,0803a2deece3,1851,38,39,1766,2,0.15883306320907617,12.422968626000511,68.34475851100069,10,F02 F03 F04 F10 F13
+41,baseline,held-out-natural,VGGT-SLAM,einstein_flashlight,0,0803a2deece3,1851,23,24,1766,1,,,68.34475851100069,18,F07 F09 F10 F11 F13
+42,baseline,held-out-natural,MASt3R-SLAM,einstein_flashlight,1,0803a2deece3,1851,15,15,1766,1,0.04213938411669368,0.0,68.34475851100069,5,F04 F07 F13
+43,baseline,held-out-natural,ORB-SLAM3,einstein_flashlight,1,0803a2deece3,1851,35,38,1766,2,0.15883306320907617,12.422968626000511,68.34475851100069,7,F02 F03 F04 F10 F13
+44,baseline,held-out-natural,VGGT-SLAM,einstein_flashlight,1,0803a2deece3,1851,23,24,1766,1,,,68.34475851100069,18,F07 F09 F10 F11 F13
+45,baseline,held-out-natural,MASt3R-SLAM,einstein_flashlight,2,0803a2deece3,1851,15,15,1766,1,0.04213938411669368,0.0,68.34475851100069,5,F04 F07 F13
+46,baseline,held-out-natural,ORB-SLAM3,einstein_flashlight,2,0803a2deece3,1851,39,41,1766,2,0.15883306320907617,12.422968626000511,68.34475851100069,12,F02 F03 F04 F06 F10 F13
+47,baseline,held-out-natural,VGGT-SLAM,einstein_flashlight,2,0803a2deece3,1851,23,24,1766,1,,,68.34475851100069,18,F07 F09 F10 F11 F13
+48,baseline,held-out-natural,MASt3R-SLAM,einstein_flashlight,3,0803a2deece3,1851,15,15,1766,1,0.04213938411669368,0.0,68.34475851100069,5,F04 F07 F13
+49,baseline,held-out-natural,ORB-SLAM3,einstein_flashlight,3,0803a2deece3,1851,54,57,1766,3,0.18260399783900594,12.422968626000511,68.34475851100069,12,F02 F03 F04 F10 F11 F13
+50,baseline,held-out-natural,VGGT-SLAM,einstein_flashlight,3,0803a2deece3,1851,23,24,1766,1,,,68.34475851100069,18,F07 F09 F10 F11 F13
+51,baseline,held-out-natural,MASt3R-SLAM,einstein_flashlight,4,0803a2deece3,1851,15,15,1766,1,0.04213938411669368,0.0,68.34475851100069,5,F04 F07 F13
+52,baseline,held-out-natural,ORB-SLAM3,einstein_flashlight,4,0803a2deece3,1851,53,56,1766,3,0.1728795245813074,12.422968626000511,68.34475851100069,9,F02 F03 F04 F10 F13
+53,baseline,held-out-natural,VGGT-SLAM,einstein_flashlight,4,0803a2deece3,1851,23,24,1766,1,,,68.34475851100069,18,F07 F09 F10 F11 F13
+54,baseline,held-out-natural,MASt3R-SLAM,einstein_global_light_changes_2,0,0803a2deece3,471,10,11,409,1,1.0,0.0,17.325807809000253,0,
+55,baseline,held-out-natural,ORB-SLAM3,einstein_global_light_changes_2,0,0803a2deece3,471,52,64,409,1,0.9872611464968153,0.2211804389999088,17.325807809000253,0,
+56,baseline,held-out-natural,VGGT-SLAM,einstein_global_light_changes_2,0,0803a2deece3,471,18,20,409,1,,,17.325807809000253,0,
+57,baseline,held-out-natural,MASt3R-SLAM,einstein_global_light_changes_2,1,0803a2deece3,471,10,11,409,1,1.0,0.0,17.325807809000253,0,
+58,baseline,held-out-natural,ORB-SLAM3,einstein_global_light_changes_2,1,0803a2deece3,471,52,65,409,1,0.9872611464968153,0.2211804389999088,17.325807809000253,0,
+59,baseline,held-out-natural,VGGT-SLAM,einstein_global_light_changes_2,1,0803a2deece3,471,18,20,409,1,,,17.325807809000253,0,
+60,baseline,held-out-natural,MASt3R-SLAM,einstein_global_light_changes_2,2,0803a2deece3,471,10,11,409,1,1.0,0.0,17.325807809000253,0,
+61,baseline,held-out-natural,ORB-SLAM3,einstein_global_light_changes_2,2,0803a2deece3,471,57,67,409,1,0.9872611464968153,0.2211804389999088,17.325807809000253,0,
+62,baseline,held-out-natural,VGGT-SLAM,einstein_global_light_changes_2,2,0803a2deece3,471,18,20,409,1,,,17.325807809000253,0,
+63,baseline,held-out-natural,MASt3R-SLAM,einstein_global_light_changes_2,3,0803a2deece3,471,10,11,409,1,1.0,0.0,17.325807809000253,0,
+64,baseline,held-out-natural,ORB-SLAM3,einstein_global_light_changes_2,3,0803a2deece3,471,52,62,409,1,0.9872611464968153,0.2211804389999088,17.325807809000253,0,
+65,baseline,held-out-natural,VGGT-SLAM,einstein_global_light_changes_2,3,0803a2deece3,471,18,20,409,1,,,17.325807809000253,0,
+66,baseline,held-out-natural,MASt3R-SLAM,einstein_global_light_changes_2,4,0803a2deece3,471,10,11,409,1,1.0,0.0,17.325807809000253,0,
+67,baseline,held-out-natural,ORB-SLAM3,einstein_global_light_changes_2,4,0803a2deece3,471,51,64,409,1,0.9872611464968153,0.2211804389999088,17.325807809000253,0,
+68,baseline,held-out-natural,VGGT-SLAM,einstein_global_light_changes_2,4,0803a2deece3,471,18,20,409,1,,,17.325807809000253,0,
+69,baseline,held-out-natural,MASt3R-SLAM,kidnap_1,0,0803a2deece3,884,48,81,629,1,0.9276018099547512,0.0,32.62400150299982,1,F04
+70,baseline,held-out-natural,ORB-SLAM3,kidnap_1,0,0803a2deece3,884,200,245,629,1,0.7737556561085973,3.612601041999369,32.62400150299982,97,F02 F03 F05 F06 F07 F08 F09 F10 F11 F13
+71,baseline,held-out-natural,VGGT-SLAM,kidnap_1,0,0803a2deece3,884,45,62,629,1,,,32.62400150299982,22,F09 F10 F13
+72,baseline,held-out-natural,MASt3R-SLAM,kidnap_1,1,0803a2deece3,884,47,81,629,1,0.9276018099547512,0.0,32.62400150299982,1,F04
+73,baseline,held-out-natural,ORB-SLAM3,kidnap_1,1,0803a2deece3,884,118,175,629,1,0.7884615384615384,3.612601041999369,32.62400150299982,2,F02 F03
+74,baseline,held-out-natural,VGGT-SLAM,kidnap_1,1,0803a2deece3,884,45,62,629,1,,,32.62400150299982,22,F09 F10 F13
+75,baseline,held-out-natural,MASt3R-SLAM,kidnap_1,2,0803a2deece3,884,48,81,629,1,0.9276018099547512,0.0,32.62400150299982,1,F04
+76,baseline,held-out-natural,ORB-SLAM3,kidnap_1,2,0803a2deece3,884,122,165,629,1,0.7816742081447964,3.612601041999369,32.62400150299982,2,F02 F03
+77,baseline,held-out-natural,VGGT-SLAM,kidnap_1,2,0803a2deece3,884,45,62,629,1,,,32.62400150299982,22,F09 F10 F13
+78,baseline,held-out-natural,MASt3R-SLAM,kidnap_1,3,0803a2deece3,884,48,81,629,1,0.9276018099547512,0.0,32.62400150299982,1,F04
+79,baseline,held-out-natural,ORB-SLAM3,kidnap_1,3,0803a2deece3,884,119,177,629,1,0.7782805429864253,3.612601041999369,32.62400150299982,3,F02 F03 F13
+80,baseline,held-out-natural,VGGT-SLAM,kidnap_1,3,0803a2deece3,884,45,62,629,1,,,32.62400150299982,22,F09 F10 F13
+81,baseline,held-out-natural,MASt3R-SLAM,kidnap_1,4,0803a2deece3,884,47,81,629,1,0.9276018099547512,0.0,32.62400150299982,1,F04
+82,baseline,held-out-natural,ORB-SLAM3,kidnap_1,4,0803a2deece3,884,123,168,629,1,0.7692307692307693,3.612601041999369,32.62400150299982,3,F02 F03 F13
+83,baseline,held-out-natural,VGGT-SLAM,kidnap_1,4,0803a2deece3,884,45,62,629,1,,,32.62400150299982,22,F09 F10 F13
+84,baseline,held-out-natural,MASt3R-SLAM,planar_2,0,0803a2deece3,630,13,14,626,1,1.0,0.0,23.187032699000156,0,
+85,baseline,held-out-natural,ORB-SLAM3,planar_2,0,0803a2deece3,630,90,90,626,1,0.4,3.170246362000398,23.187032699000156,15,F02 F03 F04 F07 F09 F10 F13
+86,baseline,held-out-natural,VGGT-SLAM,planar_2,0,0803a2deece3,630,51,52,626,1,,,23.187032699000156,3,F13
+87,baseline,held-out-natural,MASt3R-SLAM,planar_2,1,0803a2deece3,630,13,14,626,1,1.0,0.0,23.187032699000156,0,
+88,baseline,held-out-natural,ORB-SLAM3,planar_2,1,0803a2deece3,630,123,123,626,2,0.7253968253968254,3.170246362000398,23.187032699000156,14,F02 F03 F06 F07 F09 F10 F13
+89,baseline,held-out-natural,VGGT-SLAM,planar_2,1,0803a2deece3,630,51,52,626,1,,,23.187032699000156,3,F13
+90,baseline,held-out-natural,MASt3R-SLAM,planar_2,2,0803a2deece3,630,13,14,626,1,1.0,0.0,23.187032699000156,0,
+91,baseline,held-out-natural,ORB-SLAM3,planar_2,2,0803a2deece3,630,113,113,626,2,0.6825396825396826,3.170246362000398,23.187032699000156,6,F02 F03 F06 F13
+92,baseline,held-out-natural,VGGT-SLAM,planar_2,2,0803a2deece3,630,51,52,626,1,,,23.187032699000156,3,F13
+93,baseline,held-out-natural,MASt3R-SLAM,planar_2,3,0803a2deece3,630,13,14,626,1,1.0,0.0,23.187032699000156,0,
+94,baseline,held-out-natural,ORB-SLAM3,planar_2,3,0803a2deece3,630,131,131,626,2,0.7111111111111111,3.170246362000398,23.187032699000156,14,F02 F03 F06 F07 F09 F10 F13
+95,baseline,held-out-natural,VGGT-SLAM,planar_2,3,0803a2deece3,630,51,52,626,1,,,23.187032699000156,3,F13
+96,baseline,held-out-natural,MASt3R-SLAM,planar_2,4,0803a2deece3,630,13,14,626,1,1.0,0.0,23.187032699000156,0,
+97,baseline,held-out-natural,ORB-SLAM3,planar_2,4,0803a2deece3,630,136,136,626,2,0.6555555555555556,3.170246362000398,23.187032699000156,17,F02 F03 F07 F09 F10 F11 F13
+98,baseline,held-out-natural,VGGT-SLAM,planar_2,4,0803a2deece3,630,51,52,626,1,,,23.187032699000156,3,F13
+99,baseline,held-out-natural,MASt3R-SLAM,plant_scene_1,0,0803a2deece3,740,15,16,670,1,1.0,0.0,27.242086648999248,0,
+100,baseline,held-out-natural,ORB-SLAM3,plant_scene_1,0,0803a2deece3,740,102,117,670,1,0.6486486486486487,9.584496020999723,27.242086648999248,1,F02
+101,baseline,held-out-natural,VGGT-SLAM,plant_scene_1,0,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+102,baseline,held-out-natural,MASt3R-SLAM,plant_scene_1,1,0803a2deece3,740,15,16,670,1,1.0,0.0,27.242086648999248,0,
+103,baseline,held-out-natural,ORB-SLAM3,plant_scene_1,1,0803a2deece3,740,99,116,670,1,0.5878378378378378,9.584496020999723,27.242086648999248,2,F02 F03
+104,baseline,held-out-natural,VGGT-SLAM,plant_scene_1,1,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+105,baseline,held-out-natural,MASt3R-SLAM,plant_scene_1,2,0803a2deece3,740,15,16,670,1,1.0,0.0,27.242086648999248,0,
+106,baseline,held-out-natural,ORB-SLAM3,plant_scene_1,2,0803a2deece3,740,101,118,670,1,0.5918918918918918,9.584496020999723,27.242086648999248,2,F02 F03
+107,baseline,held-out-natural,VGGT-SLAM,plant_scene_1,2,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+108,baseline,held-out-natural,MASt3R-SLAM,plant_scene_1,3,0803a2deece3,740,15,16,670,1,1.0,0.0,27.242086648999248,0,
+109,baseline,held-out-natural,ORB-SLAM3,plant_scene_1,3,0803a2deece3,740,94,110,670,1,0.572972972972973,9.584496020999723,27.242086648999248,3,F02 F03 F04
+110,baseline,held-out-natural,VGGT-SLAM,plant_scene_1,3,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+111,baseline,held-out-natural,MASt3R-SLAM,plant_scene_1,4,0803a2deece3,740,15,16,670,1,1.0,0.0,27.242086648999248,0,
+112,baseline,held-out-natural,ORB-SLAM3,plant_scene_1,4,0803a2deece3,740,92,111,670,1,0.5716216216216217,9.584496020999723,27.242086648999248,3,F02 F03 F04
+113,baseline,held-out-natural,VGGT-SLAM,plant_scene_1,4,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+114,baseline,held-out-natural,MASt3R-SLAM,sofa_shake,0,0803a2deece3,500,6,7,450,1,1.0,0.0,18.39484357800029,0,
+115,baseline,held-out-natural,ORB-SLAM3,sofa_shake,0,0803a2deece3,500,0,0,450,0,0.0,,18.39484357800029,1,F01
+116,baseline,held-out-natural,VGGT-SLAM,sofa_shake,0,0803a2deece3,500,22,26,450,1,,,18.39484357800029,0,
+117,baseline,held-out-natural,MASt3R-SLAM,sofa_shake,1,0803a2deece3,500,6,7,450,1,1.0,0.0,18.39484357800029,0,
+118,baseline,held-out-natural,ORB-SLAM3,sofa_shake,1,0803a2deece3,500,0,0,450,0,0.0,,18.39484357800029,1,F01
+119,baseline,held-out-natural,VGGT-SLAM,sofa_shake,1,0803a2deece3,500,22,26,450,1,,,18.39484357800029,0,
+120,baseline,held-out-natural,MASt3R-SLAM,sofa_shake,2,0803a2deece3,500,6,7,450,1,1.0,0.0,18.39484357800029,0,
+121,baseline,held-out-natural,ORB-SLAM3,sofa_shake,2,0803a2deece3,500,0,0,450,0,0.0,,18.39484357800029,1,F01
+122,baseline,held-out-natural,VGGT-SLAM,sofa_shake,2,0803a2deece3,500,22,26,450,1,,,18.39484357800029,0,
+123,baseline,held-out-natural,MASt3R-SLAM,sofa_shake,3,0803a2deece3,500,6,7,450,1,1.0,0.0,18.39484357800029,0,
+124,baseline,held-out-natural,ORB-SLAM3,sofa_shake,3,0803a2deece3,500,0,0,450,0,0.0,,18.39484357800029,1,F01
+125,baseline,held-out-natural,VGGT-SLAM,sofa_shake,3,0803a2deece3,500,22,26,450,1,,,18.39484357800029,0,
+126,baseline,held-out-natural,MASt3R-SLAM,sofa_shake,4,0803a2deece3,500,6,7,450,1,1.0,0.0,18.39484357800029,0,
+127,baseline,held-out-natural,ORB-SLAM3,sofa_shake,4,0803a2deece3,500,0,0,450,0,0.0,,18.39484357800029,1,F01
+128,baseline,held-out-natural,VGGT-SLAM,sofa_shake,4,0803a2deece3,500,22,26,450,1,,,18.39484357800029,0,
+129,baseline,initial-brightness,MASt3R-SLAM,plant_scene_1_brightness_25,0,0803a2deece3,740,16,18,670,1,1.0,0.0,27.242086648999248,0,
+130,baseline,initial-brightness,ORB-SLAM3,plant_scene_1_brightness_25,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+131,baseline,initial-brightness,VGGT-SLAM,plant_scene_1_brightness_25,0,0803a2deece3,740,35,39,670,1,,,27.242086648999248,0,
+132,baseline,initial-brightness,MASt3R-SLAM,plant_scene_1_brightness_50,0,0803a2deece3,740,15,16,670,1,1.0,0.0,27.242086648999248,0,
+133,baseline,initial-brightness,ORB-SLAM3,plant_scene_1_brightness_50,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+134,baseline,initial-brightness,VGGT-SLAM,plant_scene_1_brightness_50,0,0803a2deece3,740,36,40,670,1,,,27.242086648999248,0,
+135,baseline,brightness-repeat,MASt3R-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+136,baseline,brightness-repeat,MASt3R-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+137,baseline,brightness-repeat,MASt3R-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+138,baseline,brightness-repeat,MASt3R-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+139,baseline,brightness-repeat,ORB-SLAM3,plant_scene_1_brightness_0p8,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+140,baseline,brightness-repeat,ORB-SLAM3,plant_scene_1_brightness_0p8,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+141,baseline,brightness-repeat,ORB-SLAM3,plant_scene_1_brightness_0p8,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+142,baseline,brightness-repeat,ORB-SLAM3,plant_scene_1_brightness_0p8,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+143,baseline,brightness-repeat,VGGT-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,37,41,670,1,,,27.242086648999248,0,
+144,baseline,brightness-repeat,VGGT-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,37,41,670,1,,,27.242086648999248,0,
+145,baseline,brightness-repeat,VGGT-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,37,41,670,1,,,27.242086648999248,0,
+146,baseline,brightness-repeat,VGGT-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,37,41,670,1,,,27.242086648999248,0,
+147,baseline,brightness-repeat,MASt3R-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+148,baseline,brightness-repeat,MASt3R-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+149,baseline,brightness-repeat,MASt3R-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+150,baseline,brightness-repeat,MASt3R-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+151,baseline,brightness-repeat,ORB-SLAM3,plant_scene_1_brightness_0p9,0,0803a2deece3,740,76,76,670,1,0.3108108108108108,18.8003575799994,27.242086648999248,1,F02
+152,baseline,brightness-repeat,ORB-SLAM3,plant_scene_1_brightness_0p9,0,0803a2deece3,740,70,70,670,1,0.3013513513513513,18.8003575799994,27.242086648999248,2,F02 F04
+153,baseline,brightness-repeat,ORB-SLAM3,plant_scene_1_brightness_0p9,0,0803a2deece3,740,67,67,670,1,0.3013513513513513,18.8003575799994,27.242086648999248,2,F02 F04
+154,baseline,brightness-repeat,ORB-SLAM3,plant_scene_1_brightness_0p9,0,0803a2deece3,740,66,66,670,1,0.3013513513513513,18.8003575799994,27.242086648999248,2,F02 F04
+155,baseline,brightness-repeat,VGGT-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,38,42,670,1,,,27.242086648999248,0,
+156,baseline,brightness-repeat,VGGT-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,38,42,670,1,,,27.242086648999248,0,
+157,baseline,brightness-repeat,VGGT-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,38,42,670,1,,,27.242086648999248,0,
+158,baseline,brightness-repeat,VGGT-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,38,42,670,1,,,27.242086648999248,0,
+159,diagnostic,diagnostic,ORB-SLAM3,camera_shake_1,0,0803a2deece3,318,13,13,318,1,0.04716981132075472,11.169569491999937,11.685655354999653,2,F02 F13
+160,diagnostic,diagnostic,ORB-SLAM3,camera_shake_3,0,0803a2deece3,285,19,19,285,1,0.08771929824561403,9.436995983000088,10.727210283000204,4,F02 F04 F13
+161,diagnostic,diagnostic,VGGT-SLAM,camera_shake_3,0,0803a2deece3,285,110,110,285,1,,,10.727210283000204,10,F06 F07 F10 F11 F13
+162,diagnostic,diagnostic,MASt3R-SLAM,ceiling_2,0,0803a2deece3,1535,82,82,1532,1,0.9941368078175896,0.0,56.54852342599952,13,F06 F09 F10 F13
+163,diagnostic,diagnostic,VGGT-SLAM,ceiling_2,0,0803a2deece3,1535,229,229,1532,1,,,56.54852342599952,96,F06 F07 F08 F09 F10 F11 F13
+164,diagnostic,diagnostic,VGGT-SLAM,plant_scene_1,0,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+165,diagnostic,diagnostic,MASt3R-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+166,diagnostic,diagnostic,ORB-SLAM3,plant_scene_1_brightness_0p8,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+167,diagnostic,diagnostic,ORB-SLAM3,sofa_shake,0,0803a2deece3,500,0,0,450,0,0.0,,18.39484357800029,1,F01
+168,diagnostic,diagnostic-followup,MASt3R-SLAM,einstein_flashlight,0,0803a2deece3,1851,15,15,1766,1,0.04213938411669368,0.0,68.34475851100069,5,F04 F07 F13
+169,diagnostic,diagnostic-followup,VGGT-SLAM,einstein_flashlight,0,0803a2deece3,1851,23,24,1766,1,,,68.34475851100069,18,F07 F09 F10 F11 F13
+170,diagnostic,diagnostic-followup,MASt3R-SLAM,kidnap_1,0,0803a2deece3,884,48,81,629,1,0.9276018099547512,0.0,32.62400150299982,1,F04
+171,diagnostic,diagnostic-followup,VGGT-SLAM,kidnap_1,0,0803a2deece3,884,45,62,629,1,,,32.62400150299982,22,F09 F10 F13
+172,diagnostic,diagnostic-followup,MASt3R-SLAM,sofa_shake,0,0803a2deece3,500,6,7,450,1,1.0,0.0,18.39484357800029,0,
+173,diagnostic,diagnostic-followup,VGGT-SLAM,sofa_shake,0,0803a2deece3,500,22,26,450,1,,,18.39484357800029,0,
+174,baseline,screening,MASt3R-SLAM,einstein_global_light_changes_2_brightness_0p4,0,0803a2deece3,471,10,11,409,1,1.0,0.0,17.325807809000253,0,
+175,baseline,screening,ORB-SLAM3,einstein_global_light_changes_2_brightness_0p4,0,0803a2deece3,471,53,61,409,1,0.940552016985138,1.0321757789997719,17.325807809000253,0,
+176,baseline,screening,VGGT-SLAM,einstein_global_light_changes_2_brightness_0p4,0,0803a2deece3,471,17,19,409,1,,,17.325807809000253,0,
+177,baseline,screening,MASt3R-SLAM,einstein_global_light_changes_2_brightness_0p6,0,0803a2deece3,471,10,11,409,1,1.0,0.0,17.325807809000253,0,
+178,baseline,screening,ORB-SLAM3,einstein_global_light_changes_2_brightness_0p6,0,0803a2deece3,471,57,66,409,1,0.9915074309978769,0.14745378400039044,17.325807809000253,0,
+179,baseline,screening,VGGT-SLAM,einstein_global_light_changes_2_brightness_0p6,0,0803a2deece3,471,18,20,409,1,,,17.325807809000253,0,
+180,baseline,screening,MASt3R-SLAM,einstein_global_light_changes_2_brightness_0p8,0,0803a2deece3,471,10,11,409,1,1.0,0.0,17.325807809000253,0,
+181,baseline,screening,ORB-SLAM3,einstein_global_light_changes_2_brightness_0p8,0,0803a2deece3,471,51,61,409,1,0.9808917197452229,0.3317708960003074,17.325807809000253,0,
+182,baseline,screening,VGGT-SLAM,einstein_global_light_changes_2_brightness_0p8,0,0803a2deece3,471,17,19,409,1,,,17.325807809000253,0,
+183,baseline,screening,MASt3R-SLAM,planar_2_brightness_0p4,0,0803a2deece3,630,13,14,626,1,1.0,0.0,23.187032699000156,0,
+184,baseline,screening,ORB-SLAM3,planar_2_brightness_0p4,0,0803a2deece3,630,101,101,626,1,0.9412698412698413,1.3639433380003538,23.187032699000156,0,
+185,baseline,screening,VGGT-SLAM,planar_2_brightness_0p4,0,0803a2deece3,630,49,50,626,1,,,23.187032699000156,5,F06 F13
+186,baseline,screening,MASt3R-SLAM,planar_2_brightness_0p6,0,0803a2deece3,630,13,14,626,1,1.0,0.0,23.187032699000156,0,
+187,baseline,screening,ORB-SLAM3,planar_2_brightness_0p6,0,0803a2deece3,630,101,101,626,1,0.9587301587301588,0.9584467410004436,23.187032699000156,0,
+188,baseline,screening,VGGT-SLAM,planar_2_brightness_0p6,0,0803a2deece3,630,50,51,626,1,,,23.187032699000156,5,F13
+189,baseline,screening,MASt3R-SLAM,planar_2_brightness_0p8,0,0803a2deece3,630,13,14,626,1,1.0,0.0,23.187032699000156,0,
+190,baseline,screening,ORB-SLAM3,planar_2_brightness_0p8,0,0803a2deece3,630,129,129,626,2,0.7238095238095238,3.2808363430003737,23.187032699000156,12,F02 F03 F06 F07 F09 F10 F13
+191,baseline,screening,VGGT-SLAM,planar_2_brightness_0p8,0,0803a2deece3,630,51,52,626,1,,,23.187032699000156,7,F06 F09 F13
+192,baseline,screening,MASt3R-SLAM,planar_2_directional_blur_25,0,0803a2deece3,630,13,14,626,1,1.0,0.0,23.187032699000156,0,
+193,baseline,screening,ORB-SLAM3,planar_2_directional_blur_25,0,0803a2deece3,630,163,164,626,2,0.6571428571428571,1.1796267030003946,23.187032699000156,15,F03 F04 F05 F08 F09 F10 F11 F12 F13
+194,baseline,screening,VGGT-SLAM,planar_2_directional_blur_25,0,0803a2deece3,630,72,73,626,1,,,23.187032699000156,14,F06 F07 F08 F09 F13
+195,baseline,screening,MASt3R-SLAM,planar_2_directional_blur_5,0,0803a2deece3,630,13,14,626,1,1.0,0.0,23.187032699000156,0,
+196,baseline,screening,ORB-SLAM3,planar_2_directional_blur_5,0,0803a2deece3,630,84,85,626,1,0.9920634920634921,0.1843166349999592,23.187032699000156,0,
+197,baseline,screening,VGGT-SLAM,planar_2_directional_blur_5,0,0803a2deece3,630,56,57,626,1,,,23.187032699000156,12,F06 F07 F09 F11 F13
+198,baseline,screening,MASt3R-SLAM,planar_2_temporal_2,0,0803a2deece3,315,13,14,313,1,1.0,0.0,23.150169372000164,0,
+199,baseline,screening,ORB-SLAM3,planar_2_temporal_2,0,0803a2deece3,315,94,94,313,1,0.9428571428571428,1.327080011000362,23.150169372000164,0,
+200,baseline,screening,VGGT-SLAM,planar_2_temporal_2,0,0803a2deece3,315,48,49,313,1,,,23.150169372000164,5,F13
+201,baseline,screening,MASt3R-SLAM,planar_2_temporal_4,0,0803a2deece3,158,13,14,157,1,1.0,0.0,23.150169372000164,0,
+202,baseline,screening,ORB-SLAM3,planar_2_temporal_4,0,0803a2deece3,158,69,69,157,1,0.9493670886075949,1.1796267030003946,23.150169372000164,0,
+203,baseline,screening,VGGT-SLAM,planar_2_temporal_4,0,0803a2deece3,158,42,43,157,1,,,23.150169372000164,6,F13
+204,baseline,screening,MASt3R-SLAM,planar_2_temporal_8,0,0803a2deece3,79,11,12,78,1,1.0,0.0,23.002716064000197,0,
+205,baseline,screening,ORB-SLAM3,planar_2_temporal_8,0,0803a2deece3,79,0,0,78,0,0.0,,23.002716064000197,1,F01
+206,baseline,screening,VGGT-SLAM,planar_2_temporal_8,0,0803a2deece3,79,29,30,78,1,,,23.002716064000197,5,F13
+207,baseline,screening,MASt3R-SLAM,plant_scene_1_brightness_0p4,0,0803a2deece3,740,13,16,670,1,1.0,0.0,27.242086648999248,0,
+208,baseline,screening,ORB-SLAM3,plant_scene_1_brightness_0p4,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+209,baseline,screening,VGGT-SLAM,plant_scene_1_brightness_0p4,0,0803a2deece3,740,36,41,670,1,,,27.242086648999248,0,
+210,baseline,screening,MASt3R-SLAM,plant_scene_1_brightness_0p6,0,0803a2deece3,740,15,16,670,1,1.0,0.0,27.242086648999248,0,
+211,baseline,screening,ORB-SLAM3,plant_scene_1_brightness_0p6,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+212,baseline,screening,VGGT-SLAM,plant_scene_1_brightness_0p6,0,0803a2deece3,740,36,40,670,1,,,27.242086648999248,0,
+213,baseline,screening,MASt3R-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+214,baseline,screening,ORB-SLAM3,plant_scene_1_brightness_0p8,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+215,baseline,screening,VGGT-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,37,41,670,1,,,27.242086648999248,0,
+216,baseline,screening,MASt3R-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+217,baseline,screening,ORB-SLAM3,plant_scene_1_brightness_0p9,0,0803a2deece3,740,71,71,670,1,0.3013513513513513,18.8003575799994,27.242086648999248,2,F02 F04
+218,baseline,screening,VGGT-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,38,42,670,1,,,27.242086648999248,0,
+219,baseline,screening,MASt3R-SLAM,plant_scene_1_brightness_window_early_0p6,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+220,baseline,screening,ORB-SLAM3,plant_scene_1_brightness_window_early_0p6,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+221,baseline,screening,VGGT-SLAM,plant_scene_1_brightness_window_early_0p6,0,0803a2deece3,740,40,43,670,1,,,27.242086648999248,0,
+222,baseline,screening,MASt3R-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+223,baseline,screening,ORB-SLAM3,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,22,44,670,1,0.1891891891891892,9.584496020999723,27.242086648999248,2,F02 F04
+224,baseline,screening,VGGT-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+225,baseline,screening,MASt3R-SLAM,plant_scene_1_directional_blur_13,0,0803a2deece3,740,15,17,670,1,1.0,0.0,27.242086648999248,0,
+226,baseline,screening,ORB-SLAM3,plant_scene_1_directional_blur_13,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+227,baseline,screening,VGGT-SLAM,plant_scene_1_directional_blur_13,0,0803a2deece3,740,42,47,670,1,,,27.242086648999248,0,
+228,baseline,screening,MASt3R-SLAM,plant_scene_1_directional_blur_25,0,0803a2deece3,740,17,19,670,1,1.0,0.0,27.242086648999248,0,
+229,baseline,screening,ORB-SLAM3,plant_scene_1_directional_blur_25,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+230,baseline,screening,VGGT-SLAM,plant_scene_1_directional_blur_25,0,0803a2deece3,740,45,49,670,1,,,27.242086648999248,0,
+231,baseline,screening,MASt3R-SLAM,plant_scene_1_directional_blur_5,0,0803a2deece3,740,15,16,670,1,1.0,0.0,27.242086648999248,0,
+232,baseline,screening,ORB-SLAM3,plant_scene_1_directional_blur_5,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+233,baseline,screening,VGGT-SLAM,plant_scene_1_directional_blur_5,0,0803a2deece3,740,38,43,670,1,,,27.242086648999248,0,
+234,baseline,screening,MASt3R-SLAM,plant_scene_1_temporal_2,0,0803a2deece3,370,13,15,335,1,1.0,0.0,27.205223321999256,0,
+235,baseline,screening,ORB-SLAM3,plant_scene_1_temporal_2,0,0803a2deece3,370,0,0,335,0,0.0,,27.205223321999256,1,F01
+236,baseline,screening,VGGT-SLAM,plant_scene_1_temporal_2,0,0803a2deece3,370,35,39,335,1,,,27.205223321999256,0,
+237,baseline,screening,MASt3R-SLAM,plant_scene_1_temporal_4,0,0803a2deece3,185,14,15,165,1,1.0,0.0,27.131496428999526,0,
+238,baseline,screening,ORB-SLAM3,plant_scene_1_temporal_4,0,0803a2deece3,185,0,0,165,0,0.0,,27.131496428999526,1,F01
+239,baseline,screening,VGGT-SLAM,plant_scene_1_temporal_4,0,0803a2deece3,185,31,35,165,1,,,27.131496428999526,0,
+240,baseline,screening,MASt3R-SLAM,plant_scene_1_temporal_8,0,0803a2deece3,93,14,15,84,1,1.0,0.0,27.131496428999526,0,
+241,baseline,screening,ORB-SLAM3,plant_scene_1_temporal_8,0,0803a2deece3,93,0,0,84,0,0.0,,27.131496428999526,1,F01
+242,baseline,screening,VGGT-SLAM,plant_scene_1_temporal_8,0,0803a2deece3,93,28,31,84,1,,,27.131496428999526,0,
+243,diagnostic,targeted-mechanisms,ORB-SLAM3,plant_scene_1_brightness_0p9,0,0803a2deece3,740,68,68,670,1,0.3,18.8003575799994,27.242086648999248,2,F02 F04
+244,diagnostic,targeted-mechanisms,MASt3R-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+245,diagnostic,targeted-mechanisms,VGGT-SLAM,plant_scene_1_brightness_0p8,0,0803a2deece3,740,37,41,670,1,,,27.242086648999248,0,
+246,diagnostic,targeted-mechanisms,VGGT-SLAM,plant_scene_1_brightness_0p9,0,0803a2deece3,740,38,42,670,1,,,27.242086648999248,0,
+247,diagnostic,targeted-mechanisms,MASt3R-SLAM,camera_shake_1,0,0803a2deece3,318,43,43,318,1,0.9748427672955975,0.0,11.685655354999653,2,F06
+248,diagnostic,targeted-mechanisms,MASt3R-SLAM,ceiling_1,0,0803a2deece3,1595,57,82,1129,1,1.0,0.0,58.83405661600045,17,F09 F10 F13
+249,diagnostic,targeted-mechanisms,VGGT-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+250,diagnostic,targeted-mechanisms,MASt3R-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+251,baseline,targeted-recovery,ORB-SLAM3,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,29,49,670,1,0.1891891891891892,9.584496020999723,27.242086648999248,2,F02 F04
+252,baseline,targeted-recovery,MASt3R-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+253,baseline,targeted-recovery,VGGT-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+254,baseline,targeted-recovery,ORB-SLAM3,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,30,48,670,1,0.1891891891891892,9.584496020999723,27.242086648999248,2,F02 F04
+255,baseline,targeted-recovery,MASt3R-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+256,baseline,targeted-recovery,VGGT-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+257,baseline,targeted-recovery,ORB-SLAM3,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,26,48,670,1,0.1891891891891892,9.584496020999723,27.242086648999248,2,F02 F04
+258,baseline,targeted-recovery,MASt3R-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+259,baseline,targeted-recovery,VGGT-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+260,baseline,targeted-recovery,ORB-SLAM3,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,26,47,670,1,0.1891891891891892,9.584496020999723,27.242086648999248,2,F02 F04
+261,baseline,targeted-recovery,MASt3R-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,14,15,670,1,1.0,0.0,27.242086648999248,0,
+262,baseline,targeted-recovery,VGGT-SLAM,plant_scene_1_brightness_window_late_0p6,0,0803a2deece3,740,39,43,670,1,,,27.242086648999248,0,
+263,baseline,targeted-synthetic,ORB-SLAM3,targeted_planar_rotation,0,0803a2deece3,180,5,5,180,1,0.9666666666666667,0.2400000000000091,7.159999999999968,0,
+264,baseline,targeted-synthetic,MASt3R-SLAM,targeted_planar_rotation,0,0803a2deece3,180,1,1,180,1,1.0,0.0,7.159999999999968,0,
+265,baseline,targeted-synthetic,ORB-SLAM3,targeted_planar_low,0,0803a2deece3,180,8,8,180,1,0.95,0.36000000000001364,7.159999999999968,0,
+266,baseline,targeted-synthetic,MASt3R-SLAM,targeted_planar_low,0,0803a2deece3,180,1,1,180,1,1.0,0.0,7.159999999999968,0,
+267,baseline,targeted-synthetic,ORB-SLAM3,targeted_planar_translation_control,0,0803a2deece3,180,16,16,180,1,0.5888888888888889,2.9600000000000364,7.159999999999968,1,F02
+268,baseline,targeted-synthetic,MASt3R-SLAM,targeted_planar_translation_control,0,0803a2deece3,180,1,1,180,1,1.0,0.0,7.159999999999968,0,
+269,baseline,targeted-synthetic,VGGT-SLAM,targeted_planar_translation_control,0,0803a2deece3,180,7,7,180,1,,,7.159999999999968,4,F13
+270,diagnostic,targeted-checkrt,ORB-SLAM3,plant_scene_1_brightness_0p8,0,0803a2deece3,740,0,0,670,0,0.0,,27.242086648999248,1,F01
+271,diagnostic,targeted-checkrt,ORB-SLAM3,plant_scene_1_brightness_0p9,0,0803a2deece3,740,71,71,670,1,0.3013513513513513,18.8003575799994,27.242086648999248,2,F02 F04
+272,diagnostic,targeted-synthetic-checkrt,ORB-SLAM3,targeted_planar_rotation,0,0803a2deece3,180,6,6,180,1,0.9666666666666667,0.2400000000000091,7.159999999999968,0,
+273,diagnostic,targeted-synthetic-checkrt,ORB-SLAM3,targeted_planar_translation_control,0,0803a2deece3,180,9,9,180,1,0.5888888888888889,2.9600000000000364,7.159999999999968,5,F02 F10 F13

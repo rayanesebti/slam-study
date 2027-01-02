@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img"><title>Failure labels on the eight repeated ETH3D recordings</title><rect width="100%" height="100%" fill="#faf9f6"/>
-<text x="40" y="54" font-family="Georgia, serif" font-size="34" fill="#20201f" text-anchor="start" font-weight="700">When do the same failures recur?</text>
+<text x="40" y="54" font-family="Georgia, serif" font-size="34" fill="#20201f" text-anchor="start" font-weight="700">Which recordings repeatedly trigger a warning?</text>
 <text x="40" y="90" font-family="Arial, sans-serif" font-size="21" fill="#555450" text-anchor="start" font-weight="400">Each cell counts runs with evidence out of five attempts on the same recording.</text>
-<text x="540" y="144" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">Loss without recovery</text>
+<text x="540" y="144" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">Recovery unconfirmed</text>
 <text x="930" y="144" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">Sustained pose error</text>
 <rect x="399" y="158" width="282" height="2" fill="#20201f"/>
 <rect x="714" y="158" width="430" height="2" fill="#20201f"/>
@@ -99,5 +99,5 @@
 <text x="1075" y="485" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
 <rect x="1006" y="501" width="138" height="37" fill="#ebe9e4"/>
 <text x="1075" y="527" font-family="Arial, sans-serif" font-size="21" fill="#20201f" text-anchor="middle" font-weight="700">0</text>
-<text x="40" y="576" font-family="Arial, sans-serif" font-size="18" fill="#555450" text-anchor="start" font-weight="400">Zero includes unsupported intervals. VGGT-SLAM provides no comparable tracker state for the recovery test.</text>
+<text x="40" y="576" font-family="Arial, sans-serif" font-size="18" fill="#555450" text-anchor="start" font-weight="400">Zero can reflect too few poses to test. VGGT-SLAM does not report a comparable tracking state.</text>
 </svg>

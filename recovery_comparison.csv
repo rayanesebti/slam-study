@@ -1,0 +1,11 @@
+input,id,matched,loss_s,recovered_s
+plant_scene_1,100,102,,
+plant_scene_1,103,99,15.261466740999822,16.92032194100011
+plant_scene_1,106,101,15.593237637999664,17.141502618999766
+plant_scene_1,109,94,15.187739848999627,17.252092837999953
+plant_scene_1,112,92,15.261466740999822,17.252092837999953
+plant_scene_1_brightness_window_late_0p6,223,22,14.745378493999851,
+plant_scene_1_brightness_window_late_0p6,251,29,14.745378493999851,
+plant_scene_1_brightness_window_late_0p6,254,30,14.745378493999851,
+plant_scene_1_brightness_window_late_0p6,257,26,14.745378493999851,
+plant_scene_1_brightness_window_late_0p6,260,26,14.745378493999851,
