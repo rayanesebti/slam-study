@@ -180,13 +180,13 @@ for l in levels:
  learned.append(dict(level=l,MASt_calls=a['tracking_calls']['usable'],MASt_fraction=a['native_match_fraction']['median'],VGGT_submap=last['submap'],**{k+'_cm':100*last['metrics'][k]['fixed_final_fit']['translation_m']['rmse'] for k in ['registered','optimized']}))
 save('learned_diagnostics',learned)
 blur=[]
-for r in json.loads(Path('upstream/gpu_mission/CONTROLLED_COMPARISONS.json').read_text(encoding='utf8')):
+for r in json.loads(Path('src/evaluator/gpu_mission/CONTROLLED_COMPARISONS.json').read_text(encoding='utf8')):
  if r['sequence'].startswith('planar_2_directional'):
   a=r['models'][models[0]]
   for k,v in a['estimates'].items():blur.append(dict(sequence=r['sequence'],matched_run=a['coverage']['exported_gt_evaluable_inputs'],recently_lost=a['coverage']['tracker_states'].get('recently_lost',0),map=k,rmse_cm=v['global_ape_m']['rmse']*100))
 save('planar_blur',blur)
 # Check the traced files directly against the original Git blob identifiers.
-with open('source_map.tsv',encoding='utf8') as f:
+with open('data/source_map.tsv',encoding='utf8') as f:
  for row in csv.DictReader(f,delimiter='\t'):
   b=Path(row['companion_path']).read_bytes()
   assert hashlib.sha1(('blob %d\0'%len(b)).encode()+b).hexdigest()==row['git_blob'],row

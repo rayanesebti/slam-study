@@ -16,11 +16,11 @@ def shade(g,stroke=False):
 W,H=A4
 L=47;B=W-L;U=B-L;gap=18;C=(U-gap)/2;D2=B-C
 for name,style in zip('RBIX',['Regular','Bold','Italic','BoldItalic']):
- pm.registerFont(TTFont(name,'fonts/serif/LiberationSerif-'+style+'.ttf'))
+ pm.registerFont(TTFont(name,'paper/fonts/serif/LiberationSerif-'+style+'.ttf'))
 for name,style in zip('ST',['400Regular','700Bold']):
- pm.registerFont(TTFont(name,'fonts/inter/Inter_'+style+'.ttf'))
+ pm.registerFont(TTFont(name,'paper/fonts/inter/Inter_'+style+'.ttf'))
 pm.registerFontFamily('R',normal='R',bold='B',italic='I',boldItalic='X')
-c=Canvas('SLAM_report.pdf',pagesize=A4,invariant=1)
+c=Canvas('paper/SLAM_report.pdf',pagesize=A4,invariant=1)
 c.setTitle('Limits of monocular SLAM: A failure-cause benchmark')
 c.setAuthor('Rayane Sebti')
 c.setCreator('VAMR research report')
@@ -89,7 +89,7 @@ def photos(items):
  global y
  w=(U-5*(len(items)-1))/len(items);h=w*458/739
  for i,(s,j,label,m) in enumerate(items):
-  im=Image.open(f'images/{s}_{j}.png').convert('RGB')
+  im=Image.open(f'paper/images/{s}_{j}.png').convert('RGB')
   if m!=1:im=Image.fromarray(np.rint(np.array(im)*m).astype('uint8'))
   x=L+i*(w+5);c.drawImage(ImageReader(im),x,H-y-h,w,h)
   text(x+w/2,y+h+12,label,9.3,'I',.5)
@@ -105,18 +105,18 @@ text(W/2,120,'Rayane Sebti',13,'B',.5)
 text(W/2,137,'ETH Zürich     ·     Vision Algorithms for Mobile Robotics     ·     January 2027',10,'R',.5)
 rule(L,151,B,l=.75)
 y=163
-y=para(L+15,y,U-30,'<b>Abstract.</b> Trajectory error measures accuracy only where a system returns a pose. We compare ORB-SLAM3, MASt3R-SLAM and VGGT-SLAM 2.0 on 11 recordings from the ETH3D dataset. On eight of these, we ran each system five times and measured tracking state, pose availability and geometric error separately. All three systems showed sustained pose error in every run on two recordings, yet their flagged intervals never overlapped across all three systems. In a separate test, we dimmed six seconds of a recording. ORB-SLAM3 recovered from four temporary losses in five unmodified runs. With dimming, all five runs lost tracking and none recovered by the end. A separate initialization test traced the effect of dimming to feature matching and two-view reconstruction. Sparse overlap between output frames prevents a three-way accuracy ranking.',10.65,13.45,11)
+y=para(L+15,y,U-30,'<b>Abstract.</b> When monocular SLAM systems process the same images, do they make the same errors at the same time? We compared ORB-SLAM3, MASt3R-SLAM and VGGT-SLAM 2.0 on 11 ETH3D recordings. In five repeats on each of eight test recordings, two scenes consistently produced sustained pose errors in all three systems. The two learned systems had overlapping error intervals in all ten comparisons on these scenes. No interval was common to all three. Sparse estimates limit how precisely we can compare timing. A controlled test separated the onset of tracking loss from recovery. On the original recording, ORB-SLAM3 lost tracking in four of five runs and recovered each time. When we dimmed the same six seconds, it lost tracking in all five runs and never recovered before the recording ended. A trajectory error alone misses this difference.',10.65,13.45,11)
 rule(L,y,B,l=.55);y+=14
 photos([('camera_shake_3',138,'(a)  camera_shake_3',1),('ceiling_2',1350,'(b)  ceiling_2',1),(plant,509,'(c)  plant_scene_1',1)])
 caption('Figure 1','RGB frames from the ETH3D benchmark [1]. We use these recordings to examine (a) how long a tracker has to recover, (b) whether a tracker can report success while its poses are inaccurate and (c) how dimming affects initialization and recovery.')
 cols(['#1   Introduction',
-'Monocular simultaneous localization and mapping (SLAM) uses images from a single camera to estimate its position and orientation, together called a pose, and to reconstruct the scene. A robot needs both a usable pose and some indication of when to trust it.',
-'In one camera-shake recording, ORB-SLAM3 achieved a position error of just 1.06 cm. It returned only 11 poses, all in the final 0.56 s of an 11.69 s sequence. A position score alone hides how little of the recording it covers.',
-'Errors can also go unnoticed during tracking. For example, the tracker may continue to match points while its estimated motion diverges from ground truth. We ask which systems lose localization, which continue with inaccurate poses and what the images reveal about each failure.'],
-['#1.1   Scope and contribution',
-'We compare a feature-based system with two systems that use learned visual representations. Each chooses its own keyframes, the images it retains to build a map. We align its estimates to a measured reference trajectory, or ground truth (GT), and preserve the time of each observation.',
-'We analyze 247 benchmark trials and 27 additional runs that record internal decisions. Repeating a run on the same images measures variability. All eleven recordings come from ETH3D [1]. The results describe these three implementations on these scenes.',
-'We first look for image and motion conditions that coincide with failures. We then modify images to test whether these conditions affect a given system. Finally, we follow one failure through the decisions that ORB-SLAM3 takes before creating a map.'],space=0)
+'Monocular simultaneous localization and mapping (SLAM) estimates the position and orientation of a moving camera from its images while building a map. Together, position and orientation define a pose.',
+'Consider the recording <i>camera_shake_1</i>. ORB-SLAM3 achieved a root mean square position error of 1.06 cm. All 11 poses used to compute that number came from the final 0.56 s of an 11.69 s recording. The score says little about the first eleven seconds.',
+'A tracker can also report success while its position estimate drifts. To tell whether two systems struggle with the same part of a recording, we need to know when they lost track, when their estimates were wrong and which frames we could actually score.'],
+['#1.1   Comparing failures on the same images',
+'We compare one system that matches hand-designed features with two that learn visual representations. Each selects its own keyframes, the images it uses to build the map. We match each estimated pose to the measured camera trajectory, or ground truth (GT), using the original image time.',
+'The study comprises 247 benchmark trials and 27 runs with additional internal measurements. Repeats show how results vary on identical images. All eleven recordings come from ETH3D [1].',
+'Our main comparison uses five runs per system on eight recordings. We first compare the timing of errors. We then test whether dimming the same images changes how the systems respond. In a final case study, we trace one failed start through the matching and reconstruction steps of ORB-SLAM3.'],space=0)
 end()
 
 begin(2,'2   Experimental design')
@@ -233,7 +233,7 @@ def labelgrid(x,t,w):
  rule(x,t,x+w,l=.8)
  return para(x,t+5,w,'Each run counts once per rule across maps and alignment views. Dashes indicate unavailable state evidence. Labels may overlap within a run.',9.5,11.6,0)
 cols([labelgrid],['#4.3   Shared and distinct outcomes',
-'Every system triggered F13 in all five runs on <i>ceiling_2</i> and <i>einstein_flashlight</i>. None of the ten comparisons showed a three-way overlap, even when we included intervals from either fit. On the first flashlight run, the detector flagged MASt3R at 0–2.73 s and ORB from 12.42 s. Sparse poses could hide other overlaps.',
+'All three systems triggered F13 in every repeat on <i>ceiling_2</i> and <i>einstein_flashlight</i>. MASt3R and VGGT intervals overlapped in all ten comparisons, even using only the global fit. No interval included all three systems under either fit or their union. On the first flashlight run, MASt3R triggered F13 at 0–2.73 s and ORB first did so at 12.42 s.',
 'On <i>kidnap_1</i>, ORB recovered in all five runs. MASt3R finished all five without confirmed recovery. On <i>ceiling_2</i>, MASt3R reported tracking on 1,525 of 1,535 frames in its first run despite sustained error.',
 '#4.4   Rule sensitivity',
 'Raising F13 thresholds to 30 cm and 15° changed the ORB count from 23 to 21. Limiting pose gaps to 0.25 s instead reduced the VGGT count from 25 to 20. All five lost detections were on <i>planar_2</i>. Tighter limits also remove observations.'],13.45,10.65,space=0)
@@ -266,9 +266,9 @@ cols(['#5.3   Low brightness across scenes',
 'On <i>plant_scene_1</i>, four of eleven dim windows and one of two brighter windows overlapped a failure. On <i>sofa_shake</i>, all nine did. On the global lighting sequence none of seven did. Both extremes give zero difference.',
 'Low texture had the largest positive ORB contrast shown here. The three individual differences were +64.7, +11.8 and 0 points. The ceiling recording accounts for most of that average.'],
 ['#5.4   Selective geometric support',
-'To score geometry, we require three pose errors from one continuous segment, with gaps up to 1 s including the window edges. Of 132 windows per method, eight were incomplete tails. The remaining 124 could qualify if the system supplied enough estimates.',
-'Only 31 windows qualified for ORB, 15 for MASt3R and 54 for VGGT. Just two, one and three recordings respectively had both dim and brighter windows with this support. The periods when tracking fails can also be the hardest to score.',
-'Across five repeats, all three systems had usable geometry in the same 2 s window 20 times on <i>ceiling_2</i> and never on <i>einstein_flashlight</i>. Shared windows need not contain a shared frame.'],space=0)
+'A 2 s window needs three pose errors from a continuous segment, with gaps of at most 1 s including its edges. Of 132 first-run windows per system, eight were incomplete. ORB qualified in 31, MASt3R in 15 and VGGT in 54.',
+'Across five repeats, only four windows in one recording, <i>ceiling_2</i>, qualified for all three systems. Each qualified five times. At 8–10 s all three triggered a geometric rule in every repeat. MASt3R showed sustained error, while VGGT showed scale drift.',
+'In the other windows (14–16, 16–18 and 20–22 s), VGGT triggered a geometric rule 15 times, ORB 14 and MASt3R none. A shared window does not imply identical errors or even identical frame times.'],space=0)
 end()
 
 begin(6,'6   Controlled changes to the input')
@@ -325,7 +325,7 @@ cols([scatter],['#7.3   Comparing the same pairs',
 'The diagnostic runs reproduced the tracking states and pose counts. The brighter run selected different output frames from its ordinary counterpart. The precise decision sequence applies to this trace.'],14,10.88,space=0)
 end()
 
-begin(8,'8   Discussion and conclusions')
+begin(8,'8   Discussion and conclusion')
 cols(['#8.1   When a successful start is wrong',
 'Would accepting more image pairs improve initialization? A useful start also requires physically plausible motion. We rendered a plane for 180 frames with identical camera rotations in three tests. Only the prescribed translation changed.',
 'In the rotation-only test, an instrumented ORB run accepted a nonzero translation direction with 554 inliers and 1.119° of estimated parallax. The simulated camera center never moved, so true parallax was zero. The position fit correctly declined to assign a score.'],
@@ -334,16 +334,14 @@ cols(['#8.1   When a successful start is wrong',
 'This result concerns a single rendered plane. Rendering artifacts and the choice of geometric model could affect the outcome. An evaluation based solely on successful starts would reward an incorrect translation estimate here.'])
 caption('Table 7','Planar motion controls, one baseline attempt per cell. Span is the GT center span. Parallax is the median angle between adjacent views of the sampled plane. Entries count GT-matched exports. Both “no submap” attempts fall outside Table 1.',5)
 table(['Motion','Span (cm)','Parallax','ORB-SLAM3','MASt3R-SLAM','VGGT-SLAM'],[[s,f"{a['span_m']*100:.2f}",f"{a['median_deg']:.4f}°"]+[a[m] for m in models] for s,a in zip(['Rotation only','Small translation','Larger translation'],controls)],[113,66,64,82,96,80],16.5,9.6)
-cols(['#8.3   Research priorities',
-'We prioritize tests that address the largest gaps in what we can observe across systems.',
-'<b>1. Can a tracker recognize its own errors?</b> Record the first pose and each correction. Compare confidence at delivery with the error at that time, particularly when the tracker reports success.',
-'<b>2. What counts as recovery?</b> Test whether accurate poses return after tracking resumes. Give each method the same time to recover and record any buffering delays.',
-'<b>3. Which pairs give a valid start?</b> Fix the reference images, vary the match threshold and measure false starts and subsequent accuracy.'],
-['#8.4   Limits of the evidence',
-'Two recordings consistently triggered sustained error in all three systems. Their flagged periods never overlapped across all three. A common label alone cannot identify a shared cause. On the plant scene, dimming affected both startup and recovery. Digital dimming cannot reproduce the full response of a camera to low light.',
-'All 11 recordings come from ETH3D. Moving objects remain unannotated. Sparse estimates and provisional rules limit prevalence estimates. Independent reviewers have yet to validate the labels.',
-'#Reproducibility',
-'The <a href="https://github.com/rayanesebti/slam-study"><u>companion repository</u></a> provides the numerical data, images and code. Install the listed dependencies and run <i>python reproduce.py</i> to rebuild the tables, figures and paper on a CPU.'],12.95,10.35,space=3)
+cols(['#8.3   What changed under dimming?',
+'Tracking loss near 15 s was common even in the original plant recording. Counting losses alone gives a difference of just one run. The distinction becomes clear after the disturbance. All four original losses ended in recovery. None of the five losses under dimming did, despite another 7.24 s at normal brightness.',
+'The initialization trace answers a separate question. When the entire recording was darker, ORB still found features in most images but rarely matched enough of them to attempt reconstruction.'],
+['#8.4   How far the results extend',
+'The learned systems returned poses on the darker plant recording. They selected different frames, so these observations cannot establish which system was more accurate. The repeated tests measure consistency on one scene. Digital dimming also changes contrast and cannot reproduce all effects of low light.',
+'All recordings come from one dataset. The failure rules await independent validation. Sparse estimates can hide overlap, and a final trajectory may include corrections made after the camera moved on.'],12.8,10.4,space=3)
+heading('8.5   Conclusion')
+y=para(L,y,U,'The same scenes challenged all three systems, but their errors coincided only in part. On the two recordings that consistently troubled all three, sustained errors overlapped in every repeat for MASt3R-SLAM and VGGT-SLAM, yet never for all three together. On the plant recording, dimming six seconds of video turned a brief interruption into a loss of tracking that lasted to the end. Reporting pose coverage and recovery time alongside trajectory error makes this difference visible.',10.8,13.35,7)
 heading('References')
 refs=[
 ('T. Schöps, T. Sattler and M. Pollefeys. BAD SLAM: Bundle Adjusted Direct RGB-D SLAM. CVPR, 2019. ETH3D SLAM training data.','https://www.eth3d.net/slam_datasets'),
@@ -356,6 +354,6 @@ for i,(s,url) in enumerate(refs,1):
  a=y;text(L,y+8,'['+str(i)+']',8.9,'B')
  y=para(L+17,y,U-17,s,9.1,10.6,3,0);c.linkURL(url,(L,H-y+2,B,H-a),relative=0,thickness=0)
 y+=3;rule(L,y,B,g=.35);y+=5
-y=para(L,y,U,'ETH3D images and adaptations [1] © ETH3D contributors, CC BY-NC-SA 4.0. Figure 4 reproduces digital dimming in the middle panel. Code, measurements and instructions are available at github.com/rayanesebti/slam-study.',8.9,10.5,0)
+y=para(L,y,U,'ETH3D images and adaptations [1] © ETH3D contributors, CC BY-NC-SA 4.0. Figure 4 reproduces digital dimming in the middle panel. Code and data at <a href="https://github.com/rayanesebti/slam-study"><u>github.com/rayanesebti/slam-study</u></a>.',8.9,10.5,0)
 end()
 c.save()

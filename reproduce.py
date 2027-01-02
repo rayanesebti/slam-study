@@ -11,4 +11,4 @@ with zipfile.ZipFile(root/'slam-study.zip') as package:
     package.extractall(target)
 study=target/'slam-study'
 subprocess.run([sys.executable,'reproduce.py',*sys.argv[1:]],cwd=study,check=True)
-print('Rebuilt report', study/'SLAM_report.pdf')
+print('Rebuilt report', study/'paper/SLAM_report.pdf')

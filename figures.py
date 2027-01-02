@@ -10,7 +10,7 @@ def label(x,y,s,z=18,k=ink,weight=400,align='start',family='Arial, sans-serif'):
 def rect(x,y,w,h,k):
  svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{k}"/>')
 def finish(file):
- Path(file).write_text('\n'.join(svg+['</svg>'])+'\n',encoding='utf-8')
+ (Path('paper/figures')/file).write_text('\n'.join(svg+['</svg>'])+'\n',encoding='utf-8')
 start(1200,610,'Failure labels on the eight repeated ETH3D recordings')
 label(40,54,'Which recordings repeatedly trigger a warning?',34,ink,700,family='Georgia, serif')
 label(40,90,'Each cell counts runs with evidence out of five attempts on the same recording.',21,grey)

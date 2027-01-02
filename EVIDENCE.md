@@ -12,11 +12,17 @@ A **detection** is an interval that meets a rule. One trial can have many detect
 |---|---|---|
 | pp. 1–2 · Figures 1–2, Table 1 | What did we evaluate? | [274 trial summaries](trials.csv) and [input frame identities](frames.csv). The main comparison uses the 120 rows marked `held-out-natural`. |
 | p. 3 · Table 2 | How many frames have a pose? | [Counts for five attempts](natural.csv), [map errors](accuracy.csv), [exact matches](overlap.csv) and [interpolated matches](grid.csv). |
-| p. 4 · Figure 3, Table 3 | Did failures overlap? | [Detected intervals](flags.csv), [run-level labels](run_labels.csv), [three-way intersections](timing.csv) and [time until the recording ends](loss_to_end.csv). |
-| p. 5 · Table 4 | Which conditions coincide with failure? | [Window measurements](windows.csv), [within-scene comparisons](condition_by_scene.csv), [all contrasts](condition_contrasts.csv) and [jointly evaluable windows](joint_windows.csv). |
+| p. 4 · Figure 3, Table 3 | Did failures overlap? | [Detected intervals](flags.csv), [run-level labels](run_labels.csv), [pairwise intersections](pairwise_timing.csv), [three-way intersections](timing.csv) and [time until the recording ends](loss_to_end.csv). |
+| p. 5 · Table 4 | Which conditions coincide with failure? | [Window measurements](windows.csv), [within-scene comparisons](condition_by_scene.csv), [all contrasts](condition_contrasts.csv) and [counts by recording](joint_windows.csv) and [shared windows](paired_windows.csv). |
 | p. 6 · Figure 4, Table 5 | Does tracking return? | [Original and dimmed trials](recovery_comparison.csv), [state and pose counts](late_recovery.csv), [blur](planar_blur.csv) and [learned methods](learned_diagnostics.csv). |
 | p. 7 · Figures 5–6, Table 6 | Why did the map fail to start? | [Frames 508–510](keyframes.csv), [matched image pairs](paired.csv), [attempt decisions](decisions.csv) and [rejection counts](gates.csv). |
 | p. 8 · Table 7 | Can a successful start be physically wrong? | [Planar motion tests](synthetic.csv). Two additional VGGT-SLAM attempts selected only one image each. Neither formed a submap, so the seven scored synthetic trials exclude them. |
+
+## Two timing tests
+
+**Sustained pose error (page 4).** For each recording and repeat, we compare the start and end times of F13 detections. Two intervals that only touch at an endpoint do not overlap. Filter the timing tables by `fit` before counting repeats.
+
+**Any geometric warning (page 5).** This broader test asks whether any rule from F05 to F14 triggered during the same two seconds. Only four intervals on one recording had enough observations from all three systems. The table contains 20 rows because each interval was observed in five repeats. At 8–10 seconds on `ceiling_2`, MASt3R-SLAM showed sustained error and VGGT-SLAM showed scale drift. The two systems can trigger different rules within the same window.
 
 ## Reading the data
 
@@ -30,8 +36,8 @@ A **detection** is an interval that meets a rule. One trial can have many detect
 
 ## What the code checks
 
-The complete source, inputs and fonts are in [slam-study.zip](slam-study.zip). The files shown on GitHub let you inspect individual results before downloading. The standard build verifies the input checksums, recomputes comparisons from trial records and windows, replays the ORB decision logic and regenerates the tables and figures. The [sensitivity table](sensitivity_counts.csv) compares counts under the fixed rules and 32 alternatives. Blank cells indicate an unsupported tracker-state rule.
+The standard build verifies the input checksums, recomputes comparisons from trial records and windows, replays the ORB decision logic and regenerates the tables and figures. The [sensitivity table](sensitivity_counts.csv) compares counts under the fixed rules and 32 alternatives. Blank cells indicate an unsupported tracker-state rule.
 
-The optional pose replay uses a compressed numerical dataset. For each sequence the clock rows contain image time, nearest reference time, position and quaternion in x, y, z, w order. Trial rows contain states and final estimates grouped by map. Each map row contains the frame index, position and quaternion. The replay applies the 10 ms cutoff, fits each map, checks every defined position and orientation RMSE and compares the times and labels of all detections. Its source files are `replay.py`, `upstream/metrics.py` and `upstream/events.py`.
+The optional pose replay uses a compressed numerical dataset. For each sequence the clock rows contain image time, nearest reference time, position and quaternion in x, y, z, w order. Trial rows contain states and final estimates grouped by map. Each map row contains the frame index, position and quaternion. The replay applies the 10 ms cutoff, fits each map, checks every defined position and orientation RMSE and compares the times and labels of all detections. Its source files are `src/replay.py`, `src/evaluator/metrics.py` and `src/evaluator/events.py`.
 
 The analysis starts with measured trajectories, tracker states, window flags and diagnostic observations. It uses the recorded interpolation and sensitivity outputs. It does not rerun image feature extraction, neural inference or the SLAM back ends. The package includes the [rule definitions](EVALUATOR.md), [condition definitions](CHARACTERIZATION.md) and [evaluation protocol](PROTOCOL.md).

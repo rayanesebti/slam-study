@@ -19,6 +19,7 @@ def summarize(read,save,models,labels,contrasts):
         t=at[r['sequence'],r['model'],r['attempt']]
         assert {e['label'] for e in flags[t['id']]}=={k for k in r if k.startswith('F') and r[k]==1}
     paired=[]
+    pairs=[]
     for s in sorted({t['sequence'] for t in natural}):
         for attempt in range(5):
             group=[at[s,m,attempt] for m in models]
@@ -26,6 +27,14 @@ def summarize(read,save,models,labels,contrasts):
                 spans=[[e for e in flags[t['id']] if e['label']=='F13' and view in ('either',e['view'])] for t in group]
                 overlaps=any(max(float(e['start_s']) for e in a)<min(float(e['end_s']) for e in a) for a in product(*spans))
                 paired.append(dict(sequence=s,attempt=attempt,fit=view,all_flagged=int(all(spans)),three_way_time_overlap=int(overlaps)))
+                for i,j in ((0,1),(0,2),(1,2)):
+                    overlap=any(max(float(a['start_s']),float(b['start_s'])) < min(float(a['end_s']),float(b['end_s'])) for a,b in product(spans[i],spans[j]))
+                    pairs.append(dict(sequence=s,attempt=attempt,fit=view,first=models[i],second=models[j],
+                                      both_flagged=int(bool(spans[i] and spans[j])),time_overlap=int(overlap)))
+    save('pairwise_timing',pairs)
+    for scene in ('ceiling_2','einstein_flashlight'):
+        learned=[p for p in pairs if p['sequence']==scene and p['first']==models[1] and p['fit']=='global']
+        assert len(learned)==5 and all(p['time_overlap'] for p in learned)
     save('timing',paired)
     assert sum(q['all_flagged'] for q in paired if q['fit']=='either')==10
     assert not any(q['three_way_time_overlap'] for q in paired)
@@ -59,9 +68,11 @@ def summarize(read,save,models,labels,contrasts):
     assert [r['F13'] for r in study if r['variant']=='F13_stricter']==[21,10,25]
     assert [r['F13'] for r in study if r['variant']=='gap_025']==[23,9,20]
     wins=[r for r in read('windows') if by_id[r['id']]['requested_seed']=='0']
+    states_by_time=defaultdict(dict)
     support=defaultdict(list)
     for w in read('windows'):
         t=by_id[w['id']]
+        states_by_time[t['sequence'],t['requested_seed'],float(w['t'])][t['model']]=w['geometric']
         support[t['sequence'],t['requested_seed'],w['t']].append(w['geometric']!='unsupported')
     joint=defaultdict(int)
     for (seq,attempt,start),states in support.items():
@@ -69,6 +80,19 @@ def summarize(read,save,models,labels,contrasts):
         joint[seq]+=int(all(states))
     assert joint['ceiling_2']==20 and joint['einstein_flashlight']==0
     save('joint_windows',[dict(sequence=k,comparable_windows=v) for k,v in joint.items()])
+    common=[dict(sequence=scene,attempt=attempt,start_s=start,end_s=start+2,**{m:values[m] for m in models})
+            for (scene,attempt,start),values in sorted(states_by_time.items())
+            if all(values[m] in ('failure','non_failure') for m in models)]
+    assert len(common)==20 and {r['start_s'] for r in common}=={8,14,16,20}
+    assert all(r['sequence']=='ceiling_2' for r in common)
+    for r in common:
+        if r['start_s']==8:
+            assert all(r[m]=='failure' for m in models)
+            for m,code in zip(models[1:],['F13','F06']):
+                run=at[r['sequence'],m,int(r['attempt'])]
+                assert any(f['label']==code and float(f['start_s'])<10 and float(f['end_s'])>8 for f in flags[run['id']])
+    assert [sum(r[m]=='failure' for r in common if r['start_s']!=8) for m in models]==[14,0,15]
+    save('paired_windows',common)
     assert len(wins)==396 and sum(w['full']=='True' for w in wins)==372
     for rec in contrasts:
         axis=rec['axis'];c=rec['condition'];eligible=0

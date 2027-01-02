@@ -2,47 +2,58 @@
 
 **Rayane Sebti** · Vision Algorithms for Mobile Robotics · ETH Zürich
 
-[Read the eight-page paper](SLAM_report.pdf) · [Explore the evidence](EVIDENCE.md) · [Reproduce the results](#reproduce-the-results)
+**When three monocular SLAM systems see the same images, do they make the same errors at the same time?**
+
+[Read the paper](SLAM_report.pdf) · [Find the data behind each figure](EVIDENCE.md) · [Run the analysis](#reproduce-the-results)
 
 <p align="center">
-  <img width="32%" src="camera_shake_3_138.png" alt="Blurred tabletop during rapid camera motion"/>
+  <img width="32%" src="camera_shake_3_138.png" alt="Tabletop blurred by camera motion"/>
   <img width="32%" src="ceiling_2_1350.png" alt="Bright strip light against a dark ceiling"/>
   <img width="32%" src="plant_scene_1_509.png" alt="Sofa and table at frame 509 of the initialization test"/>
 </p>
 
-*ETH3D input frames from camera_shake_3, ceiling_2 and plant_scene_1, from left to right.*
+*ETH3D frames from camera_shake_3, ceiling_2 and plant_scene_1, from left to right.*
 
-**How can a system achieve a position error of 1.06 cm and still miss most of a recording?** On `camera_shake_1`, ORB-SLAM3 returned only 11 camera poses. All came from the last 0.56 seconds. The error score describes that short interval.
+On `camera_shake_1`, ORB-SLAM3 achieved a position error of **1.06 cm**. All 11 estimates came from the last **0.56 seconds** of an 11.69-second recording. The score tells us nothing about the first eleven seconds.
 
-We compare **ORB-SLAM3, MASt3R-SLAM and VGGT-SLAM 2.0**. Each estimates a camera’s position and orientation from a sequence of images. We ask when it returns an estimate, whether its tracker reports success and how closely the estimate matches the measured camera motion.
+We compared ORB-SLAM3, MASt3R-SLAM and VGGT-SLAM 2.0 on 11 ETH3D recordings. Each estimates the position and orientation of a moving camera from images. We kept the time of each estimate so we could compare errors and see how long the camera went untracked.
 
-## Which failures recur?
+## The same scenes, different timing
 
-We used three ETH3D recordings to develop the evaluation. We then fixed the rules and ran each system five times on eight further recordings. The chart summarizes these **120 runs**. A cell counts how many runs triggered a rule at least once. The two columns on the left use tracking states. The three on the right use pose errors.
+We used three recordings to develop the evaluation. We then fixed the rules and ran each system five times on eight other recordings, giving **120 runs** in the main comparison.
 
-![Repeated loss without confirmed recovery and sustained pose error on eight recordings](patterns.svg)
+![Runs with a tracking loss still unresolved at the end or a sustained pose error](patterns.svg)
 
-On `sofa_shake`, ORB-SLAM3 never initialized in five attempts. It therefore had no trajectory to score. A zero in the pose-error columns can mean that the system supplied too little information. On `ceiling_2`, MASt3R-SLAM reported tracking on 1,525 of 1,535 frames in its first run, yet the trajectory contained sustained error.
+Two recordings stand out. On `ceiling_2` and `einstein_flashlight`, all three systems showed sustained pose error in every repeat. We flagged errors above 20 cm in position or 10° in orientation that persisted for at least half a second. The [full rule](EVALUATOR.md) specifies when an error ends.
 
-## Did the systems fail at the same time?
+![Sustained error intervals in the first 15 seconds of the flashlight recording](timing.svg)
 
-![First 15 seconds of the flashlight sequence, with separate bars for each system](timing.svg)
+**MASt3R-SLAM and VGGT-SLAM had overlapping error intervals in all ten comparisons. We found no interval of sustained error shared by all three systems.** In the first flashlight run, MASt3R-SLAM’s first interval ended at 2.73 seconds. ORB-SLAM3’s began at 12.42 seconds.
 
-All three systems triggered the sustained-error rule in every run on `ceiling_2` and `einstein_flashlight`. Across these ten comparisons, **none had a time interval flagged for all three systems at once**. This leaves open the possibility of undetected overlap. The systems selected different frames, and only 21 of 40 recording–repeat combinations provided even one exact three-way pose match. The maximum was three. We therefore report each system’s errors with its own observation counts.
+Pale stretches in the figure can also mean missing estimates. The systems choose different images to keep. At most three frames in any repeat had a matched pose from all three systems. These data cannot tell us which system was most accurate over the entire recording.
 
-[Counts by recording](patterns.csv) · [Individual runs](run_labels.csv) · [Timing comparisons](timing.csv) · [Condition associations](condition_contrasts.csv)
+[Per-run labels](run_labels.csv) · [Pairwise overlap](pairwise_timing.csv) · [Three-way overlap](timing.csv) · [Two-second windows](paired_windows.csv)
 
-## What changed when the images were darker?
+## What dimming changed
 
-![ORB-SLAM3 initialization and loss of tracking when the image intensity was reduced for six seconds](recovery.svg)
+On `plant_scene_1`, ORB-SLAM3 often lost tracking near 15 seconds. We replayed the same images after reducing their pixel values to 60% from 14 to 20 seconds.
 
-**After initialization.** On the unchanged `plant_scene_1` recording, ORB-SLAM3 briefly lost tracking near 15 seconds in four of five runs. All four recovered by 17.26 seconds. When we reduced pixel values to 60% between 14 and 20 seconds, all five runs lost tracking at 14.75 seconds. None recovered before the recording ended at 27.24 seconds.
+| Input | Lost tracking during the interval | Recovered by the end |
+|---|---:|---:|
+| Original | 4 of 5 runs | 4 of 4 losses |
+| Dimmed for six seconds | 5 of 5 runs | 0 of 5 losses |
 
-**During initialization.** In a separate experiment we dimmed the entire recording. At 90% intensity, ORB-SLAM3 returned 66–76 poses across five runs. At 80%, it returned none. Both learned systems still supplied poses. The outcome depended on the scene. ORB-SLAM3 returned 101 matched poses in a single test at 40% intensity on `planar_2`.
+![Tracking before, during and after the six-second change in intensity](recovery.svg)
 
-**Inside ORB-SLAM3.** In an instrumented run at 80%, 715 of 740 images contained more than 100 detected features. Matching those features across images was harder. Of 363 attempts, 347 fell short of 100 matches. Geometric checks rejected the remaining 16. Page 7 follows the decision across three frames.
+The original recording was already difficult. **The clearest change was that ORB-SLAM3 stopped recovering.** It had another 7.24 seconds at normal brightness in each run.
 
-[Ten recovery runs](recovery_comparison.csv) · [Input changes](interventions.csv) · [Initialization checks](gates.csv) · [Synthetic controls](synthetic.csv)
+A separate test asked why the system sometimes failed to start. When we dimmed the entire recording to 80%, ORB-SLAM3 never initialized in five attempts. Both learned systems still returned poses. In one instrumented ORB-SLAM3 run, 715 of 740 images had over 100 detected features. The bottleneck was matching them across images. Only 16 of 363 attempts reached the geometric checks, and those checks rejected all 16. Page 7 of the paper follows the decision across three consecutive frames.
+
+[Recovery times](recovery_comparison.csv) · [Input changes](interventions.csv) · [Matching and reconstruction](gates.csv)
+
+## Conclusion
+
+A shared failure label identified difficult recordings, but it could not tell us when the systems went wrong. The dimming experiment showed why timing matters. A count of tracking losses would put the original and dimmed runs almost level, even though only the original runs recovered. Reporting **which frames have a pose and how long recovery takes** distinguishes a short interruption from losing localization for the rest of the run.
 
 ## Reproduce the results
 
@@ -64,7 +75,9 @@ python3.12 -m venv .venv
 .venv/bin/python reproduce.py
 ~~~
 
-The launcher verifies the [reproduction package](slam-study.zip) and paper against [SHA256SUMS](SHA256SUMS), then creates a new `replay-…/slam-study/` folder. It prints the path to the rebuilt PDF. The tables are in that folder’s `results/` directory. To modify the analysis, edit the files inside that folder and run its build script. To include the trajectory replay, append `--poses` to the last command. The replay checks 274 trials, 930 defined position or orientation errors and 1,767 timed detections. Several detections can describe the same failure.
+The build verifies the [complete study](slam-study.zip) and extracts it into a fresh `replay-…/slam-study/` directory. Inside it, `paper/` contains the PDF and figures, `docs/` explains the methods, `src/` holds the analysis, `data/` contains the measurements and `results/` holds the tables. To edit the analysis, work in that directory and run its `reproduce.py`. To include the trajectory replay, append `--poses` to the last command. The replay checks 274 trials, 930 defined position or orientation errors and 1,767 timed detections. Several detections can describe the same failure.
+
+[Analysis code](analysis.py) · [Trial summaries](trials.csv) · [Results](patterns.csv) · [Evaluation protocol](PROTOCOL.md)
 
 ### Scope and attribution
 

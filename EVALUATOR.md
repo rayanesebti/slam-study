@@ -1,6 +1,6 @@
 # Trajectory metrics and failure rules
 
-This reference describes protocol 2 in the evaluator (`upstream/evaluate.py` in the reproduction package), metric implementation (`upstream/metrics.py` in the reproduction package), failure rules (`upstream/events.py` in the reproduction package) and provisional configuration (`upstream/provisional.json` in the reproduction package). All thresholds below are development values. The mathematical trajectory quantities are conventional, while the support policy, event rules and empirical thresholds are benchmark choices.
+This reference describes protocol 2 in the evaluator, metric implementation, failure rules and provisional configuration. All thresholds below are development values. The mathematical trajectory quantities are conventional, while the support policy, event rules and empirical thresholds are benchmark choices.
 
 ## Time, support and alignment
 
@@ -54,3 +54,5 @@ Continuous geometric rules marked **episode** enter when the signal is strictly 
 
 Within a map and view, overlapping detections for one label merge into an evidence record containing peak/support/threshold evidence. The report has separate evidence and temporal-interval counts. The temporal count unions all genuinely overlapping evidence intervals within the run, across labels and views. Touching intervals remain distinct. A union can combine multiple physical events and disjoint detections can describe one physical event. The physical event count stays null. Recovery stays attached to each evidence record. Association uses the temporal groups for summary and retains individual evidence context for inspection.
 
+
+Implementation and configuration files are in `src/evaluator/` in the [complete study](slam-study.zip).

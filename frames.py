@@ -8,7 +8,7 @@ for seq,indices in selection.items():
   rows=z.read(seq+'/rgb.txt').decode().splitlines()
   for i in indices:
    stamp,name=rows[i].split()
-   b=z.read(seq+'/'+name); target=f'images/{seq}_{i}.png'
+   b=z.read(seq+'/'+name); target=f'paper/images/{seq}_{i}.png'
    Path(target).write_bytes(b)
    records.append([target,seq,i,stamp,name,hashlib.sha256(b).hexdigest()])
 with open('data/frames.csv','w',newline='') as f:

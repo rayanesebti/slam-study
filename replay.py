@@ -3,8 +3,8 @@ from pathlib import Path
 import sys, json, gzip, csv
 from collections import defaultdict
 import numpy as np
-root = Path(__file__).resolve().parent
-sys.path.insert(0, str(root / 'upstream'))
+root = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(root / 'src/evaluator'))
 from metrics import evaluate
 from events import operational, geometric
 from evaluate import annotate
@@ -14,7 +14,7 @@ def rows(name):
         return list(csv.DictReader(f))
 
 def check():
-    config=json.loads((root/'upstream/provisional.json').read_text())
+    config=json.loads((root/'src/evaluator/provisional.json').read_text())
     with gzip.open(root/'data/observations.json.gz','rt') as f:
         saved=json.load(f)
     by_id=defaultdict(list)
