@@ -1,0 +1,26 @@
+{
+  "low": {
+    "frames": 180,
+    "span_m": 0.032294021468639,
+    "adjacent_parallax_median_deg": 0.02234461676613186,
+    "adjacent_parallax_p95_deg": 0.02943384238441963,
+    "adjacent_rotation_median_deg": 0.3487823687206273,
+    "source_texture_sha256": "c79061e1dc832fc473d7c2b9af2ff223d7ed94b0b7389149506ff0250adb6e7f"
+  },
+  "rotation": {
+    "frames": 180,
+    "span_m": 0.0,
+    "adjacent_parallax_median_deg": 0.0,
+    "adjacent_parallax_p95_deg": 0.0,
+    "adjacent_rotation_median_deg": 0.3487823687206273,
+    "source_texture_sha256": "c79061e1dc832fc473d7c2b9af2ff223d7ed94b0b7389149506ff0250adb6e7f"
+  },
+  "translation_control": {
+    "frames": 180,
+    "span_m": 0.516704343498225,
+    "adjacent_parallax_median_deg": 0.3556907469410431,
+    "adjacent_parallax_p95_deg": 0.4699000734727965,
+    "adjacent_rotation_median_deg": 0.3487823687206273,
+    "source_texture_sha256": "c79061e1dc832fc473d7c2b9af2ff223d7ed94b0b7389149506ff0250adb6e7f"
+  }
+}

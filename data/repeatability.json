@@ -1,0 +1,2998 @@
+[
+  {
+    "sequence": "camera_shake_3",
+    "model": "MASt3R-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.017544029331938552
+        },
+        "operational_states": {
+          "tracking": 274,
+          "relocalizing": 11
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F03": 2
+        },
+        "observed_recovery_median_s": 1.050602913000148,
+        "elapsed_s": 39.91374370400081,
+        "sampled_peak_board_mib": 7087
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.01728431581527741
+        },
+        "operational_states": {
+          "tracking": 273,
+          "relocalizing": 12
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F03": 2
+        },
+        "observed_recovery_median_s": 1.050602913000148,
+        "elapsed_s": 39.28690067400021,
+        "sampled_peak_board_mib": 6946
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.01802585097020763
+        },
+        "operational_states": {
+          "tracking": 273,
+          "relocalizing": 12
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F03": 2
+        },
+        "observed_recovery_median_s": 1.0690345765001439,
+        "elapsed_s": 39.28324188199986,
+        "sampled_peak_board_mib": 6882
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.017879542952738314
+        },
+        "operational_states": {
+          "tracking": 274,
+          "relocalizing": 11
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F03": 2
+        },
+        "observed_recovery_median_s": 1.050602913000148,
+        "elapsed_s": 39.28054986200004,
+        "sampled_peak_board_mib": 7012
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.01776364298135683
+        },
+        "operational_states": {
+          "tracking": 273,
+          "relocalizing": 12
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F03": 2
+        },
+        "observed_recovery_median_s": 1.050602913000148,
+        "elapsed_s": 39.42323325699908,
+        "sampled_peak_board_mib": 6946
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.01728431581527741,
+      0.01802585097020763
+    ],
+    "coverage": [
+      51,
+      51,
+      51,
+      51,
+      51
+    ],
+    "union_s": [
+      2.101205826000296,
+      2.101205826000296,
+      2.1380691530002878,
+      2.101205826000296,
+      2.101205826000296
+    ]
+  },
+  {
+    "sequence": "camera_shake_3",
+    "model": "ORB-SLAM3",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "map_0": 0.015237245865155324
+        },
+        "operational_states": {
+          "initializing": 249,
+          "tracking": 25,
+          "recently_lost": 11
+        },
+        "initialization_s": 9.436995983000088,
+        "labels": {
+          "F02": 1,
+          "F13": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 9.436995983000088,
+        "elapsed_s": 18.1175382349993,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "map_0": 0.018733394934099062
+        },
+        "operational_states": {
+          "initializing": 249,
+          "tracking": 25,
+          "recently_lost": 11
+        },
+        "initialization_s": 9.436995983000088,
+        "labels": {
+          "F02": 1,
+          "F13": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 9.436995983000088,
+        "elapsed_s": 18.073943523999333,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "map_0": 0.015237245865155324
+        },
+        "operational_states": {
+          "initializing": 249,
+          "tracking": 25,
+          "recently_lost": 11
+        },
+        "initialization_s": 9.436995983000088,
+        "labels": {
+          "F02": 1,
+          "F13": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 9.436995983000088,
+        "elapsed_s": 18.065577895999013,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "map_0": 0.015237245865155324
+        },
+        "operational_states": {
+          "initializing": 249,
+          "tracking": 25,
+          "recently_lost": 11
+        },
+        "initialization_s": 9.436995983000088,
+        "labels": {
+          "F02": 1,
+          "F13": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 9.436995983000088,
+        "elapsed_s": 17.821414029998778,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "map_0": 0.015237245865155324
+        },
+        "operational_states": {
+          "initializing": 249,
+          "tracking": 25,
+          "recently_lost": 11
+        },
+        "initialization_s": 9.436995983000088,
+        "labels": {
+          "F02": 1,
+          "F13": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 9.436995983000088,
+        "elapsed_s": 18.171299468998768,
+        "sampled_peak_board_mib": null
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.015237245865155324,
+      0.018733394934099062
+    ],
+    "coverage": [
+      17,
+      20,
+      17,
+      17,
+      17
+    ],
+    "union_s": [
+      10.690346956000212,
+      10.690346956000212,
+      10.690346956000212,
+      10.690346956000212,
+      10.690346956000212
+    ]
+  },
+  {
+    "sequence": "camera_shake_3",
+    "model": "VGGT-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "graph": 0.08058948623271048
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 2,
+          "F11": 2,
+          "F10": 2,
+          "F06": 2,
+          "F07": 2
+        },
+        "observed_recovery_median_s": 4.036527514500449,
+        "elapsed_s": 24.63671005099968,
+        "sampled_peak_board_mib": 6964
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "graph": 0.08058948623271048
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 2,
+          "F11": 2,
+          "F10": 2,
+          "F06": 2,
+          "F07": 2
+        },
+        "observed_recovery_median_s": 4.036527514500449,
+        "elapsed_s": 24.48980120699889,
+        "sampled_peak_board_mib": 6867
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "graph": 0.08058948623271048
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 2,
+          "F11": 2,
+          "F10": 2,
+          "F06": 2,
+          "F07": 2
+        },
+        "observed_recovery_median_s": 4.036527514500449,
+        "elapsed_s": 24.397385034000763,
+        "sampled_peak_board_mib": 6867
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "graph": 0.08058948623271048
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 2,
+          "F11": 2,
+          "F10": 2,
+          "F06": 2,
+          "F07": 2
+        },
+        "observed_recovery_median_s": 4.036527514500449,
+        "elapsed_s": 24.394819985998765,
+        "sampled_peak_board_mib": 6867
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "graph": 0.08058948623271048
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 2,
+          "F11": 2,
+          "F10": 2,
+          "F06": 2,
+          "F07": 2
+        },
+        "observed_recovery_median_s": 4.036527514500449,
+        "elapsed_s": 24.394028808001167,
+        "sampled_peak_board_mib": 6867
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.08058948623271048,
+      0.08058948623271048
+    ],
+    "coverage": [
+      110,
+      110,
+      110,
+      110,
+      110
+    ],
+    "union_s": [
+      10.542894125000203,
+      10.542894125000203,
+      10.542894125000203,
+      10.542894125000203,
+      10.542894125000203
+    ]
+  },
+  {
+    "sequence": "ceiling_2",
+    "model": "MASt3R-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.11222989903678747
+        },
+        "operational_states": {
+          "tracking": 1525,
+          "relocalizing": 10
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F13": 9,
+          "F10": 2,
+          "F09": 1,
+          "F06": 2
+        },
+        "observed_recovery_median_s": 6.045604705999722,
+        "elapsed_s": 112.17398092299845,
+        "sampled_peak_board_mib": 7219
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.11975548685411048
+        },
+        "operational_states": {
+          "tracking": 1526,
+          "relocalizing": 9
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F13": 8,
+          "F10": 2,
+          "F09": 1,
+          "F06": 2
+        },
+        "observed_recovery_median_s": 6.045604705999722,
+        "elapsed_s": 111.5227109539992,
+        "sampled_peak_board_mib": 7271
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.11975548685411048
+        },
+        "operational_states": {
+          "tracking": 1526,
+          "relocalizing": 9
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F13": 8,
+          "F10": 2,
+          "F09": 1,
+          "F06": 2
+        },
+        "observed_recovery_median_s": 6.045604705999722,
+        "elapsed_s": 111.74619557799997,
+        "sampled_peak_board_mib": 7271
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.11975548685411048
+        },
+        "operational_states": {
+          "tracking": 1526,
+          "relocalizing": 9
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F13": 8,
+          "F10": 2,
+          "F09": 1,
+          "F06": 2
+        },
+        "observed_recovery_median_s": 6.045604705999722,
+        "elapsed_s": 111.51150138699813,
+        "sampled_peak_board_mib": 7271
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.11969995186205636
+        },
+        "operational_states": {
+          "tracking": 1526,
+          "relocalizing": 9
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F13": 8,
+          "F10": 2,
+          "F09": 1,
+          "F06": 2
+        },
+        "observed_recovery_median_s": 6.045604705999722,
+        "elapsed_s": 111.82737160800025,
+        "sampled_peak_board_mib": 7069
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.11222989903678747,
+      0.11975548685411048
+    ],
+    "coverage": [
+      78,
+      82,
+      82,
+      82,
+      82
+    ],
+    "union_s": [
+      18.542312621999372,
+      18.468585492000784,
+      18.468585492000784,
+      18.468585492000784,
+      18.468585492000784
+    ]
+  },
+  {
+    "sequence": "ceiling_2",
+    "model": "ORB-SLAM3",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "map_0": 0.24763076010469728
+        },
+        "operational_states": {
+          "initializing": 790,
+          "tracking": 662,
+          "recently_lost": 82,
+          "not_started": 1
+        },
+        "initialization_s": 4.239296197998556,
+        "labels": {
+          "F02": 1,
+          "F08": 5,
+          "F09": 9,
+          "F13": 6,
+          "F06": 2,
+          "F10": 10,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 3.6126174930013804,
+        "elapsed_s": 79.04075428999931,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "map_0": 0.25788391442599257
+        },
+        "operational_states": {
+          "initializing": 790,
+          "tracking": 662,
+          "recently_lost": 82,
+          "not_started": 1
+        },
+        "initialization_s": 4.239296197998556,
+        "labels": {
+          "F02": 1,
+          "F08": 4,
+          "F09": 9,
+          "F13": 6,
+          "F11": 2,
+          "F10": 10,
+          "F06": 2,
+          "F07": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 2.3408287764996203,
+        "elapsed_s": 79.11555045599926,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "map_0": 0.33263797953621804
+        },
+        "operational_states": {
+          "initializing": 793,
+          "tracking": 659,
+          "recently_lost": 82,
+          "not_started": 1
+        },
+        "initialization_s": 4.239296197998556,
+        "labels": {
+          "F02": 1,
+          "F08": 5,
+          "F09": 8,
+          "F13": 6,
+          "F06": 2,
+          "F11": 1,
+          "F05": 5,
+          "F10": 10,
+          "F07": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 3.6126174929995614,
+        "elapsed_s": 78.56258334000086,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "map_0": 0.3102251515626528
+        },
+        "operational_states": {
+          "initializing": 790,
+          "tracking": 662,
+          "recently_lost": 82,
+          "not_started": 1
+        },
+        "initialization_s": 4.239296197998556,
+        "labels": {
+          "F02": 1,
+          "F08": 6,
+          "F09": 9,
+          "F13": 6,
+          "F06": 2,
+          "F10": 10,
+          "F07": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 3.6863443849997566,
+        "elapsed_s": 78.70659936800075,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "map_0": 0.07428707269779428
+        },
+        "operational_states": {
+          "initializing": 790,
+          "tracking": 662,
+          "recently_lost": 82,
+          "not_started": 1
+        },
+        "initialization_s": 4.239296197998556,
+        "labels": {
+          "F02": 1,
+          "F08": 2,
+          "F06": 2,
+          "F09": 2,
+          "F11": 1,
+          "F13": 1,
+          "F10": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 1.3639476299995295,
+        "elapsed_s": 78.51107054099703,
+        "sampled_peak_board_mib": null
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.07428707269779428,
+      0.33263797953621804
+    ],
+    "coverage": [
+      198,
+      214,
+      212,
+      216,
+      141
+    ],
+    "union_s": [
+      55.99557185099911,
+      56.106162071000654,
+      55.70066428199971,
+      55.8481180669969,
+      39.296432018001724
+    ]
+  },
+  {
+    "sequence": "ceiling_2",
+    "model": "VGGT-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "graph": 0.4378318881361004
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 9,
+          "F10": 22,
+          "F06": 16,
+          "F07": 10,
+          "F11": 17,
+          "F09": 12,
+          "F08": 10
+        },
+        "observed_recovery_median_s": 1.9537622919997375,
+        "elapsed_s": 45.351191439000104,
+        "sampled_peak_board_mib": 6941
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "graph": 0.4378318881361004
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 9,
+          "F10": 22,
+          "F06": 16,
+          "F07": 10,
+          "F11": 17,
+          "F09": 12,
+          "F08": 10
+        },
+        "observed_recovery_median_s": 1.9537622919997375,
+        "elapsed_s": 44.924329462999594,
+        "sampled_peak_board_mib": 6870
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "graph": 0.4378318881361004
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 9,
+          "F10": 22,
+          "F06": 16,
+          "F07": 10,
+          "F11": 17,
+          "F09": 12,
+          "F08": 10
+        },
+        "observed_recovery_median_s": 1.9537622919997375,
+        "elapsed_s": 44.92290695400152,
+        "sampled_peak_board_mib": 6870
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "graph": 0.4378318881361004
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 9,
+          "F10": 22,
+          "F06": 16,
+          "F07": 10,
+          "F11": 17,
+          "F09": 12,
+          "F08": 10
+        },
+        "observed_recovery_median_s": 1.9537622919997375,
+        "elapsed_s": 44.90315348900185,
+        "sampled_peak_board_mib": 6869
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "graph": 0.4378318881361004
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 9,
+          "F10": 22,
+          "F06": 16,
+          "F07": 10,
+          "F11": 17,
+          "F09": 12,
+          "F08": 10
+        },
+        "observed_recovery_median_s": 1.9537622919997375,
+        "elapsed_s": 45.06255300799967,
+        "sampled_peak_board_mib": 6870
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.4378318881361004,
+      0.4378318881361004
+    ],
+    "coverage": [
+      229,
+      229,
+      229,
+      229,
+      229
+    ],
+    "union_s": [
+      54.74221420200047,
+      54.74221420200047,
+      54.74221420200047,
+      54.74221420200047,
+      54.74221420200047
+    ]
+  },
+  {
+    "sequence": "einstein_flashlight",
+    "model": "MASt3R-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.07033693303299106
+        },
+        "operational_states": {
+          "tracking": 78,
+          "relocalizing": 1773
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F13": 2,
+          "F07": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 370.2755827639994,
+        "sampled_peak_board_mib": 6885
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.07033693303299106
+        },
+        "operational_states": {
+          "tracking": 78,
+          "relocalizing": 1773
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F13": 2,
+          "F07": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 357.10947596999904,
+        "sampled_peak_board_mib": 6814
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.07033693303299106
+        },
+        "operational_states": {
+          "tracking": 78,
+          "relocalizing": 1773
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F13": 2,
+          "F07": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 359.365540204999,
+        "sampled_peak_board_mib": 6813
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.07033693303299106
+        },
+        "operational_states": {
+          "tracking": 78,
+          "relocalizing": 1773
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F13": 2,
+          "F07": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 357.0566922770013,
+        "sampled_peak_board_mib": 6813
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.07033693303299106
+        },
+        "operational_states": {
+          "tracking": 78,
+          "relocalizing": 1773
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F13": 2,
+          "F07": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 357.502194364999,
+        "sampled_peak_board_mib": 6814
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.07033693303299106,
+      0.07033693303299106
+    ],
+    "coverage": [
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "union_s": [
+      68.19730472600077,
+      68.19730472600077,
+      68.19730472600077,
+      68.19730472600077,
+      68.19730472600077
+    ]
+  },
+  {
+    "sequence": "einstein_flashlight",
+    "model": "ORB-SLAM3",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "map_0": 0.020370474799755664,
+          "map_1": 0.052004947844594814
+        },
+        "operational_states": {
+          "initializing": 1391,
+          "tracking": 294,
+          "recently_lost": 164,
+          "not_started": 2
+        },
+        "initialization_s": 12.422968626000511,
+        "labels": {
+          "F02": 1,
+          "F13": 3,
+          "F03": 1,
+          "F10": 4,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 14.855953574000523,
+        "elapsed_s": 97.19028734899985,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "map_0": 0.021396425885612812,
+          "map_1": 0.053207405569011594
+        },
+        "operational_states": {
+          "initializing": 1391,
+          "tracking": 294,
+          "recently_lost": 164,
+          "not_started": 2
+        },
+        "initialization_s": 12.422968626000511,
+        "labels": {
+          "F02": 1,
+          "F13": 3,
+          "F03": 1,
+          "F10": 1,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 14.855953574000523,
+        "elapsed_s": 98.56216418799886,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "map_0": 0.02115040306349376,
+          "map_1": 0.05651948929233709
+        },
+        "operational_states": {
+          "initializing": 1391,
+          "tracking": 294,
+          "recently_lost": 164,
+          "not_started": 2
+        },
+        "initialization_s": 12.422968626000511,
+        "labels": {
+          "F02": 1,
+          "F13": 3,
+          "F03": 1,
+          "F06": 2,
+          "F10": 4,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 14.855953574000523,
+        "elapsed_s": 98.11007851700197,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "map_0": 0.024295869825697813,
+          "map_1": 0.0649827006546752,
+          "map_2": 0.02347886191602222
+        },
+        "operational_states": {
+          "initializing": 1264,
+          "tracking": 338,
+          "recently_lost": 246,
+          "not_started": 3
+        },
+        "initialization_s": 12.422968626000511,
+        "labels": {
+          "F02": 1,
+          "F13": 4,
+          "F11": 2,
+          "F03": 2,
+          "F10": 2,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 12.422968626000511,
+        "elapsed_s": 98.27394542899856,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "map_0": 0.0191815257126712,
+          "map_1": 0.05368068475471802,
+          "map_2": 0.013215301616830755
+        },
+        "operational_states": {
+          "initializing": 1283,
+          "tracking": 320,
+          "recently_lost": 245,
+          "not_started": 3
+        },
+        "initialization_s": 12.422968626000511,
+        "labels": {
+          "F02": 1,
+          "F13": 4,
+          "F03": 2,
+          "F10": 1,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 12.422968626000511,
+        "elapsed_s": 98.22032519500135,
+        "sampled_peak_board_mib": null
+      }
+    ],
+    "map_counts": [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "eval_maps_rmse_range_m": [
+      0.0191815257126712,
+      0.03883494617791543
+    ],
+    "coverage": [
+      38,
+      35,
+      39,
+      54,
+      53
+    ],
+    "union_s": [
+      60.97207689300103,
+      59.3869504940003,
+      60.71403312700022,
+      60.05049228600092,
+      59.53440403900095
+    ]
+  },
+  {
+    "sequence": "einstein_flashlight",
+    "model": "VGGT-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "graph": 0.14085650770278704
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F10": 8,
+          "F13": 4,
+          "F07": 2,
+          "F09": 2,
+          "F11": 2
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 24.340430300999287,
+        "sampled_peak_board_mib": 6874
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "graph": 0.14085650770278704
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F10": 8,
+          "F13": 4,
+          "F07": 2,
+          "F09": 2,
+          "F11": 2
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 24.18609092800034,
+        "sampled_peak_board_mib": 6860
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "graph": 0.14085650770278704
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F10": 8,
+          "F13": 4,
+          "F07": 2,
+          "F09": 2,
+          "F11": 2
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 24.198644672000228,
+        "sampled_peak_board_mib": 6860
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "graph": 0.14085650770278704
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F10": 8,
+          "F13": 4,
+          "F07": 2,
+          "F09": 2,
+          "F11": 2
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 24.236383305000345,
+        "sampled_peak_board_mib": 6860
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "graph": 0.14085650770278704
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F10": 8,
+          "F13": 4,
+          "F07": 2,
+          "F09": 2,
+          "F11": 2
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 24.248948215998098,
+        "sampled_peak_board_mib": 6860
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.14085650770278704,
+      0.14085650770278704
+    ],
+    "coverage": [
+      23,
+      23,
+      23,
+      23,
+      23
+    ],
+    "union_s": [
+      3.7600679400002264,
+      3.7600679400002264,
+      3.7600679400002264,
+      3.7600679400002264,
+      3.7600679400002264
+    ]
+  },
+  {
+    "sequence": "einstein_global_light_changes_2",
+    "model": "MASt3R-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.031035655613575675
+        },
+        "operational_states": {
+          "tracking": 471
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 36.66333189899888,
+        "sampled_peak_board_mib": 6640
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.031035655613575675
+        },
+        "operational_states": {
+          "tracking": 471
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 35.82126078499641,
+        "sampled_peak_board_mib": 6625
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.031035655613575675
+        },
+        "operational_states": {
+          "tracking": 471
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 35.817733551000856,
+        "sampled_peak_board_mib": 6625
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.031035655613575675
+        },
+        "operational_states": {
+          "tracking": 471
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 35.87666461999834,
+        "sampled_peak_board_mib": 6625
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.031035655613575675
+        },
+        "operational_states": {
+          "tracking": 471
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 35.9608137230025,
+        "sampled_peak_board_mib": 6625
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.031035655613575675,
+      0.031035655613575675
+    ],
+    "coverage": [
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "union_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "sequence": "einstein_global_light_changes_2",
+    "model": "ORB-SLAM3",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "map_0": 0.005606958636692387
+        },
+        "operational_states": {
+          "initializing": 6,
+          "tracking": 465
+        },
+        "initialization_s": 0.2211804389999088,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 23.63049452300038,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "map_0": 0.005860611016128437
+        },
+        "operational_states": {
+          "initializing": 6,
+          "tracking": 465
+        },
+        "initialization_s": 0.2211804389999088,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 23.785864959998435,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "map_0": 0.005902003051705979
+        },
+        "operational_states": {
+          "initializing": 6,
+          "tracking": 465
+        },
+        "initialization_s": 0.2211804389999088,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 23.680049091999535,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "map_0": 0.005760163987887791
+        },
+        "operational_states": {
+          "initializing": 6,
+          "tracking": 465
+        },
+        "initialization_s": 0.2211804389999088,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 23.681333790998906,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "map_0": 0.005532297840511044
+        },
+        "operational_states": {
+          "initializing": 6,
+          "tracking": 465
+        },
+        "initialization_s": 0.2211804389999088,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 23.48220748699896,
+        "sampled_peak_board_mib": null
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.005532297840511044,
+      0.005902003051705979
+    ],
+    "coverage": [
+      52,
+      52,
+      57,
+      52,
+      51
+    ],
+    "union_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "sequence": "einstein_global_light_changes_2",
+    "model": "VGGT-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "graph": 0.026767780161065353
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 15.91886400399926,
+        "sampled_peak_board_mib": 6875
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "graph": 0.026767780161065353
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 15.771636510999087,
+        "sampled_peak_board_mib": 6860
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "graph": 0.026767780161065353
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 15.764289441998699,
+        "sampled_peak_board_mib": 6860
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "graph": 0.026767780161065353
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 15.769999448999442,
+        "sampled_peak_board_mib": 6860
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "graph": 0.026767780161065353
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 15.818168214002071,
+        "sampled_peak_board_mib": 6860
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.026767780161065353,
+      0.026767780161065353
+    ],
+    "coverage": [
+      18,
+      18,
+      18,
+      18,
+      18
+    ],
+    "union_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "sequence": "kidnap_1",
+    "model": "MASt3R-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.9628074240253496
+        },
+        "operational_states": {
+          "tracking": 820,
+          "relocalizing": 64
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F04": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 72.32876680899972,
+        "sampled_peak_board_mib": 8992
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.9682160982718306
+        },
+        "operational_states": {
+          "tracking": 820,
+          "relocalizing": 64
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F04": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 71.28812784099864,
+        "sampled_peak_board_mib": 8849
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.9691273865836668
+        },
+        "operational_states": {
+          "tracking": 820,
+          "relocalizing": 64
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F04": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 70.97231982499943,
+        "sampled_peak_board_mib": 8571
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.9703745112059261
+        },
+        "operational_states": {
+          "tracking": 820,
+          "relocalizing": 64
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F04": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 70.98329724300129,
+        "sampled_peak_board_mib": 8571
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.960748574827156
+        },
+        "operational_states": {
+          "tracking": 820,
+          "relocalizing": 64
+        },
+        "initialization_s": 0.0,
+        "labels": {
+          "F04": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 71.26478482699895,
+        "sampled_peak_board_mib": 8989
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.960748574827156,
+      0.9703745112059261
+    ],
+    "coverage": [
+      48,
+      47,
+      48,
+      48,
+      47
+    ],
+    "union_s": [
+      4.644773245000579,
+      4.644773245000579,
+      4.644773245000579,
+      4.644773245000579,
+      4.644773245000579
+    ]
+  },
+  {
+    "sequence": "kidnap_1",
+    "model": "ORB-SLAM3",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "map_1": 1.3745177954501056
+        },
+        "operational_states": {
+          "initializing": 117,
+          "tracking": 684,
+          "recently_lost": 82,
+          "not_started": 1
+        },
+        "initialization_s": 3.612601041999369,
+        "labels": {
+          "F02": 1,
+          "F13": 6,
+          "F10": 74,
+          "F03": 1,
+          "F09": 2,
+          "F11": 2,
+          "F08": 5,
+          "F07": 2,
+          "F06": 2,
+          "F05": 2
+        },
+        "observed_recovery_median_s": 2.3961129190001884,
+        "elapsed_s": 45.05448431900004,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "map_1": 0.014178830628598978
+        },
+        "operational_states": {
+          "initializing": 105,
+          "tracking": 697,
+          "recently_lost": 81,
+          "not_started": 1
+        },
+        "initialization_s": 3.612601041999369,
+        "labels": {
+          "F02": 1,
+          "F03": 1
+        },
+        "observed_recovery_median_s": 3.465148091499941,
+        "elapsed_s": 44.739529080001375,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "map_1": 0.017552682654561523
+        },
+        "operational_states": {
+          "initializing": 111,
+          "tracking": 691,
+          "recently_lost": 81,
+          "not_started": 1
+        },
+        "initialization_s": 3.612601041999369,
+        "labels": {
+          "F02": 1,
+          "F03": 1
+        },
+        "observed_recovery_median_s": 3.5757378339999377,
+        "elapsed_s": 45.199922142001014,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "map_1": 0.013131983078447219
+        },
+        "operational_states": {
+          "initializing": 114,
+          "tracking": 688,
+          "recently_lost": 81,
+          "not_started": 1
+        },
+        "initialization_s": 3.612601041999369,
+        "labels": {
+          "F02": 1,
+          "F03": 1,
+          "F13": 1
+        },
+        "observed_recovery_median_s": 3.6310328244999255,
+        "elapsed_s": 44.90541783200024,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "map_1": 0.027826005000559297
+        },
+        "operational_states": {
+          "initializing": 122,
+          "tracking": 680,
+          "recently_lost": 81,
+          "not_started": 1
+        },
+        "initialization_s": 3.612601041999369,
+        "labels": {
+          "F02": 1,
+          "F03": 1,
+          "F13": 1
+        },
+        "observed_recovery_median_s": 3.7784858944996813,
+        "elapsed_s": 44.698573779998696,
+        "sampled_peak_board_mib": null
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.013131983078447219,
+      1.3745177954501056
+    ],
+    "coverage": [
+      200,
+      118,
+      122,
+      119,
+      123
+    ],
+    "union_s": [
+      26.099200964000374,
+      6.930296182999882,
+      7.151475667999875,
+      16.256705760999466,
+      16.293568850000156
+    ]
+  },
+  {
+    "sequence": "kidnap_1",
+    "model": "VGGT-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "graph": 1.3762736435536436
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F09": 3,
+          "F13": 8,
+          "F10": 11
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 23.17970586500087,
+        "sampled_peak_board_mib": 6867
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "graph": 1.3762736435536436
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F09": 3,
+          "F13": 8,
+          "F10": 11
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 22.992611603000114,
+        "sampled_peak_board_mib": 6864
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "graph": 1.3762736435536436
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F09": 3,
+          "F13": 8,
+          "F10": 11
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 22.92907453600128,
+        "sampled_peak_board_mib": 6864
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "graph": 1.3762736435536436
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F09": 3,
+          "F13": 8,
+          "F10": 11
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 22.94078191200242,
+        "sampled_peak_board_mib": 6864
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "graph": 1.3762736435536436
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F09": 3,
+          "F13": 8,
+          "F10": 11
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 22.998642447000748,
+        "sampled_peak_board_mib": 6864
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      1.3762736435536436,
+      1.3762736435536436
+    ],
+    "coverage": [
+      45,
+      45,
+      45,
+      45,
+      45
+    ],
+    "union_s": [
+      12.975874184999157,
+      12.975874184999157,
+      12.975874184999157,
+      12.975874184999157,
+      12.975874184999157
+    ]
+  },
+  {
+    "sequence": "planar_2",
+    "model": "MASt3R-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.008579841754137021
+        },
+        "operational_states": {
+          "tracking": 630
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 45.543842742999914,
+        "sampled_peak_board_mib": 6572
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.008579841754137021
+        },
+        "operational_states": {
+          "tracking": 630
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 44.83740184600174,
+        "sampled_peak_board_mib": 6557
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.008579841754137021
+        },
+        "operational_states": {
+          "tracking": 630
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 44.85914162300105,
+        "sampled_peak_board_mib": 6557
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.008579841754137021
+        },
+        "operational_states": {
+          "tracking": 630
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 44.6374065150012,
+        "sampled_peak_board_mib": 6557
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.008579841754137021
+        },
+        "operational_states": {
+          "tracking": 630
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 44.75700922299802,
+        "sampled_peak_board_mib": 6557
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.008579841754137021,
+      0.008579841754137021
+    ],
+    "coverage": [
+      13,
+      13,
+      13,
+      13,
+      13
+    ],
+    "union_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "sequence": "planar_2",
+    "model": "ORB-SLAM3",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "map_1": 0.19961662071565808
+        },
+        "operational_states": {
+          "initializing": 212,
+          "tracking": 252,
+          "recently_lost": 164,
+          "not_started": 2
+        },
+        "initialization_s": 3.170246362000398,
+        "labels": {
+          "F02": 1,
+          "F13": 4,
+          "F09": 2,
+          "F07": 2,
+          "F10": 4,
+          "F03": 1,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 2.2486629485001686,
+        "elapsed_s": 32.54746708199855,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "map_0": 0.22301197011841883,
+          "map_1": 0.0023026363747338783
+        },
+        "operational_states": {
+          "initializing": 90,
+          "tracking": 457,
+          "recently_lost": 82,
+          "not_started": 1
+        },
+        "initialization_s": 3.170246362000398,
+        "labels": {
+          "F02": 1,
+          "F13": 2,
+          "F06": 2,
+          "F09": 2,
+          "F07": 2,
+          "F10": 4,
+          "F03": 1
+        },
+        "observed_recovery_median_s": 2.580433130000074,
+        "elapsed_s": 32.21506488899831,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "map_0": 0.10834573576934771,
+          "map_1": 0.0017995344242699627
+        },
+        "operational_states": {
+          "initializing": 117,
+          "tracking": 430,
+          "recently_lost": 82,
+          "not_started": 1
+        },
+        "initialization_s": 3.170246362000398,
+        "labels": {
+          "F02": 1,
+          "F13": 2,
+          "F06": 2,
+          "F03": 1
+        },
+        "observed_recovery_median_s": 3.6863328215004003,
+        "elapsed_s": 32.1098808300012,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "map_0": 0.19981991150197873,
+          "map_1": 0.0020984308490862445
+        },
+        "operational_states": {
+          "initializing": 99,
+          "tracking": 448,
+          "recently_lost": 82,
+          "not_started": 1
+        },
+        "initialization_s": 3.170246362000398,
+        "labels": {
+          "F02": 1,
+          "F13": 2,
+          "F07": 4,
+          "F06": 2,
+          "F09": 2,
+          "F10": 2,
+          "F03": 1
+        },
+        "observed_recovery_median_s": 2.303958058000262,
+        "elapsed_s": 31.905571203002182,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "map_0": 0.23619193625966722,
+          "map_1": 0.0022036601367025187
+        },
+        "operational_states": {
+          "initializing": 134,
+          "tracking": 413,
+          "recently_lost": 82,
+          "not_started": 1
+        },
+        "initialization_s": 3.170246362000398,
+        "labels": {
+          "F02": 1,
+          "F13": 2,
+          "F09": 4,
+          "F07": 2,
+          "F11": 2,
+          "F10": 5,
+          "F03": 1
+        },
+        "observed_recovery_median_s": 2.138072968000415,
+        "elapsed_s": 32.20261051200214,
+        "sampled_peak_board_mib": null
+      }
+    ],
+    "map_counts": [
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "eval_maps_rmse_range_m": [
+      0.055072635096808834,
+      0.19961662071565808
+    ],
+    "coverage": [
+      90,
+      123,
+      113,
+      131,
+      136
+    ],
+    "union_s": [
+      23.07644271800018,
+      12.091171262999524,
+      11.280178070000147,
+      12.128034352999748,
+      16.772813796000264
+    ]
+  },
+  {
+    "sequence": "planar_2",
+    "model": "VGGT-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "graph": 0.08277379563770186
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 3
+        },
+        "observed_recovery_median_s": 4.128692389000207,
+        "elapsed_s": 22.787565874999927,
+        "sampled_peak_board_mib": 6865
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "graph": 0.08277379563770186
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 3
+        },
+        "observed_recovery_median_s": 4.128692389000207,
+        "elapsed_s": 22.59416324799895,
+        "sampled_peak_board_mib": 6862
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "graph": 0.08277379563770186
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 3
+        },
+        "observed_recovery_median_s": 4.128692389000207,
+        "elapsed_s": 22.536018554001203,
+        "sampled_peak_board_mib": 6862
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "graph": 0.08277379563770186
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 3
+        },
+        "observed_recovery_median_s": 4.128692389000207,
+        "elapsed_s": 22.59372501100006,
+        "sampled_peak_board_mib": 6862
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "graph": 0.08277379563770186
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {
+          "F13": 3
+        },
+        "observed_recovery_median_s": 4.128692389000207,
+        "elapsed_s": 22.589880050996726,
+        "sampled_peak_board_mib": 6862
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.08277379563770186,
+      0.08277379563770186
+    ],
+    "coverage": [
+      51,
+      51,
+      51,
+      51,
+      51
+    ],
+    "union_s": [
+      19.90619611800048,
+      19.90619611800048,
+      19.90619611800048,
+      19.90619611800048,
+      19.90619611800048
+    ]
+  },
+  {
+    "sequence": "plant_scene_1",
+    "model": "MASt3R-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.038858781813350986
+        },
+        "operational_states": {
+          "tracking": 740
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 50.751628658999834,
+        "sampled_peak_board_mib": 6831
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.038858781813350986
+        },
+        "operational_states": {
+          "tracking": 740
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 49.89291553899966,
+        "sampled_peak_board_mib": 6753
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.038858781813350986
+        },
+        "operational_states": {
+          "tracking": 740
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 49.69271835100153,
+        "sampled_peak_board_mib": 6753
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.038858781813350986
+        },
+        "operational_states": {
+          "tracking": 740
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 49.76419418699879,
+        "sampled_peak_board_mib": 6753
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.038858781813350986
+        },
+        "operational_states": {
+          "tracking": 740
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 49.75602965500002,
+        "sampled_peak_board_mib": 6753
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.038858781813350986,
+      0.038858781813350986
+    ],
+    "coverage": [
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "union_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "sequence": "plant_scene_1",
+    "model": "ORB-SLAM3",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "map_0": 0.01096777725537671
+        },
+        "operational_states": {
+          "initializing": 260,
+          "tracking": 480
+        },
+        "initialization_s": 9.584496020999723,
+        "labels": {
+          "F02": 1
+        },
+        "observed_recovery_median_s": 9.584496020999723,
+        "elapsed_s": 38.17574326199974,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "map_0": 0.01630823115615884
+        },
+        "operational_states": {
+          "initializing": 260,
+          "tracking": 435,
+          "recently_lost": 45
+        },
+        "initialization_s": 9.584496020999723,
+        "labels": {
+          "F02": 1,
+          "F03": 1
+        },
+        "observed_recovery_median_s": 5.621675610500006,
+        "elapsed_s": 39.08525677199941,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "map_0": 0.016656593671881183
+        },
+        "operational_states": {
+          "initializing": 260,
+          "tracking": 438,
+          "recently_lost": 42
+        },
+        "initialization_s": 9.584496020999723,
+        "labels": {
+          "F02": 1,
+          "F03": 1
+        },
+        "observed_recovery_median_s": 5.566380500999912,
+        "elapsed_s": 38.88529628499964,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "map_0": 0.015010099510980037
+        },
+        "operational_states": {
+          "initializing": 260,
+          "tracking": 424,
+          "recently_lost": 56
+        },
+        "initialization_s": 9.584496020999723,
+        "labels": {
+          "F02": 1,
+          "F03": 1,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 5.8244245050000245,
+        "elapsed_s": 39.13845406800101,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "map_0": 0.014150326177822107
+        },
+        "operational_states": {
+          "initializing": 260,
+          "tracking": 423,
+          "recently_lost": 57
+        },
+        "initialization_s": 9.584496020999723,
+        "labels": {
+          "F02": 1,
+          "F03": 1,
+          "F04": 1
+        },
+        "observed_recovery_median_s": 5.787561058999927,
+        "elapsed_s": 39.093140675999166,
+        "sampled_peak_board_mib": null
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.01096777725537671,
+      0.016656593671881183
+    ],
+    "coverage": [
+      102,
+      99,
+      101,
+      94,
+      92
+    ],
+    "union_s": [
+      9.584496020999723,
+      11.243351221000012,
+      11.132761001999825,
+      11.648849010000049,
+      11.648849010999584
+    ]
+  },
+  {
+    "sequence": "plant_scene_1",
+    "model": "VGGT-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "graph": 0.03838750788482765
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 22.88934734400027,
+        "sampled_peak_board_mib": 7048
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "graph": 0.03838750788482765
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 20.68808980799804,
+        "sampled_peak_board_mib": 6862
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "graph": 0.03838750788482765
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 20.684497352998733,
+        "sampled_peak_board_mib": 6862
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "graph": 0.03838750788482765
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 20.68126207199748,
+        "sampled_peak_board_mib": 6862
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "graph": 0.03838750788482765
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 20.636739251000108,
+        "sampled_peak_board_mib": 6862
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.03838750788482765,
+      0.03838750788482765
+    ],
+    "coverage": [
+      39,
+      39,
+      39,
+      39,
+      39
+    ],
+    "union_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "sequence": "sofa_shake",
+    "model": "MASt3R-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.005057556929089958
+        },
+        "operational_states": {
+          "tracking": 500
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 37.1720581210011,
+        "sampled_peak_board_mib": 6635
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.005057556929089958
+        },
+        "operational_states": {
+          "tracking": 500
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 36.61741128699941,
+        "sampled_peak_board_mib": 6560
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.005057556929089958
+        },
+        "operational_states": {
+          "tracking": 500
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 36.61996402299883,
+        "sampled_peak_board_mib": 6557
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.005057556929089958
+        },
+        "operational_states": {
+          "tracking": 500
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 36.620236840999496,
+        "sampled_peak_board_mib": 6557
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "exported_map": 0.005057556929089958
+        },
+        "operational_states": {
+          "tracking": 500
+        },
+        "initialization_s": 0.0,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 36.57506479299991,
+        "sampled_peak_board_mib": 6557
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.005057556929089958,
+      0.005057556929089958
+    ],
+    "coverage": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "union_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "sequence": "sofa_shake",
+    "model": "ORB-SLAM3",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {},
+        "operational_states": {
+          "initializing": 500
+        },
+        "initialization_s": null,
+        "labels": {
+          "F01": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 29.417511019999438,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {},
+        "operational_states": {
+          "initializing": 500
+        },
+        "initialization_s": null,
+        "labels": {
+          "F01": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 30.413678075999997,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {},
+        "operational_states": {
+          "initializing": 500
+        },
+        "initialization_s": null,
+        "labels": {
+          "F01": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 30.41812304099949,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {},
+        "operational_states": {
+          "initializing": 500
+        },
+        "initialization_s": null,
+        "labels": {
+          "F01": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 30.364039120999223,
+        "sampled_peak_board_mib": null
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {},
+        "operational_states": {
+          "initializing": 500
+        },
+        "initialization_s": null,
+        "labels": {
+          "F01": 1
+        },
+        "observed_recovery_median_s": null,
+        "elapsed_s": 30.02970263499992,
+        "sampled_peak_board_mib": null
+      }
+    ],
+    "map_counts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eval_maps_rmse_range_m": null,
+    "coverage": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "union_s": [
+      18.39484357800029,
+      18.39484357800029,
+      18.39484357800029,
+      18.39484357800029,
+      18.39484357800029
+    ]
+  },
+  {
+    "sequence": "sofa_shake",
+    "model": "VGGT-SLAM",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "attempts": [
+      {
+        "seed": 0,
+        "position_rmse_per_map_m": {
+          "graph": 0.023573519440797358
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 18.52159203500014,
+        "sampled_peak_board_mib": 6940
+      },
+      {
+        "seed": 1,
+        "position_rmse_per_map_m": {
+          "graph": 0.023573519440797358
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 18.422253184999136,
+        "sampled_peak_board_mib": 6863
+      },
+      {
+        "seed": 2,
+        "position_rmse_per_map_m": {
+          "graph": 0.023573519440797358
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 18.384891448000417,
+        "sampled_peak_board_mib": 6859
+      },
+      {
+        "seed": 3,
+        "position_rmse_per_map_m": {
+          "graph": 0.023573519440797358
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 18.380064701001174,
+        "sampled_peak_board_mib": 6859
+      },
+      {
+        "seed": 4,
+        "position_rmse_per_map_m": {
+          "graph": 0.023573519440797358
+        },
+        "operational_states": null,
+        "initialization_s": null,
+        "labels": {},
+        "observed_recovery_median_s": null,
+        "elapsed_s": 18.479719554999974,
+        "sampled_peak_board_mib": 6860
+      }
+    ],
+    "map_counts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "eval_maps_rmse_range_m": [
+      0.023573519440797358,
+      0.023573519440797358
+    ],
+    "coverage": [
+      22,
+      22,
+      22,
+      22,
+      22
+    ],
+    "union_s": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]

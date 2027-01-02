@@ -1,0 +1,1944 @@
+{
+  "trial": "final_gpu/runs/diagnostic/plant_scene_1_brightness_0p8/MASt3R-SLAM",
+  "conventions": {
+    "stage": "parent tracking, before subsequent keyframe graph updates",
+    "sampling": "every 30th input where native FrameTracker.track is called, flattened spatial stride 64",
+    "sim3": "native lietorch [tx,ty,tz,qx,qy,qz,qw,scale], arbitrary internal map units",
+    "frame_matches": "keyframe flattened index to current frame flattened index; linear indices use native img tensors",
+    "cost": "weighted robust optimization cost as returned by the native calibrated local solver, before the step update",
+    "missing": "initialization and relocalization bypass this tracker; consult native frame_states.csv and run.log"
+  },
+  "tracking_calls": {
+    "usable": 739
+  },
+  "native_match_fraction": {
+    "n": 739,
+    "min": 0.313383549451828,
+    "median": 0.5556989312171936,
+    "p90": 0.7584240078926087,
+    "max": 0.8882882595062256
+  },
+  "selected_keyframes": 14,
+  "samples": [
+    {
+      "frame_id": 30,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          4
+        ]
+      },
+      "keyframe_id": 0,
+      "sampled_match_count": 391,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0003249645233154,
+        "median": 4.671954870223999,
+        "p90": 9.012926578521729,
+        "max": 10.382401466369629
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0000003576278687,
+        "median": 2.943528413772583,
+        "p90": 7.7729760169982915,
+        "max": 8.500930786132812
+      },
+      "objective_iterations": 4,
+      "first_objective": 261725.84375,
+      "last_objective": 24181.83984375
+    },
+    {
+      "frame_id": 60,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          4
+        ]
+      },
+      "keyframe_id": 31,
+      "sampled_match_count": 544,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000076293945312,
+        "median": 5.065218687057495,
+        "p90": 9.36278257369995,
+        "max": 10.245186805725098
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.000000238418579,
+        "median": 4.7119364738464355,
+        "p90": 7.118880844116211,
+        "max": 7.965216636657715
+      },
+      "objective_iterations": 4,
+      "first_objective": 80764.671875,
+      "last_objective": 33341.94921875
+    },
+    {
+      "frame_id": 90,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          2
+        ]
+      },
+      "keyframe_id": 66,
+      "sampled_match_count": 914,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0013831853866577,
+        "median": 9.586625576019287,
+        "p90": 13.266450214385987,
+        "max": 14.928181648254395
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.006469488143921,
+        "median": 6.905067443847656,
+        "p90": 13.17188606262207,
+        "max": 14.622274398803711
+      },
+      "objective_iterations": 2,
+      "first_objective": 1133384.25,
+      "last_objective": 64979.47265625
+    },
+    {
+      "frame_id": 120,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          5
+        ]
+      },
+      "keyframe_id": 66,
+      "sampled_match_count": 883,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0016509294509888,
+        "median": 10.688310146331787,
+        "p90": 15.037145137786865,
+        "max": 17.52922821044922
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0151070356369019,
+        "median": 7.936419248580933,
+        "p90": 13.932294082641603,
+        "max": 15.242629051208496
+      },
+      "objective_iterations": 5,
+      "first_objective": 339568.375,
+      "last_objective": 143808.1875
+    },
+    {
+      "frame_id": 150,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          7
+        ]
+      },
+      "keyframe_id": 66,
+      "sampled_match_count": 784,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0002411603927612,
+        "median": 8.339138507843018,
+        "p90": 9.976359462738037,
+        "max": 10.802284240722656
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.000287652015686,
+        "median": 5.989550828933716,
+        "p90": 8.93370189666748,
+        "max": 9.671988487243652
+      },
+      "objective_iterations": 7,
+      "first_objective": 766772.375,
+      "last_objective": 151301.046875
+    },
+    {
+      "frame_id": 180,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          3
+        ]
+      },
+      "keyframe_id": 169,
+      "sampled_match_count": 999,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.023831844329834,
+        "median": 6.060825824737549,
+        "p90": 8.051212501525878,
+        "max": 9.361658096313477
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0001940727233887,
+        "median": 5.739534139633179,
+        "p90": 7.400094318389892,
+        "max": 8.447834014892578
+      },
+      "objective_iterations": 3,
+      "first_objective": 756808.0625,
+      "last_objective": 72588.046875
+    },
+    {
+      "frame_id": 210,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          4
+        ]
+      },
+      "keyframe_id": 169,
+      "sampled_match_count": 449,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0012729167938232,
+        "median": 4.331340074539185,
+        "p90": 6.150464010238648,
+        "max": 7.841557025909424
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.000271201133728,
+        "median": 3.657196521759033,
+        "p90": 4.639033269882202,
+        "max": 6.283574104309082
+      },
+      "objective_iterations": 4,
+      "first_objective": 258009.390625,
+      "last_objective": 45882.4296875
+    },
+    {
+      "frame_id": 240,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          4
+        ]
+      },
+      "keyframe_id": 213,
+      "sampled_match_count": 669,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.000004768371582,
+        "median": 2.15888249874115,
+        "p90": 6.763530969619752,
+        "max": 8.312063217163086
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0000836849212646,
+        "median": 2.119813561439514,
+        "p90": 5.5403053760528564,
+        "max": 6.747788906097412
+      },
+      "objective_iterations": 4,
+      "first_objective": 208056.390625,
+      "last_objective": 133692.0625
+    },
+    {
+      "frame_id": 270,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          4
+        ]
+      },
+      "keyframe_id": 260,
+      "sampled_match_count": 902,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0,
+        "median": 2.4370012283325195,
+        "p90": 7.9891724586486825,
+        "max": 10.42091178894043
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0000144243240356,
+        "median": 2.414823532104492,
+        "p90": 7.492669486999513,
+        "max": 10.0365629196167
+      },
+      "objective_iterations": 4,
+      "first_objective": 457175.875,
+      "last_objective": 167332.4375
+    },
+    {
+      "frame_id": 300,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          3
+        ]
+      },
+      "keyframe_id": 294,
+      "sampled_match_count": 852,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000040531158447,
+        "median": 3.8359583616256714,
+        "p90": 10.522729682922364,
+        "max": 13.812796592712402
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0002188682556152,
+        "median": 4.960344076156616,
+        "p90": 9.941352939605713,
+        "max": 12.780150413513184
+      },
+      "objective_iterations": 3,
+      "first_objective": 517446.6875,
+      "last_objective": 136806.53125
+    },
+    {
+      "frame_id": 330,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          3
+        ]
+      },
+      "keyframe_id": 329,
+      "sampled_match_count": 1072,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000008344650269,
+        "median": 3.7671931982040405,
+        "p90": 7.708234405517578,
+        "max": 8.879701614379883
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0000016689300537,
+        "median": 3.115883469581604,
+        "p90": 7.094336938858032,
+        "max": 7.803095817565918
+      },
+      "objective_iterations": 3,
+      "first_objective": 1747288.375,
+      "last_objective": 537943.4375
+    },
+    {
+      "frame_id": 360,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          4
+        ]
+      },
+      "keyframe_id": 329,
+      "sampled_match_count": 449,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000569820404053,
+        "median": 6.130407810211182,
+        "p90": 13.959836769104005,
+        "max": 15.461173057556152
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0000017881393433,
+        "median": 3.8016018867492676,
+        "p90": 12.040897655487061,
+        "max": 13.888819694519043
+      },
+      "objective_iterations": 4,
+      "first_objective": 156505.46875,
+      "last_objective": 30812.94921875
+    },
+    {
+      "frame_id": 390,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          4
+        ]
+      },
+      "keyframe_id": 363,
+      "sampled_match_count": 704,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000007152557373,
+        "median": 4.081057786941528,
+        "p90": 9.081383609771729,
+        "max": 11.447423934936523
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0000721216201782,
+        "median": 4.650441646575928,
+        "p90": 8.062620735168457,
+        "max": 9.338051795959473
+      },
+      "objective_iterations": 4,
+      "first_objective": 561423.625,
+      "last_objective": 37811.6328125
+    },
+    {
+      "frame_id": 420,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          4
+        ]
+      },
+      "keyframe_id": 363,
+      "sampled_match_count": 525,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0,
+        "median": 8.064110279083252,
+        "p90": 11.61026611328125,
+        "max": 12.951820373535156
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.000010371208191,
+        "median": 3.1385334730148315,
+        "p90": 9.440890121459962,
+        "max": 10.770262718200684
+      },
+      "objective_iterations": 4,
+      "first_objective": 135600.171875,
+      "last_objective": 66352.1875
+    },
+    {
+      "frame_id": 450,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          4
+        ]
+      },
+      "keyframe_id": 363,
+      "sampled_match_count": 663,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000001192092896,
+        "median": 8.012086391448975,
+        "p90": 10.78479471206665,
+        "max": 11.609313011169434
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0000050067901611,
+        "median": 5.182782888412476,
+        "p90": 9.53905200958252,
+        "max": 11.009183883666992
+      },
+      "objective_iterations": 4,
+      "first_objective": 229362.140625,
+      "last_objective": 50206.75
+    },
+    {
+      "frame_id": 480,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          5
+        ]
+      },
+      "keyframe_id": 363,
+      "sampled_match_count": 701,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000481605529785,
+        "median": 6.80496883392334,
+        "p90": 14.579526710510255,
+        "max": 15.990312576293945
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0096698999404907,
+        "median": 6.634811639785767,
+        "p90": 13.310189056396485,
+        "max": 14.79944133758545
+      },
+      "objective_iterations": 5,
+      "first_objective": 291275.5625,
+      "last_objective": 75537.5625
+    },
+    {
+      "frame_id": 510,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          5
+        ]
+      },
+      "keyframe_id": 480,
+      "sampled_match_count": 822,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.001062035560608,
+        "median": 5.4826600551605225,
+        "p90": 10.439335060119628,
+        "max": 13.95190143585205
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0000195503234863,
+        "median": 6.23221755027771,
+        "p90": 11.029195785522461,
+        "max": 15.46658706665039
+      },
+      "objective_iterations": 5,
+      "first_objective": 442172.6875,
+      "last_objective": 107446.484375
+    },
+    {
+      "frame_id": 540,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          4
+        ]
+      },
+      "keyframe_id": 521,
+      "sampled_match_count": 1084,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000001192092896,
+        "median": 4.619868755340576,
+        "p90": 7.914763021469116,
+        "max": 8.806900024414062
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.000008225440979,
+        "median": 4.447048664093018,
+        "p90": 6.539001178741455,
+        "max": 7.666543483734131
+      },
+      "objective_iterations": 4,
+      "first_objective": 616475.4375,
+      "last_objective": 128441.109375
+    },
+    {
+      "frame_id": 570,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          5
+        ]
+      },
+      "keyframe_id": 521,
+      "sampled_match_count": 726,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000009536743164,
+        "median": 5.824206590652466,
+        "p90": 8.743917083740236,
+        "max": 9.812568664550781
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0000001192092896,
+        "median": 4.536452293395996,
+        "p90": 5.993202352523804,
+        "max": 7.3765034675598145
+      },
+      "objective_iterations": 5,
+      "first_objective": 461687.6875,
+      "last_objective": 69067.5625
+    },
+    {
+      "frame_id": 600,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          4
+        ]
+      },
+      "keyframe_id": 580,
+      "sampled_match_count": 928,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000360012054443,
+        "median": 8.840352535247803,
+        "p90": 12.824533367156983,
+        "max": 16.66908836364746
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0003316402435303,
+        "median": 7.799570798873901,
+        "p90": 10.392101287841799,
+        "max": 12.633539199829102
+      },
+      "objective_iterations": 4,
+      "first_objective": 435764.4375,
+      "last_objective": 157757.875
+    },
+    {
+      "frame_id": 630,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          6
+        ]
+      },
+      "keyframe_id": 580,
+      "sampled_match_count": 768,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000360012054443,
+        "median": 6.25638484954834,
+        "p90": 11.404243850708008,
+        "max": 13.455880165100098
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0002299547195435,
+        "median": 6.008587598800659,
+        "p90": 7.833528280258179,
+        "max": 9.838580131530762
+      },
+      "objective_iterations": 6,
+      "first_objective": 451560.09375,
+      "last_objective": 124408.3125
+    },
+    {
+      "frame_id": 660,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          6
+        ]
+      },
+      "keyframe_id": 580,
+      "sampled_match_count": 516,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0006535053253174,
+        "median": 3.990203380584717,
+        "p90": 11.052051544189453,
+        "max": 12.692224502563477
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.000097632408142,
+        "median": 6.282135248184204,
+        "p90": 8.035245990753175,
+        "max": 10.925979614257812
+      },
+      "objective_iterations": 6,
+      "first_objective": 103023.5859375,
+      "last_objective": 73908.9765625
+    },
+    {
+      "frame_id": 690,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          5
+        ]
+      },
+      "keyframe_id": 665,
+      "sampled_match_count": 618,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000001192092896,
+        "median": 4.062925577163696,
+        "p90": 8.01358413696289,
+        "max": 10.263029098510742
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0000030994415283,
+        "median": 3.79098117351532,
+        "p90": 7.842212915420532,
+        "max": 9.280418395996094
+      },
+      "objective_iterations": 5,
+      "first_objective": 197251.921875,
+      "last_objective": 104237.40625
+    },
+    {
+      "frame_id": 720,
+      "arrays": {
+        "keyframe_id": [],
+        "image_hw": [
+          2
+        ],
+        "frame_linear_index": [
+          1344
+        ],
+        "keyframe_linear_index": [
+          1344
+        ],
+        "match_valid": [
+          1344
+        ],
+        "frame_local_xyz": [
+          1344,
+          3
+        ],
+        "frame_local_confidence": [
+          1344
+        ],
+        "frame_descriptor_confidence": [
+          1344
+        ],
+        "keyframe_xyz_in_current_camera": [
+          1344,
+          3
+        ],
+        "keyframe_confidence": [
+          1344
+        ],
+        "keyframe_descriptor_confidence": [
+          1344
+        ],
+        "initial_camera_to_world": [
+          1,
+          8
+        ],
+        "keyframe_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_camera_to_world": [
+          1,
+          8
+        ],
+        "fitted_current_to_keyframe": [
+          1,
+          8
+        ],
+        "optimization_mask": [
+          1344
+        ],
+        "robust_cost_iterations": [
+          3
+        ]
+      },
+      "keyframe_id": 707,
+      "sampled_match_count": 830,
+      "sampled_positions": 1344,
+      "sampled_frame_confidence": {
+        "n": 1344,
+        "min": 1.0000001192092896,
+        "median": 1.8373711705207825,
+        "p90": 4.1142072677612305,
+        "max": 7.070732116699219
+      },
+      "sampled_keyframe_confidence": {
+        "n": 1344,
+        "min": 1.0000624656677246,
+        "median": 2.091776967048645,
+        "p90": 4.435863685607911,
+        "max": 7.932821750640869
+      },
+      "objective_iterations": 3,
+      "first_objective": 417765.28125,
+      "last_objective": 163195.1875
+    }
+  ]
+}

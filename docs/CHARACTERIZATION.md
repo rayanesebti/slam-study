@@ -1,6 +1,6 @@
 # ETH3D sequence characterization
 
-The image analysis uses only the input images, camera calibration and measured camera motion. Each measurement keeps its source frame and time. Pair measurements describe the interval since the preceding image. The association step joins these measurements to failure intervals on the same clock. See the condition thresholds.
+The [image analysis](../src/evaluator/characterize.py) uses only the input images, camera calibration and measured camera motion. Each measurement keeps its source frame and time. Pair measurements describe the interval since the preceding image. The [association step](../src/evaluator/associate.py) joins these measurements to failure intervals on the same clock. See the [condition thresholds](../src/evaluator/conditions.json).
 
 ## Measurement definitions
 
@@ -17,5 +17,3 @@ The image analysis uses only the input images, camera calibration and measured c
 | Rotation-compensated parallax | With at least 15 accepted tracks and both reference rotations, rotate the first camera ray into the second camera frame. Measure its angle to the observed ray using intrinsics scaled for the resized image. Record the median, 90th percentile and track count. A median at or below 0.12° indicates little residual parallax. Moving objects, incorrect matches or calibration errors may also influence this value. |
 
 Sample counts, time gaps and spatial coverage describe how much evidence supports each measurement. These indicators can suggest explanations for errors. They cannot isolate a cause on their own.
-
-Implementation and configuration files are in `src/evaluator/` in the [complete study](slam-study.zip).

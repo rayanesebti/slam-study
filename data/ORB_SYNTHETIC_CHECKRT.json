@@ -1,0 +1,6709 @@
+{
+  "common_prefix_end_timestamp_s": 1000.24,
+  "trials": {
+    "final_gpu/runs/targeted-synthetic-checkrt/targeted_planar_rotation/ORB-SLAM3": {
+      "full": {
+        "frames": 7,
+        "median_features": 2784,
+        "median_occupied_cells": 16,
+        "attempts": 6,
+        "below100": 0,
+        "model_counts": {
+          "F": 6
+        },
+        "failed_F_conditions": {
+          "ambiguous_candidate": 4,
+          "winner_parallax": 5
+        },
+        "accepted": [
+          {
+            "timestamp": 1000.24,
+            "matches": 566,
+            "checks": [
+              {
+                "nonfinite": 0,
+                "depth_first": 0,
+                "depth_second": 554,
+                "reprojection_first": 0,
+                "reprojection_second": 0,
+                "accepted": 0,
+                "accepted_non_infinite": 0,
+                "parallax_deg": 0.0
+              },
+              {
+                "nonfinite": 0,
+                "depth_first": 0,
+                "depth_second": 0,
+                "reprojection_first": 0,
+                "reprojection_second": 0,
+                "accepted": 554,
+                "accepted_non_infinite": 554,
+                "parallax_deg": 1.11943
+              },
+              {
+                "nonfinite": 0,
+                "depth_first": 554,
+                "depth_second": 0,
+                "reprojection_first": 0,
+                "reprojection_second": 0,
+                "accepted": 0,
+                "accepted_non_infinite": 0,
+                "parallax_deg": 0.0
+              },
+              {
+                "nonfinite": 0,
+                "depth_first": 554,
+                "depth_second": 0,
+                "reprojection_first": 0,
+                "reprojection_second": 0,
+                "accepted": 0,
+                "accepted_non_infinite": 0,
+                "parallax_deg": 0.0
+              }
+            ],
+            "model": "F",
+            "scores": [
+              6103.67,
+              6390.2
+            ],
+            "ratio": 0.488533,
+            "inliers": [
+              552,
+              554
+            ],
+            "good": [
+              0,
+              554,
+              0,
+              0
+            ],
+            "angles_deg": [
+              0.0,
+              1.11943,
+              0.0,
+              0.0
+            ],
+            "minimum_good": 498,
+            "winner": 1,
+            "failed_conditions": [],
+            "accepted_matches": 554,
+            "translation_t21": [
+              -0.738326,
+              -0.482684,
+              -0.471054
+            ]
+          }
+        ]
+      },
+      "common_prefix": {
+        "frames": 7,
+        "median_features": 2784,
+        "median_occupied_cells": 16,
+        "attempts": 6,
+        "below100": 0,
+        "model_counts": {
+          "F": 6
+        },
+        "failed_F_conditions": {
+          "ambiguous_candidate": 4,
+          "winner_parallax": 5
+        },
+        "accepted": [
+          {
+            "timestamp": 1000.24,
+            "matches": 566,
+            "checks": [
+              {
+                "nonfinite": 0,
+                "depth_first": 0,
+                "depth_second": 554,
+                "reprojection_first": 0,
+                "reprojection_second": 0,
+                "accepted": 0,
+                "accepted_non_infinite": 0,
+                "parallax_deg": 0.0
+              },
+              {
+                "nonfinite": 0,
+                "depth_first": 0,
+                "depth_second": 0,
+                "reprojection_first": 0,
+                "reprojection_second": 0,
+                "accepted": 554,
+                "accepted_non_infinite": 554,
+                "parallax_deg": 1.11943
+              },
+              {
+                "nonfinite": 0,
+                "depth_first": 554,
+                "depth_second": 0,
+                "reprojection_first": 0,
+                "reprojection_second": 0,
+                "accepted": 0,
+                "accepted_non_infinite": 0,
+                "parallax_deg": 0.0
+              },
+              {
+                "nonfinite": 0,
+                "depth_first": 554,
+                "depth_second": 0,
+                "reprojection_first": 0,
+                "reprojection_second": 0,
+                "accepted": 0,
+                "accepted_non_infinite": 0,
+                "parallax_deg": 0.0
+              }
+            ],
+            "model": "F",
+            "scores": [
+              6103.67,
+              6390.2
+            ],
+            "ratio": 0.488533,
+            "inliers": [
+              552,
+              554
+            ],
+            "good": [
+              0,
+              554,
+              0,
+              0
+            ],
+            "angles_deg": [
+              0.0,
+              1.11943,
+              0.0,
+              0.0
+            ],
+            "minimum_good": 498,
+            "winner": 1,
+            "failed_conditions": [],
+            "accepted_matches": 554,
+            "translation_t21": [
+              -0.738326,
+              -0.482684,
+              -0.471054
+            ]
+          }
+        ]
+      },
+      "attempts": [
+        {
+          "timestamp": 1000.04,
+          "matches": 679,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 670,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 3,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 667,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.0989117
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 670,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 669,
+              "accepted_non_infinite": 3,
+              "parallax_deg": 0.100871
+            }
+          ],
+          "model": "F",
+          "scores": [
+            7269.59,
+            7714.36
+          ],
+          "ratio": 0.485158,
+          "inliers": [
+            665,
+            670
+          ],
+          "good": [
+            0,
+            667,
+            0,
+            669
+          ],
+          "angles_deg": [
+            0.0,
+            0.0989117,
+            0.0,
+            0.100871
+          ],
+          "minimum_good": 603,
+          "winner": 3,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.08,
+          "matches": 677,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 672,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.102792
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 672,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 672,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.102792
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 672,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            7338.54,
+            7777.26
+          ],
+          "ratio": 0.485488,
+          "inliers": [
+            670,
+            672
+          ],
+          "good": [
+            672,
+            0,
+            672,
+            0
+          ],
+          "angles_deg": [
+            0.102792,
+            0.0,
+            0.102792,
+            0.0
+          ],
+          "minimum_good": 604,
+          "winner": 0,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.12,
+          "matches": 665,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 657,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 657,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0839294
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 657,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 657,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0839294
+            }
+          ],
+          "model": "F",
+          "scores": [
+            7145.72,
+            7549.6
+          ],
+          "ratio": 0.486258,
+          "inliers": [
+            655,
+            657
+          ],
+          "good": [
+            0,
+            657,
+            0,
+            657
+          ],
+          "angles_deg": [
+            0.0,
+            0.0839294,
+            0.0,
+            0.0839294
+          ],
+          "minimum_good": 591,
+          "winner": 1,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.16,
+          "matches": 627,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 533,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 87,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.34435
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 620,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 1,
+              "reprojection_second": 0,
+              "accepted": 619,
+              "accepted_non_infinite": 532,
+              "parallax_deg": 0.488589
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 620,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            6782.04,
+            7170.3
+          ],
+          "ratio": 0.486086,
+          "inliers": [
+            617,
+            620
+          ],
+          "good": [
+            87,
+            0,
+            619,
+            0
+          ],
+          "angles_deg": [
+            0.34435,
+            0.0,
+            0.488589,
+            0.0
+          ],
+          "minimum_good": 558,
+          "winner": 2,
+          "failed_conditions": [
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.2,
+          "matches": 600,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 589,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.141274
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 590,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 590,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.142653
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 590,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            6504.18,
+            6842.73
+          ],
+          "ratio": 0.487317,
+          "inliers": [
+            587,
+            590
+          ],
+          "good": [
+            589,
+            0,
+            590,
+            0
+          ],
+          "angles_deg": [
+            0.141274,
+            0.0,
+            0.142653,
+            0.0
+          ],
+          "minimum_good": 531,
+          "winner": 2,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.24,
+          "matches": 566,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 554,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 554,
+              "accepted_non_infinite": 554,
+              "parallax_deg": 1.11943
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 554,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 554,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            6103.67,
+            6390.2
+          ],
+          "ratio": 0.488533,
+          "inliers": [
+            552,
+            554
+          ],
+          "good": [
+            0,
+            554,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            1.11943,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 498,
+          "winner": 1,
+          "failed_conditions": [],
+          "accepted_matches": 554,
+          "translation_t21": [
+            -0.738326,
+            -0.482684,
+            -0.471054
+          ]
+        }
+      ],
+      "frame_evidence": [
+        {
+          "timestamp": 1000.0,
+          "ready": false,
+          "features": 2992,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.04,
+          "ready": true,
+          "features": 2755,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.08,
+          "ready": true,
+          "features": 2794,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.12,
+          "ready": true,
+          "features": 2745,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.16,
+          "ready": true,
+          "features": 2812,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.2,
+          "ready": true,
+          "features": 2784,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.24,
+          "ready": true,
+          "features": 2771,
+          "occupied_cells": 16
+        }
+      ]
+    },
+    "final_gpu/runs/targeted-synthetic-checkrt/targeted_planar_translation_control/ORB-SLAM3": {
+      "full": {
+        "frames": 75,
+        "median_features": 2710,
+        "median_occupied_cells": 16,
+        "attempts": 74,
+        "below100": 0,
+        "model_counts": {
+          "F": 74
+        },
+        "failed_F_conditions": {
+          "ambiguous_candidate": 28,
+          "winner_parallax": 55,
+          "minimum_good": 41
+        },
+        "accepted": [
+          {
+            "timestamp": 1002.96,
+            "matches": 350,
+            "checks": [
+              {
+                "nonfinite": 0,
+                "depth_first": 347,
+                "depth_second": 0,
+                "reprojection_first": 0,
+                "reprojection_second": 0,
+                "accepted": 0,
+                "accepted_non_infinite": 0,
+                "parallax_deg": 0.0
+              },
+              {
+                "nonfinite": 0,
+                "depth_first": 343,
+                "depth_second": 0,
+                "reprojection_first": 1,
+                "reprojection_second": 0,
+                "accepted": 3,
+                "accepted_non_infinite": 3,
+                "parallax_deg": 3.81239
+              },
+              {
+                "nonfinite": 0,
+                "depth_first": 0,
+                "depth_second": 347,
+                "reprojection_first": 0,
+                "reprojection_second": 0,
+                "accepted": 0,
+                "accepted_non_infinite": 0,
+                "parallax_deg": 0.0
+              },
+              {
+                "nonfinite": 0,
+                "depth_first": 4,
+                "depth_second": 0,
+                "reprojection_first": 9,
+                "reprojection_second": 15,
+                "accepted": 319,
+                "accepted_non_infinite": 319,
+                "parallax_deg": 1.12326
+              }
+            ],
+            "model": "F",
+            "scores": [
+              3788.13,
+              4019.79
+            ],
+            "ratio": 0.485166,
+            "inliers": [
+              341,
+              347
+            ],
+            "good": [
+              0,
+              3,
+              0,
+              319
+            ],
+            "angles_deg": [
+              0.0,
+              3.81239,
+              0.0,
+              1.12326
+            ],
+            "minimum_good": 312,
+            "winner": 3,
+            "failed_conditions": [],
+            "accepted_matches": 319,
+            "translation_t21": [
+              0.282933,
+              0.0427068,
+              -0.958188
+            ]
+          }
+        ]
+      },
+      "common_prefix": {
+        "frames": 7,
+        "median_features": 2792,
+        "median_occupied_cells": 16,
+        "attempts": 6,
+        "below100": 0,
+        "model_counts": {
+          "F": 6
+        },
+        "failed_F_conditions": {
+          "ambiguous_candidate": 4,
+          "winner_parallax": 5,
+          "minimum_good": 1
+        },
+        "accepted": []
+      },
+      "attempts": [
+        {
+          "timestamp": 1000.04,
+          "matches": 714,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 712,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 3,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 709,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0906541
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 712,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 712,
+              "accepted_non_infinite": 3,
+              "parallax_deg": 0.0948728
+            }
+          ],
+          "model": "F",
+          "scores": [
+            7868.11,
+            8237.33
+          ],
+          "ratio": 0.488537,
+          "inliers": [
+            707,
+            712
+          ],
+          "good": [
+            0,
+            709,
+            0,
+            712
+          ],
+          "angles_deg": [
+            0.0,
+            0.0906541,
+            0.0,
+            0.0948728
+          ],
+          "minimum_good": 640,
+          "winner": 3,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.08,
+          "matches": 659,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 656,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 656,
+              "accepted_non_infinite": 118,
+              "parallax_deg": 0.408783
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 656,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 118,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 538,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.3363
+            }
+          ],
+          "model": "F",
+          "scores": [
+            7227.54,
+            7563.81
+          ],
+          "ratio": 0.488633,
+          "inliers": [
+            654,
+            656
+          ],
+          "good": [
+            0,
+            656,
+            0,
+            538
+          ],
+          "angles_deg": [
+            0.0,
+            0.408783,
+            0.0,
+            0.3363
+          ],
+          "minimum_good": 590,
+          "winner": 1,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.12,
+          "matches": 654,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 653,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 652,
+              "accepted_non_infinite": 196,
+              "parallax_deg": 0.434763
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 653,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 193,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 460,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.354982
+            }
+          ],
+          "model": "F",
+          "scores": [
+            7318.78,
+            7625.51
+          ],
+          "ratio": 0.489738,
+          "inliers": [
+            651,
+            653
+          ],
+          "good": [
+            0,
+            652,
+            0,
+            460
+          ],
+          "angles_deg": [
+            0.0,
+            0.434763,
+            0.0,
+            0.354982
+          ],
+          "minimum_good": 587,
+          "winner": 1,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.16,
+          "matches": 602,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 594,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.102792
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 594,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 594,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.102792
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 594,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            6622.15,
+            6884.98
+          ],
+          "ratio": 0.490271,
+          "inliers": [
+            594,
+            594
+          ],
+          "good": [
+            594,
+            0,
+            594,
+            0
+          ],
+          "angles_deg": [
+            0.102792,
+            0.0,
+            0.102792,
+            0.0
+          ],
+          "minimum_good": 534,
+          "winner": 0,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.2,
+          "matches": 562,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 558,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 128,
+              "reprojection_second": 16,
+              "accepted": 412,
+              "accepted_non_infinite": 412,
+              "parallax_deg": 1.92478
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 558,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 556,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 2,
+              "accepted_non_infinite": 2,
+              "parallax_deg": 1.26331
+            }
+          ],
+          "model": "F",
+          "scores": [
+            6174.51,
+            6411.9
+          ],
+          "ratio": 0.49057,
+          "inliers": [
+            556,
+            558
+          ],
+          "good": [
+            0,
+            412,
+            0,
+            2
+          ],
+          "angles_deg": [
+            0.0,
+            1.92478,
+            0.0,
+            1.26331
+          ],
+          "minimum_good": 502,
+          "winner": 1,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1000.24,
+          "matches": 541,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 540,
+              "accepted_non_infinite": 268,
+              "parallax_deg": 0.474365
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 540,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 268,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 272,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.342069
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 540,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5969.33,
+            6266.64
+          ],
+          "ratio": 0.487851,
+          "inliers": [
+            536,
+            540
+          ],
+          "good": [
+            540,
+            0,
+            272,
+            0
+          ],
+          "angles_deg": [
+            0.474365,
+            0.0,
+            0.342069,
+            0.0
+          ],
+          "minimum_good": 486,
+          "winner": 0,
+          "failed_conditions": [
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.28,
+          "matches": 511,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 1,
+              "reprojection_second": 0,
+              "accepted": 502,
+              "accepted_non_infinite": 501,
+              "parallax_deg": 0.730614
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 503,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 502,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 1,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.254878
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 503,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5539.3,
+            5830.11
+          ],
+          "ratio": 0.487211,
+          "inliers": [
+            501,
+            503
+          ],
+          "good": [
+            502,
+            0,
+            1,
+            0
+          ],
+          "angles_deg": [
+            0.730614,
+            0.0,
+            0.254878,
+            0.0
+          ],
+          "minimum_good": 452,
+          "winner": 0,
+          "failed_conditions": [
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.32,
+          "matches": 510,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 503,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.20463
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 503,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 502,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.20463
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 503,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5561.6,
+            5812.08
+          ],
+          "ratio": 0.488988,
+          "inliers": [
+            501,
+            503
+          ],
+          "good": [
+            503,
+            0,
+            502,
+            0
+          ],
+          "angles_deg": [
+            0.20463,
+            0.0,
+            0.20463,
+            0.0
+          ],
+          "minimum_good": 452,
+          "winner": 0,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.36,
+          "matches": 502,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 494,
+              "accepted_non_infinite": 3,
+              "parallax_deg": 0.209357
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 494,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 3,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 491,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.20463
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 494,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5406.85,
+            5704.9
+          ],
+          "ratio": 0.486588,
+          "inliers": [
+            490,
+            494
+          ],
+          "good": [
+            494,
+            0,
+            491,
+            0
+          ],
+          "angles_deg": [
+            0.209357,
+            0.0,
+            0.20463,
+            0.0
+          ],
+          "minimum_good": 444,
+          "winner": 0,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.4,
+          "matches": 507,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 497,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 497,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.286674
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 497,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 496,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.285305
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5541.04,
+            5784.87
+          ],
+          "ratio": 0.489235,
+          "inliers": [
+            495,
+            497
+          ],
+          "good": [
+            0,
+            497,
+            0,
+            496
+          ],
+          "angles_deg": [
+            0.0,
+            0.286674,
+            0.0,
+            0.285305
+          ],
+          "minimum_good": 447,
+          "winner": 1,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.44,
+          "matches": 480,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 471,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 6,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 465,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.247082
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 471,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 471,
+              "accepted_non_infinite": 6,
+              "parallax_deg": 0.255644
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5183.38,
+            5430.9
+          ],
+          "ratio": 0.48834,
+          "inliers": [
+            469,
+            471
+          ],
+          "good": [
+            0,
+            465,
+            0,
+            471
+          ],
+          "angles_deg": [
+            0.0,
+            0.247082,
+            0.0,
+            0.255644
+          ],
+          "minimum_good": 423,
+          "winner": 3,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.48,
+          "matches": 480,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 475,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 3,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 472,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.233231
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 475,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 475,
+              "accepted_non_infinite": 3,
+              "parallax_deg": 0.236563
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5293.05,
+            5508.61
+          ],
+          "ratio": 0.490022,
+          "inliers": [
+            473,
+            475
+          ],
+          "good": [
+            0,
+            472,
+            0,
+            475
+          ],
+          "angles_deg": [
+            0.0,
+            0.233231,
+            0.0,
+            0.236563
+          ],
+          "minimum_good": 427,
+          "winner": 3,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.52,
+          "matches": 498,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 495,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 495,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 495,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 475,
+              "reprojection_second": 0,
+              "accepted": 20,
+              "accepted_non_infinite": 20,
+              "parallax_deg": 3.26729
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5473.01,
+            5732.49
+          ],
+          "ratio": 0.488422,
+          "inliers": [
+            492,
+            495
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            20
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            3.26729
+          ],
+          "minimum_good": 445,
+          "winner": 3,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1000.56,
+          "matches": 452,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 444,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 444,
+              "accepted_non_infinite": 33,
+              "parallax_deg": 0.298707
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 444,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 33,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 411,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.225554
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4864.32,
+            5107.99
+          ],
+          "ratio": 0.487783,
+          "inliers": [
+            443,
+            444
+          ],
+          "good": [
+            0,
+            444,
+            0,
+            411
+          ],
+          "angles_deg": [
+            0.0,
+            0.298707,
+            0.0,
+            0.225554
+          ],
+          "minimum_good": 399,
+          "winner": 1,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.6,
+          "matches": 455,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 447,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 338,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 109,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.314035
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 447,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 447,
+              "accepted_non_infinite": 338,
+              "parallax_deg": 0.53008
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4918.55,
+            5181.82
+          ],
+          "ratio": 0.486967,
+          "inliers": [
+            445,
+            447
+          ],
+          "good": [
+            0,
+            109,
+            0,
+            447
+          ],
+          "angles_deg": [
+            0.0,
+            0.314035,
+            0.0,
+            0.53008
+          ],
+          "minimum_good": 402,
+          "winner": 3,
+          "failed_conditions": [
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.64,
+          "matches": 468,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 461,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 17,
+              "reprojection_second": 10,
+              "accepted": 432,
+              "accepted_non_infinite": 423,
+              "parallax_deg": 0.780343
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 461,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 450,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 11,
+              "accepted_non_infinite": 2,
+              "parallax_deg": 0.209357
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5071.5,
+            5334.35
+          ],
+          "ratio": 0.48737,
+          "inliers": [
+            457,
+            461
+          ],
+          "good": [
+            0,
+            432,
+            0,
+            11
+          ],
+          "angles_deg": [
+            0.0,
+            0.780343,
+            0.0,
+            0.209357
+          ],
+          "minimum_good": 414,
+          "winner": 1,
+          "failed_conditions": [
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.68,
+          "matches": 457,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 450,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 450,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 234,
+              "reprojection_second": 3,
+              "accepted": 213,
+              "accepted_non_infinite": 213,
+              "parallax_deg": 4.41934
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 450,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4930.72,
+            5197.03
+          ],
+          "ratio": 0.486853,
+          "inliers": [
+            447,
+            450
+          ],
+          "good": [
+            0,
+            0,
+            213,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            4.41934,
+            0.0
+          ],
+          "minimum_good": 405,
+          "winner": 2,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1000.72,
+          "matches": 450,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 443,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 443,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 165,
+              "reprojection_second": 3,
+              "accepted": 275,
+              "accepted_non_infinite": 275,
+              "parallax_deg": 1.11715
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 443,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4879.41,
+            5090.07
+          ],
+          "ratio": 0.489435,
+          "inliers": [
+            441,
+            443
+          ],
+          "good": [
+            0,
+            0,
+            275,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            1.11715,
+            0.0
+          ],
+          "minimum_good": 398,
+          "winner": 2,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1000.76,
+          "matches": 428,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 424,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 219,
+              "reprojection_second": 0,
+              "accepted": 204,
+              "accepted_non_infinite": 204,
+              "parallax_deg": 1.9437
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 424,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 423,
+              "depth_second": 0,
+              "reprojection_first": 1,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4711.2,
+            4909.2
+          ],
+          "ratio": 0.489709,
+          "inliers": [
+            423,
+            424
+          ],
+          "good": [
+            0,
+            204,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            1.9437,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 381,
+          "winner": 1,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1000.8,
+          "matches": 413,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 405,
+              "accepted_non_infinite": 16,
+              "parallax_deg": 0.263187
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 405,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 16,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 389,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.228997
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 405,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4533.75,
+            4699.95
+          ],
+          "ratio": 0.491,
+          "inliers": [
+            404,
+            405
+          ],
+          "good": [
+            405,
+            0,
+            389,
+            0
+          ],
+          "angles_deg": [
+            0.263187,
+            0.0,
+            0.228997,
+            0.0
+          ],
+          "minimum_good": 364,
+          "winner": 0,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.84,
+          "matches": 389,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 182,
+              "reprojection_second": 19,
+              "accepted": 184,
+              "accepted_non_infinite": 184,
+              "parallax_deg": 3.27405
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 387,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 385,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 2,
+              "accepted_non_infinite": 2,
+              "parallax_deg": 4.74549
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 387,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4264.88,
+            4467.05
+          ],
+          "ratio": 0.488424,
+          "inliers": [
+            383,
+            387
+          ],
+          "good": [
+            184,
+            0,
+            2,
+            0
+          ],
+          "angles_deg": [
+            3.27405,
+            0.0,
+            4.74549,
+            0.0
+          ],
+          "minimum_good": 348,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1000.88,
+          "matches": 393,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 388,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 388,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 306,
+              "reprojection_second": 5,
+              "accepted": 77,
+              "accepted_non_infinite": 77,
+              "parallax_deg": 1.50272
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 388,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4304.38,
+            4501.94
+          ],
+          "ratio": 0.488783,
+          "inliers": [
+            387,
+            388
+          ],
+          "good": [
+            0,
+            0,
+            77,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            1.50272,
+            0.0
+          ],
+          "minimum_good": 349,
+          "winner": 2,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1000.92,
+          "matches": 394,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 389,
+              "accepted_non_infinite": 9,
+              "parallax_deg": 0.313412
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 390,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 9,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 381,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.310274
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 390,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4221.75,
+            4493.95
+          ],
+          "ratio": 0.484385,
+          "inliers": [
+            383,
+            390
+          ],
+          "good": [
+            389,
+            0,
+            381,
+            0
+          ],
+          "angles_deg": [
+            0.313412,
+            0.0,
+            0.310274,
+            0.0
+          ],
+          "minimum_good": 351,
+          "winner": 0,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1000.96,
+          "matches": 373,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 66,
+              "depth_second": 0,
+              "reprojection_first": 1,
+              "reprojection_second": 1,
+              "accepted": 299,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.327456
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 367,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 1,
+              "reprojection_first": 1,
+              "reprojection_second": 1,
+              "accepted": 363,
+              "accepted_non_infinite": 65,
+              "parallax_deg": 0.373253
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 366,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 1,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 3.96057
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4048.83,
+            4246.5
+          ],
+          "ratio": 0.488085,
+          "inliers": [
+            364,
+            367
+          ],
+          "good": [
+            299,
+            0,
+            363,
+            1
+          ],
+          "angles_deg": [
+            0.327456,
+            0.0,
+            0.373253,
+            3.96057
+          ],
+          "minimum_good": 330,
+          "winner": 2,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.0,
+          "matches": 377,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 374,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 40,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 334,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.3363
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 374,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 374,
+              "accepted_non_infinite": 40,
+              "parallax_deg": 0.350545
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4150.92,
+            4308.72
+          ],
+          "ratio": 0.490673,
+          "inliers": [
+            372,
+            374
+          ],
+          "good": [
+            0,
+            334,
+            0,
+            374
+          ],
+          "angles_deg": [
+            0.0,
+            0.3363,
+            0.0,
+            0.350545
+          ],
+          "minimum_good": 336,
+          "winner": 3,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.04,
+          "matches": 371,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 363,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 2,
+              "accepted_non_infinite": 2,
+              "parallax_deg": 11.8098
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 365,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 178,
+              "reprojection_second": 11,
+              "accepted": 174,
+              "accepted_non_infinite": 174,
+              "parallax_deg": 1.52097
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 365,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4006.02,
+            4182.05
+          ],
+          "ratio": 0.489251,
+          "inliers": [
+            360,
+            365
+          ],
+          "good": [
+            2,
+            0,
+            174,
+            0
+          ],
+          "angles_deg": [
+            11.8098,
+            0.0,
+            1.52097,
+            0.0
+          ],
+          "minimum_good": 328,
+          "winner": 2,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1001.08,
+          "matches": 353,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 204,
+              "depth_second": 0,
+              "reprojection_first": 6,
+              "reprojection_second": 0,
+              "accepted": 135,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.28393
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 345,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 6,
+              "reprojection_second": 0,
+              "accepted": 339,
+              "accepted_non_infinite": 204,
+              "parallax_deg": 0.473126
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 345,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3764.5,
+            3975.89
+          ],
+          "ratio": 0.486345,
+          "inliers": [
+            343,
+            345
+          ],
+          "good": [
+            135,
+            0,
+            339,
+            0
+          ],
+          "angles_deg": [
+            0.28393,
+            0.0,
+            0.473126,
+            0.0
+          ],
+          "minimum_good": 310,
+          "winner": 2,
+          "failed_conditions": [
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.12,
+          "matches": 342,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 335,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 335,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 27,
+              "reprojection_second": 17,
+              "accepted": 291,
+              "accepted_non_infinite": 291,
+              "parallax_deg": 1.25679
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 335,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3618.71,
+            3846.16
+          ],
+          "ratio": 0.484765,
+          "inliers": [
+            331,
+            335
+          ],
+          "good": [
+            0,
+            0,
+            291,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            1.25679,
+            0.0
+          ],
+          "minimum_good": 301,
+          "winner": 2,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1001.16,
+          "matches": 358,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 1,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 349,
+              "accepted_non_infinite": 4,
+              "parallax_deg": 0.166689
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 349,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 1,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 1.83248
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 5,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 345,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.157018
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 350,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3837.69,
+            4046.99
+          ],
+          "ratio": 0.486727,
+          "inliers": [
+            348,
+            350
+          ],
+          "good": [
+            349,
+            1,
+            345,
+            0
+          ],
+          "angles_deg": [
+            0.166689,
+            1.83248,
+            0.157018,
+            0.0
+          ],
+          "minimum_good": 315,
+          "winner": 0,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.2,
+          "matches": 344,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 339,
+              "depth_second": 0,
+              "reprojection_first": 1,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 340,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 327,
+              "reprojection_second": 0,
+              "accepted": 12,
+              "accepted_non_infinite": 12,
+              "parallax_deg": 3.89621
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 340,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3700.12,
+            3893.39
+          ],
+          "ratio": 0.487274,
+          "inliers": [
+            334,
+            340
+          ],
+          "good": [
+            0,
+            0,
+            12,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            3.89621,
+            0.0
+          ],
+          "minimum_good": 306,
+          "winner": 2,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1001.24,
+          "matches": 359,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 351,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 3,
+              "depth_second": 345,
+              "reprojection_first": 3,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 351,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 345,
+              "depth_second": 3,
+              "reprojection_first": 3,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3844.71,
+            4026.78
+          ],
+          "ratio": 0.488434,
+          "inliers": [
+            348,
+            351
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 315,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.28,
+          "matches": 378,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 374,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 373,
+              "accepted_non_infinite": 24,
+              "parallax_deg": 0.279765
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 374,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 24,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 350,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.218503
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4129.67,
+            4310.68
+          ],
+          "ratio": 0.489277,
+          "inliers": [
+            373,
+            374
+          ],
+          "good": [
+            0,
+            373,
+            0,
+            350
+          ],
+          "angles_deg": [
+            0.0,
+            0.279765,
+            0.0,
+            0.218503
+          ],
+          "minimum_good": 336,
+          "winner": 1,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.32,
+          "matches": 391,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 99,
+              "reprojection_second": 0,
+              "accepted": 287,
+              "accepted_non_infinite": 271,
+              "parallax_deg": 0.758472
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 386,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 370,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 16,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.141274
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 386,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4277.91,
+            4479.64
+          ],
+          "ratio": 0.488482,
+          "inliers": [
+            386,
+            386
+          ],
+          "good": [
+            287,
+            0,
+            16,
+            0
+          ],
+          "angles_deg": [
+            0.758472,
+            0.0,
+            0.141274,
+            0.0
+          ],
+          "minimum_good": 347,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.36,
+          "matches": 415,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 366,
+              "reprojection_second": 5,
+              "accepted": 41,
+              "accepted_non_infinite": 41,
+              "parallax_deg": 3.68472
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 412,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 412,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 412,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4541.76,
+            4774.29
+          ],
+          "ratio": 0.48752,
+          "inliers": [
+            408,
+            412
+          ],
+          "good": [
+            41,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            3.68472,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 370,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1001.4,
+          "matches": 419,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 416,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 416,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 416,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 416,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4615.67,
+            4852.24
+          ],
+          "ratio": 0.487506,
+          "inliers": [
+            415,
+            416
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 374,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.44,
+          "matches": 417,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 414,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 414,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 414,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 331,
+              "reprojection_second": 6,
+              "accepted": 77,
+              "accepted_non_infinite": 77,
+              "parallax_deg": 6.55667
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4532.51,
+            4735.96
+          ],
+          "ratio": 0.489025,
+          "inliers": [
+            412,
+            414
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            77
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            6.55667
+          ],
+          "minimum_good": 372,
+          "winner": 3,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1001.48,
+          "matches": 432,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 428,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 428,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 428,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 428,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4700.49,
+            4976.38
+          ],
+          "ratio": 0.485745,
+          "inliers": [
+            424,
+            428
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 385,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.52,
+          "matches": 440,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 434,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.234068
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 434,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 433,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.234068
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 434,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4712.94,
+            4987.4
+          ],
+          "ratio": 0.485853,
+          "inliers": [
+            431,
+            434
+          ],
+          "good": [
+            434,
+            0,
+            433,
+            0
+          ],
+          "angles_deg": [
+            0.234068,
+            0.0,
+            0.234068,
+            0.0
+          ],
+          "minimum_good": 390,
+          "winner": 0,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.56,
+          "matches": 456,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 450,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 452,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 450,
+              "depth_second": 0,
+              "reprojection_first": 2,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 452,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4988.29,
+            5234.16
+          ],
+          "ratio": 0.487974,
+          "inliers": [
+            446,
+            452
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 406,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.6,
+          "matches": 448,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 443,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 443,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 34,
+              "reprojection_second": 0,
+              "accepted": 409,
+              "accepted_non_infinite": 409,
+              "parallax_deg": 0.821867
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 443,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4813.41,
+            5061.72
+          ],
+          "ratio": 0.487428,
+          "inliers": [
+            441,
+            443
+          ],
+          "good": [
+            0,
+            0,
+            409,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.821867,
+            0.0
+          ],
+          "minimum_good": 398,
+          "winner": 2,
+          "failed_conditions": [
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.64,
+          "matches": 469,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 100,
+              "depth_second": 0,
+              "reprojection_first": 7,
+              "reprojection_second": 0,
+              "accepted": 357,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.333965
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 464,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 9,
+              "reprojection_second": 0,
+              "accepted": 455,
+              "accepted_non_infinite": 98,
+              "parallax_deg": 0.39217
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 464,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5121.87,
+            5352.11
+          ],
+          "ratio": 0.489009,
+          "inliers": [
+            464,
+            464
+          ],
+          "good": [
+            357,
+            0,
+            455,
+            0
+          ],
+          "angles_deg": [
+            0.333965,
+            0.0,
+            0.39217,
+            0.0
+          ],
+          "minimum_good": 417,
+          "winner": 2,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.68,
+          "matches": 513,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 508,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 508,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 508,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 508,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5714.65,
+            5953.94
+          ],
+          "ratio": 0.489747,
+          "inliers": [
+            507,
+            508
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 457,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.72,
+          "matches": 550,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 546,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 58,
+              "depth_second": 484,
+              "reprojection_first": 4,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 105,
+              "depth_second": 0,
+              "reprojection_first": 441,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 484,
+              "depth_second": 58,
+              "reprojection_first": 4,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            6161.25,
+            6404.63
+          ],
+          "ratio": 0.490316,
+          "inliers": [
+            545,
+            546
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 491,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.76,
+          "matches": 580,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 577,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 575,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 577,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 575,
+              "depth_second": 0,
+              "reprojection_first": 2,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            6481.17,
+            6780.1
+          ],
+          "ratio": 0.488729,
+          "inliers": [
+            573,
+            577
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 519,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.8,
+          "matches": 620,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 619,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 619,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 211,
+              "reprojection_second": 8,
+              "accepted": 400,
+              "accepted_non_infinite": 400,
+              "parallax_deg": 1.19108
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 619,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            7258.96,
+            7356.91
+          ],
+          "ratio": 0.496649,
+          "inliers": [
+            619,
+            619
+          ],
+          "good": [
+            0,
+            0,
+            400,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            1.19108,
+            0.0
+          ],
+          "minimum_good": 557,
+          "winner": 2,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1001.84,
+          "matches": 510,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 333,
+              "depth_second": 158,
+              "reprojection_first": 10,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 501,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 158,
+              "depth_second": 333,
+              "reprojection_first": 10,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 501,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5366.49,
+            5717.11
+          ],
+          "ratio": 0.484183,
+          "inliers": [
+            499,
+            501
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 450,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.88,
+          "matches": 565,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 5,
+              "depth_second": 0,
+              "reprojection_first": 557,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 562,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 560,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 562,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            6188.94,
+            6552.32
+          ],
+          "ratio": 0.48574,
+          "inliers": [
+            557,
+            562
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 505,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.92,
+          "matches": 535,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 144,
+              "depth_second": 381,
+              "reprojection_first": 5,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 530,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 381,
+              "depth_second": 144,
+              "reprojection_first": 5,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 530,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5841.51,
+            6135.95
+          ],
+          "ratio": 0.487709,
+          "inliers": [
+            527,
+            530
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 477,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1001.96,
+          "matches": 544,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 87,
+              "reprojection_second": 5,
+              "accepted": 446,
+              "accepted_non_infinite": 2,
+              "parallax_deg": 0.165511
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 540,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 87,
+              "reprojection_second": 5,
+              "accepted": 446,
+              "accepted_non_infinite": 2,
+              "parallax_deg": 0.165511
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 540,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5914.56,
+            6225.31
+          ],
+          "ratio": 0.487201,
+          "inliers": [
+            536,
+            540
+          ],
+          "good": [
+            446,
+            0,
+            446,
+            0
+          ],
+          "angles_deg": [
+            0.165511,
+            0.0,
+            0.165511,
+            0.0
+          ],
+          "minimum_good": 486,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.0,
+          "matches": 519,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 512,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 506,
+              "reprojection_second": 0,
+              "accepted": 6,
+              "accepted_non_infinite": 6,
+              "parallax_deg": 1.27656
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 512,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 512,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5666.81,
+            5943.4
+          ],
+          "ratio": 0.488088,
+          "inliers": [
+            511,
+            512
+          ],
+          "good": [
+            0,
+            6,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            1.27656,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 460,
+          "winner": 1,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1002.04,
+          "matches": 502,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 499,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 5,
+              "depth_second": 0,
+              "reprojection_first": 494,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 499,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 494,
+              "depth_second": 0,
+              "reprojection_first": 5,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5376.5,
+            5708.67
+          ],
+          "ratio": 0.485018,
+          "inliers": [
+            488,
+            499
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 449,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.08,
+          "matches": 485,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 480,
+              "accepted_non_infinite": 2,
+              "parallax_deg": 0.170174
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 482,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 480,
+              "accepted_non_infinite": 2,
+              "parallax_deg": 0.170174
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 482,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5296.98,
+            5527.7
+          ],
+          "ratio": 0.489343,
+          "inliers": [
+            478,
+            482
+          ],
+          "good": [
+            480,
+            0,
+            480,
+            0
+          ],
+          "angles_deg": [
+            0.170174,
+            0.0,
+            0.170174,
+            0.0
+          ],
+          "minimum_good": 433,
+          "winner": 0,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.12,
+          "matches": 478,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 475,
+              "depth_second": 0,
+              "reprojection_first": 2,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 477,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 475,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 477,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            5218.87,
+            5505.01
+          ],
+          "ratio": 0.486659,
+          "inliers": [
+            470,
+            477
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 429,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.16,
+          "matches": 447,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 440,
+              "depth_second": 0,
+              "reprojection_first": 4,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 444,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 4,
+              "depth_second": 0,
+              "reprojection_first": 440,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 444,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4859.12,
+            5114.06
+          ],
+          "ratio": 0.487219,
+          "inliers": [
+            437,
+            444
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 399,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.2,
+          "matches": 460,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 452,
+              "depth_second": 0,
+              "reprojection_first": 7,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 169,
+              "depth_second": 285,
+              "reprojection_first": 5,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 7,
+              "depth_second": 0,
+              "reprojection_first": 452,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 285,
+              "depth_second": 169,
+              "reprojection_first": 5,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4957.8,
+            5325.42
+          ],
+          "ratio": 0.482125,
+          "inliers": [
+            448,
+            459
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 413,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.24,
+          "matches": 413,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 405,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 106,
+              "reprojection_second": 0,
+              "accepted": 298,
+              "accepted_non_infinite": 230,
+              "parallax_deg": 0.52749
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 405,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 304,
+              "depth_second": 0,
+              "reprojection_first": 33,
+              "reprojection_second": 0,
+              "accepted": 68,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.222936
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4395.95,
+            4676.15
+          ],
+          "ratio": 0.484557,
+          "inliers": [
+            401,
+            405
+          ],
+          "good": [
+            0,
+            298,
+            0,
+            68
+          ],
+          "angles_deg": [
+            0.0,
+            0.52749,
+            0.0,
+            0.222936
+          ],
+          "minimum_good": 364,
+          "winner": 1,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.28,
+          "matches": 408,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 401,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 400,
+              "depth_second": 0,
+              "reprojection_first": 1,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 401,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 377,
+              "reprojection_second": 0,
+              "accepted": 24,
+              "accepted_non_infinite": 24,
+              "parallax_deg": 1.82617
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4394.26,
+            4647.33
+          ],
+          "ratio": 0.486005,
+          "inliers": [
+            396,
+            401
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            24
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            1.82617
+          ],
+          "minimum_good": 360,
+          "winner": 3,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1002.32,
+          "matches": 383,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 377,
+              "depth_second": 0,
+              "reprojection_first": 4,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 359,
+              "depth_second": 20,
+              "reprojection_first": 2,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 4,
+              "depth_second": 0,
+              "reprojection_first": 377,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 20,
+              "depth_second": 359,
+              "reprojection_first": 2,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4176.56,
+            4396.69
+          ],
+          "ratio": 0.487162,
+          "inliers": [
+            375,
+            381
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 342,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.36,
+          "matches": 377,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 376,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 368,
+              "depth_second": 0,
+              "reprojection_first": 8,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 376,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 7,
+              "depth_second": 0,
+              "reprojection_first": 369,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            4013.83,
+            4276.94
+          ],
+          "ratio": 0.484132,
+          "inliers": [
+            363,
+            376
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 338,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.4,
+          "matches": 371,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 366,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 360,
+              "depth_second": 0,
+              "reprojection_first": 6,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 366,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 5,
+              "depth_second": 0,
+              "reprojection_first": 342,
+              "reprojection_second": 2,
+              "accepted": 17,
+              "accepted_non_infinite": 17,
+              "parallax_deg": 4.36035
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3920.38,
+            4174.79
+          ],
+          "ratio": 0.484286,
+          "inliers": [
+            358,
+            366
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            17
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            4.36035
+          ],
+          "minimum_good": 329,
+          "winner": 3,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1002.44,
+          "matches": 356,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 348,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 155,
+              "reprojection_second": 1,
+              "accepted": 192,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.172459
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 348,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 153,
+              "reprojection_second": 1,
+              "accepted": 192,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.172459
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3832.09,
+            4019.3
+          ],
+          "ratio": 0.488078,
+          "inliers": [
+            345,
+            348
+          ],
+          "good": [
+            0,
+            192,
+            0,
+            192
+          ],
+          "angles_deg": [
+            0.0,
+            0.172459,
+            0.0,
+            0.172459
+          ],
+          "minimum_good": 313,
+          "winner": 1,
+          "failed_conditions": [
+            "minimum_good",
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.48,
+          "matches": 356,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 2,
+              "depth_second": 0,
+              "reprojection_first": 63,
+              "reprojection_second": 11,
+              "accepted": 275,
+              "accepted_non_infinite": 221,
+              "parallax_deg": 0.644981
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 351,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 296,
+              "depth_second": 0,
+              "reprojection_first": 1,
+              "reprojection_second": 0,
+              "accepted": 54,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.184517
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 351,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3806.61,
+            4029.77
+          ],
+          "ratio": 0.485762,
+          "inliers": [
+            347,
+            351
+          ],
+          "good": [
+            275,
+            0,
+            54,
+            0
+          ],
+          "angles_deg": [
+            0.644981,
+            0.0,
+            0.184517,
+            0.0
+          ],
+          "minimum_good": 315,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.52,
+          "matches": 352,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 346,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 345,
+              "depth_second": 0,
+              "reprojection_first": 1,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 346,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 242,
+              "reprojection_second": 0,
+              "accepted": 103,
+              "accepted_non_infinite": 103,
+              "parallax_deg": 1.56985
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3748.73,
+            4012.62
+          ],
+          "ratio": 0.483,
+          "inliers": [
+            343,
+            346
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            103
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            1.56985
+          ],
+          "minimum_good": 311,
+          "winner": 3,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1002.56,
+          "matches": 343,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 336,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 23,
+              "depth_second": 0,
+              "reprojection_first": 1,
+              "reprojection_second": 1,
+              "accepted": 311,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.29342
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 336,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 2,
+              "reprojection_second": 1,
+              "accepted": 333,
+              "accepted_non_infinite": 22,
+              "parallax_deg": 0.313412
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3680.07,
+            3886.08
+          ],
+          "ratio": 0.486386,
+          "inliers": [
+            335,
+            336
+          ],
+          "good": [
+            0,
+            311,
+            0,
+            333
+          ],
+          "angles_deg": [
+            0.0,
+            0.29342,
+            0.0,
+            0.313412
+          ],
+          "minimum_good": 302,
+          "winner": 3,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.6,
+          "matches": 330,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 321,
+              "accepted_non_infinite": 14,
+              "parallax_deg": 0.255644
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 322,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 14,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 308,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.2158
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 322,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3497.26,
+            3726.17
+          ],
+          "ratio": 0.484155,
+          "inliers": [
+            320,
+            322
+          ],
+          "good": [
+            321,
+            0,
+            308,
+            0
+          ],
+          "angles_deg": [
+            0.255644,
+            0.0,
+            0.2158,
+            0.0
+          ],
+          "minimum_good": 289,
+          "winner": 0,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.64,
+          "matches": 322,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 315,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 3,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 312,
+              "accepted_non_infinite": 19,
+              "parallax_deg": 0.282549
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 315,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 20,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 295,
+              "accepted_non_infinite": 3,
+              "parallax_deg": 0.261696
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3448.67,
+            3656.71
+          ],
+          "ratio": 0.485361,
+          "inliers": [
+            311,
+            315
+          ],
+          "good": [
+            0,
+            312,
+            0,
+            295
+          ],
+          "angles_deg": [
+            0.0,
+            0.282549,
+            0.0,
+            0.261696
+          ],
+          "minimum_good": 283,
+          "winner": 1,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.68,
+          "matches": 324,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 320,
+              "reprojection_first": 2,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 322,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 320,
+              "depth_second": 1,
+              "reprojection_first": 2,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 321,
+              "depth_second": 0,
+              "reprojection_first": 2,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3509.31,
+            3723.33
+          ],
+          "ratio": 0.485205,
+          "inliers": [
+            316,
+            323
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "minimum_good": 290,
+          "winner": 0,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.72,
+          "matches": 325,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 14,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 308,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.227282
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 322,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 321,
+              "accepted_non_infinite": 14,
+              "parallax_deg": 0.255644
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 322,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3551.15,
+            3726.82
+          ],
+          "ratio": 0.487931,
+          "inliers": [
+            320,
+            322
+          ],
+          "good": [
+            308,
+            0,
+            321,
+            0
+          ],
+          "angles_deg": [
+            0.227282,
+            0.0,
+            0.255644,
+            0.0
+          ],
+          "minimum_good": 289,
+          "winner": 2,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.76,
+          "matches": 336,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 19,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 311,
+              "accepted_non_infinite": 4,
+              "parallax_deg": 0.214891
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 330,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 4,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 326,
+              "accepted_non_infinite": 19,
+              "parallax_deg": 0.263187
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 330,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3593.05,
+            3784.48
+          ],
+          "ratio": 0.487026,
+          "inliers": [
+            324,
+            330
+          ],
+          "good": [
+            311,
+            0,
+            326,
+            0
+          ],
+          "angles_deg": [
+            0.214891,
+            0.0,
+            0.263187,
+            0.0
+          ],
+          "minimum_good": 297,
+          "winner": 2,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.8,
+          "matches": 330,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 1,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 320,
+              "accepted_non_infinite": 11,
+              "parallax_deg": 0.262443
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 321,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 11,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 310,
+              "accepted_non_infinite": 1,
+              "parallax_deg": 0.243893
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 321,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3535.29,
+            3728.32
+          ],
+          "ratio": 0.486713,
+          "inliers": [
+            319,
+            321
+          ],
+          "good": [
+            320,
+            0,
+            310,
+            0
+          ],
+          "angles_deg": [
+            0.262443,
+            0.0,
+            0.243893,
+            0.0
+          ],
+          "minimum_good": 288,
+          "winner": 0,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.84,
+          "matches": 340,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 331,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 331,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 222,
+              "reprojection_second": 3,
+              "accepted": 106,
+              "accepted_non_infinite": 106,
+              "parallax_deg": 2.18704
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 331,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3622.27,
+            3819.19
+          ],
+          "ratio": 0.486769,
+          "inliers": [
+            329,
+            331
+          ],
+          "good": [
+            0,
+            0,
+            106,
+            0
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            2.18704,
+            0.0
+          ],
+          "minimum_good": 297,
+          "winner": 2,
+          "failed_conditions": [
+            "minimum_good"
+          ]
+        },
+        {
+          "timestamp": 1002.88,
+          "matches": 349,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 335,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 25,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 310,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.225554
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 335,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 335,
+              "accepted_non_infinite": 25,
+              "parallax_deg": 0.28599
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3676.51,
+            3858.56
+          ],
+          "ratio": 0.48792,
+          "inliers": [
+            335,
+            335
+          ],
+          "good": [
+            0,
+            310,
+            0,
+            335
+          ],
+          "angles_deg": [
+            0.0,
+            0.225554,
+            0.0,
+            0.28599
+          ],
+          "minimum_good": 301,
+          "winner": 3,
+          "failed_conditions": [
+            "ambiguous_candidate",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.92,
+          "matches": 341,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 336,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 336,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 336,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 0,
+              "reprojection_first": 205,
+              "reprojection_second": 4,
+              "accepted": 127,
+              "accepted_non_infinite": 127,
+              "parallax_deg": 0.756664
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3662.81,
+            3850.76
+          ],
+          "ratio": 0.487492,
+          "inliers": [
+            335,
+            336
+          ],
+          "good": [
+            0,
+            0,
+            0,
+            127
+          ],
+          "angles_deg": [
+            0.0,
+            0.0,
+            0.0,
+            0.756664
+          ],
+          "minimum_good": 302,
+          "winner": 3,
+          "failed_conditions": [
+            "minimum_good",
+            "winner_parallax"
+          ]
+        },
+        {
+          "timestamp": 1002.96,
+          "matches": 350,
+          "checks": [
+            {
+              "nonfinite": 0,
+              "depth_first": 347,
+              "depth_second": 0,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 343,
+              "depth_second": 0,
+              "reprojection_first": 1,
+              "reprojection_second": 0,
+              "accepted": 3,
+              "accepted_non_infinite": 3,
+              "parallax_deg": 3.81239
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 0,
+              "depth_second": 347,
+              "reprojection_first": 0,
+              "reprojection_second": 0,
+              "accepted": 0,
+              "accepted_non_infinite": 0,
+              "parallax_deg": 0.0
+            },
+            {
+              "nonfinite": 0,
+              "depth_first": 4,
+              "depth_second": 0,
+              "reprojection_first": 9,
+              "reprojection_second": 15,
+              "accepted": 319,
+              "accepted_non_infinite": 319,
+              "parallax_deg": 1.12326
+            }
+          ],
+          "model": "F",
+          "scores": [
+            3788.13,
+            4019.79
+          ],
+          "ratio": 0.485166,
+          "inliers": [
+            341,
+            347
+          ],
+          "good": [
+            0,
+            3,
+            0,
+            319
+          ],
+          "angles_deg": [
+            0.0,
+            3.81239,
+            0.0,
+            1.12326
+          ],
+          "minimum_good": 312,
+          "winner": 3,
+          "failed_conditions": [],
+          "accepted_matches": 319,
+          "translation_t21": [
+            0.282933,
+            0.0427068,
+            -0.958188
+          ]
+        }
+      ],
+      "frame_evidence": [
+        {
+          "timestamp": 1000.0,
+          "ready": false,
+          "features": 2992,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.04,
+          "ready": true,
+          "features": 2831,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.08,
+          "ready": true,
+          "features": 2790,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.12,
+          "ready": true,
+          "features": 2822,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.16,
+          "ready": true,
+          "features": 2754,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.2,
+          "ready": true,
+          "features": 2772,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.24,
+          "ready": true,
+          "features": 2792,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.28,
+          "ready": true,
+          "features": 2747,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.32,
+          "ready": true,
+          "features": 2768,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.36,
+          "ready": true,
+          "features": 2722,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.4,
+          "ready": true,
+          "features": 2706,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.44,
+          "ready": true,
+          "features": 2648,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.48,
+          "ready": true,
+          "features": 2686,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.52,
+          "ready": true,
+          "features": 2654,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.56,
+          "ready": true,
+          "features": 2584,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.6,
+          "ready": true,
+          "features": 2619,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.64,
+          "ready": true,
+          "features": 2731,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.68,
+          "ready": true,
+          "features": 2658,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.72,
+          "ready": true,
+          "features": 2717,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.76,
+          "ready": true,
+          "features": 2672,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.8,
+          "ready": true,
+          "features": 2709,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.84,
+          "ready": true,
+          "features": 2708,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.88,
+          "ready": true,
+          "features": 2682,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.92,
+          "ready": true,
+          "features": 2680,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1000.96,
+          "ready": true,
+          "features": 2679,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.0,
+          "ready": true,
+          "features": 2686,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.04,
+          "ready": true,
+          "features": 2714,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.08,
+          "ready": true,
+          "features": 2701,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.12,
+          "ready": true,
+          "features": 2688,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.16,
+          "ready": true,
+          "features": 2721,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.2,
+          "ready": true,
+          "features": 2713,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.24,
+          "ready": true,
+          "features": 2635,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.28,
+          "ready": true,
+          "features": 2666,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.32,
+          "ready": true,
+          "features": 2697,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.36,
+          "ready": true,
+          "features": 2733,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.4,
+          "ready": true,
+          "features": 2767,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.44,
+          "ready": true,
+          "features": 2799,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.48,
+          "ready": true,
+          "features": 2824,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.52,
+          "ready": true,
+          "features": 2832,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.56,
+          "ready": true,
+          "features": 2892,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.6,
+          "ready": true,
+          "features": 2785,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.64,
+          "ready": true,
+          "features": 2788,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.68,
+          "ready": true,
+          "features": 2875,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.72,
+          "ready": true,
+          "features": 2980,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.76,
+          "ready": true,
+          "features": 2946,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.8,
+          "ready": true,
+          "features": 2807,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.84,
+          "ready": true,
+          "features": 2767,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.88,
+          "ready": true,
+          "features": 2921,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.92,
+          "ready": true,
+          "features": 2875,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1001.96,
+          "ready": true,
+          "features": 2818,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.0,
+          "ready": true,
+          "features": 2830,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.04,
+          "ready": true,
+          "features": 2832,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.08,
+          "ready": true,
+          "features": 2846,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.12,
+          "ready": true,
+          "features": 2812,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.16,
+          "ready": true,
+          "features": 2764,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.2,
+          "ready": true,
+          "features": 2768,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.24,
+          "ready": true,
+          "features": 2710,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.28,
+          "ready": true,
+          "features": 2710,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.32,
+          "ready": true,
+          "features": 2622,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.36,
+          "ready": true,
+          "features": 2683,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.4,
+          "ready": true,
+          "features": 2660,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.44,
+          "ready": true,
+          "features": 2555,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.48,
+          "ready": true,
+          "features": 2549,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.52,
+          "ready": true,
+          "features": 2520,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.56,
+          "ready": true,
+          "features": 2556,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.6,
+          "ready": true,
+          "features": 2571,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.64,
+          "ready": true,
+          "features": 2531,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.68,
+          "ready": true,
+          "features": 2437,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.72,
+          "ready": true,
+          "features": 2499,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.76,
+          "ready": true,
+          "features": 2467,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.8,
+          "ready": true,
+          "features": 2489,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.84,
+          "ready": true,
+          "features": 2507,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.88,
+          "ready": true,
+          "features": 2518,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.92,
+          "ready": true,
+          "features": 2492,
+          "occupied_cells": 16
+        },
+        {
+          "timestamp": 1002.96,
+          "ready": true,
+          "features": 2502,
+          "occupied_cells": 16
+        }
+      ]
+    }
+  },
+  "caveat": "CheckRT counts apply in gate order and only to model inliers. Near-infinite points can bypass the depth tests. F conditions can overlap; the native parallax condition is reached only if the first two native gates pass."
+}

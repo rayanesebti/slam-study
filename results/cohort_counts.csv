@@ -1,0 +1,13 @@
+cohort,ORB-SLAM3,MASt3R-SLAM,VGGT-SLAM
+brightness-repeat,8,8,8
+development,3,3,3
+diagnostic,4,2,3
+diagnostic-followup,0,3,3
+held-out-natural,40,40,40
+initial-brightness,2,2,2
+screening,23,23,23
+targeted-checkrt,2,0,0
+targeted-mechanisms,1,4,3
+targeted-recovery,4,4,4
+targeted-synthetic,3,3,1
+targeted-synthetic-checkrt,2,0,0

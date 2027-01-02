@@ -1,6 +1,6 @@
 # How to read the benchmark
 
-[Paper](SLAM_report.pdf) · [Overview and build commands](README.md#reproduce-the-results)
+[Paper](../paper/SLAM_report.pdf) · [Overview and build commands](../README.md#reproduce-the-results)
 
 A **recording** is an ordered set of images. A **trial** runs one system on one input once. A **pose** specifies the camera’s position and orientation. A **matched pose** comes from a frame whose timestamp can be associated with ground truth within 10 milliseconds. The three systems keep different subsets of the input images.
 
@@ -10,13 +10,13 @@ A **detection** is an interval that meets a rule. One trial can have many detect
 
 | Paper | Question | Evidence |
 |---|---|---|
-| pp. 1–2 · Figures 1–2, Table 1 | What did we evaluate? | [274 trial summaries](trials.csv) and [input frame identities](frames.csv). The main comparison uses the 120 rows marked `held-out-natural`. |
-| p. 3 · Table 2 | How many frames have a pose? | [Counts for five attempts](natural.csv), [map errors](accuracy.csv), [exact matches](overlap.csv) and [interpolated matches](grid.csv). |
-| p. 4 · Figure 3, Table 3 | Did failures overlap? | [Detected intervals](flags.csv), [run-level labels](run_labels.csv), [pairwise intersections](pairwise_timing.csv), [three-way intersections](timing.csv) and [time until the recording ends](loss_to_end.csv). |
-| p. 5 · Table 4 | Which conditions coincide with failure? | [Window measurements](windows.csv), [within-scene comparisons](condition_by_scene.csv), [all contrasts](condition_contrasts.csv) and [counts by recording](joint_windows.csv) and [shared windows](paired_windows.csv). |
-| p. 6 · Figure 4, Table 5 | Does tracking return? | [Original and dimmed trials](recovery_comparison.csv), [state and pose counts](late_recovery.csv), [blur](planar_blur.csv) and [learned methods](learned_diagnostics.csv). |
-| p. 7 · Figures 5–6, Table 6 | Why did the map fail to start? | [Frames 508–510](keyframes.csv), [matched image pairs](paired.csv), [attempt decisions](decisions.csv) and [rejection counts](gates.csv). |
-| p. 8 · Table 7 | Can a successful start be physically wrong? | [Planar motion tests](synthetic.csv). Two additional VGGT-SLAM attempts selected only one image each. Neither formed a submap, so the seven scored synthetic trials exclude them. |
+| pp. 1–2 · Figures 1–2, Table 1 | What did we evaluate? | [274 trial summaries](../data/trials.csv) and [input frame identities](../data/frames.csv). The main comparison uses the 120 rows marked `held-out-natural`. |
+| p. 3 · Table 2 | How many frames have a pose? | [Counts for five attempts](../results/natural.csv), [map errors](../data/accuracy.csv), [exact matches](../data/overlap.csv) and [interpolated matches](../data/grid.csv). |
+| p. 4 · Figure 3, Table 3 | Did failures overlap? | [Detected intervals](../data/flags.csv), [run-level labels](../results/run_labels.csv), [pairwise intersections](../results/pairwise_timing.csv), [three-way intersections](../results/timing.csv) and [time until the recording ends](../results/loss_to_end.csv). |
+| p. 5 · Table 4 | Which conditions coincide with failure? | [Window measurements](../data/windows.csv), [within-scene comparisons](../results/condition_by_scene.csv), [all contrasts](../results/condition_contrasts.csv) and [counts by recording](../results/joint_windows.csv) and [shared windows](../results/paired_windows.csv). |
+| p. 6 · Figure 4, Table 5 | Does tracking return? | [Original and dimmed trials](../results/recovery_comparison.csv), [state and pose counts](../results/late_recovery.csv), [blur](../results/planar_blur.csv) and [learned methods](../results/learned_diagnostics.csv). |
+| p. 7 · Figures 5–6, Table 6 | Why did the map fail to start? | [Frames 508–510](../results/keyframes.csv), [matched image pairs](../results/paired.csv), [attempt decisions](../results/decisions.csv) and [rejection counts](../results/gates.csv). |
+| p. 8 · Table 7 | Can a successful start be physically wrong? | [Planar motion tests](../results/synthetic.csv). Two additional VGGT-SLAM attempts selected only one image each. Neither formed a submap, so the seven scored synthetic trials exclude them. |
 
 ## Two timing tests
 
@@ -36,7 +36,7 @@ A **detection** is an interval that meets a rule. One trial can have many detect
 
 ## What the code checks
 
-The standard build verifies the input checksums, recomputes comparisons from trial records and windows, replays the ORB decision logic and regenerates the tables and figures. The [sensitivity table](sensitivity_counts.csv) compares counts under the fixed rules and 32 alternatives. Blank cells indicate an unsupported tracker-state rule.
+The standard build verifies the input checksums, recomputes comparisons from trial records and windows, replays the ORB decision logic and regenerates the tables and figures. The [sensitivity table](../results/sensitivity_counts.csv) compares counts under the fixed rules and 32 alternatives. Blank cells indicate an unsupported tracker-state rule.
 
 The optional pose replay uses a compressed numerical dataset. For each sequence the clock rows contain image time, nearest reference time, position and quaternion in x, y, z, w order. Trial rows contain states and final estimates grouped by map. Each map row contains the frame index, position and quaternion. The replay applies the 10 ms cutoff, fits each map, checks every defined position and orientation RMSE and compares the times and labels of all detections. Its source files are `src/replay.py`, `src/evaluator/metrics.py` and `src/evaluator/events.py`.
 

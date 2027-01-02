@@ -1,0 +1,485 @@
+{
+  "window_s": [
+    14.0,
+    20.0
+  ],
+  "trials": {
+    "ORB-SLAM3": [
+      {
+        "attempt": 1,
+        "requested_seed": 0,
+        "matched": 22,
+        "first_tracking_s": 9.584496020999723,
+        "phases": {
+          "pre": {
+            "tracker_states": {
+              "initializing": 260,
+              "tracking": 120
+            },
+            "supported_geometry": 20
+          },
+          "during": {
+            "tracker_states": {
+              "tracking": 20,
+              "recently_lost": 82,
+              "not_started": 1,
+              "initializing": 60
+            },
+            "supported_geometry": 2
+          },
+          "post": {
+            "tracker_states": {
+              "initializing": 197
+            },
+            "supported_geometry": 0
+          }
+        },
+        "operational_evidence": [
+          {
+            "label": "F02",
+            "start_s": 0.0,
+            "end_s": 9.584496020999723,
+            "recovery_status": "observed",
+            "end_censored": false
+          },
+          {
+            "label": "F04",
+            "start_s": 14.745378493999851,
+            "end_s": 27.242086648999248,
+            "recovery_status": "unconfirmed",
+            "end_censored": true
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "requested_seed": 0,
+        "matched": 29,
+        "first_tracking_s": 9.584496020999723,
+        "phases": {
+          "pre": {
+            "tracker_states": {
+              "initializing": 260,
+              "tracking": 120
+            },
+            "supported_geometry": 28
+          },
+          "during": {
+            "tracker_states": {
+              "tracking": 20,
+              "recently_lost": 82,
+              "not_started": 1,
+              "initializing": 60
+            },
+            "supported_geometry": 1
+          },
+          "post": {
+            "tracker_states": {
+              "initializing": 197
+            },
+            "supported_geometry": 0
+          }
+        },
+        "operational_evidence": [
+          {
+            "label": "F02",
+            "start_s": 0.0,
+            "end_s": 9.584496020999723,
+            "recovery_status": "observed",
+            "end_censored": false
+          },
+          {
+            "label": "F04",
+            "start_s": 14.745378493999851,
+            "end_s": 27.242086648999248,
+            "recovery_status": "unconfirmed",
+            "end_censored": true
+          }
+        ]
+      },
+      {
+        "attempt": 3,
+        "requested_seed": 0,
+        "matched": 30,
+        "first_tracking_s": 9.584496020999723,
+        "phases": {
+          "pre": {
+            "tracker_states": {
+              "initializing": 260,
+              "tracking": 120
+            },
+            "supported_geometry": 27
+          },
+          "during": {
+            "tracker_states": {
+              "tracking": 20,
+              "recently_lost": 82,
+              "not_started": 1,
+              "initializing": 60
+            },
+            "supported_geometry": 3
+          },
+          "post": {
+            "tracker_states": {
+              "initializing": 197
+            },
+            "supported_geometry": 0
+          }
+        },
+        "operational_evidence": [
+          {
+            "label": "F02",
+            "start_s": 0.0,
+            "end_s": 9.584496020999723,
+            "recovery_status": "observed",
+            "end_censored": false
+          },
+          {
+            "label": "F04",
+            "start_s": 14.745378493999851,
+            "end_s": 27.242086648999248,
+            "recovery_status": "unconfirmed",
+            "end_censored": true
+          }
+        ]
+      },
+      {
+        "attempt": 4,
+        "requested_seed": 0,
+        "matched": 26,
+        "first_tracking_s": 9.584496020999723,
+        "phases": {
+          "pre": {
+            "tracker_states": {
+              "initializing": 260,
+              "tracking": 120
+            },
+            "supported_geometry": 24
+          },
+          "during": {
+            "tracker_states": {
+              "tracking": 20,
+              "recently_lost": 82,
+              "not_started": 1,
+              "initializing": 60
+            },
+            "supported_geometry": 2
+          },
+          "post": {
+            "tracker_states": {
+              "initializing": 197
+            },
+            "supported_geometry": 0
+          }
+        },
+        "operational_evidence": [
+          {
+            "label": "F02",
+            "start_s": 0.0,
+            "end_s": 9.584496020999723,
+            "recovery_status": "observed",
+            "end_censored": false
+          },
+          {
+            "label": "F04",
+            "start_s": 14.745378493999851,
+            "end_s": 27.242086648999248,
+            "recovery_status": "unconfirmed",
+            "end_censored": true
+          }
+        ]
+      },
+      {
+        "attempt": 5,
+        "requested_seed": 0,
+        "matched": 26,
+        "first_tracking_s": 9.584496020999723,
+        "phases": {
+          "pre": {
+            "tracker_states": {
+              "initializing": 260,
+              "tracking": 120
+            },
+            "supported_geometry": 24
+          },
+          "during": {
+            "tracker_states": {
+              "tracking": 20,
+              "recently_lost": 82,
+              "not_started": 1,
+              "initializing": 60
+            },
+            "supported_geometry": 2
+          },
+          "post": {
+            "tracker_states": {
+              "initializing": 197
+            },
+            "supported_geometry": 0
+          }
+        },
+        "operational_evidence": [
+          {
+            "label": "F02",
+            "start_s": 0.0,
+            "end_s": 9.584496020999723,
+            "recovery_status": "observed",
+            "end_censored": false
+          },
+          {
+            "label": "F04",
+            "start_s": 14.745378493999851,
+            "end_s": 27.242086648999248,
+            "recovery_status": "unconfirmed",
+            "end_censored": true
+          }
+        ]
+      }
+    ],
+    "MASt3R-SLAM": [
+      {
+        "attempt": 1,
+        "requested_seed": 0,
+        "matched": 14,
+        "first_tracking_s": 0.0,
+        "phases": {
+          "pre": {
+            "tracker_states": {
+              "tracking": 380
+            },
+            "supported_geometry": 8
+          },
+          "during": {
+            "tracker_states": {
+              "tracking": 163
+            },
+            "supported_geometry": 2
+          },
+          "post": {
+            "tracker_states": {
+              "tracking": 197
+            },
+            "supported_geometry": 4
+          }
+        },
+        "operational_evidence": []
+      },
+      {
+        "attempt": 2,
+        "requested_seed": 0,
+        "matched": 14,
+        "first_tracking_s": 0.0,
+        "phases": {
+          "pre": {
+            "tracker_states": {
+              "tracking": 380
+            },
+            "supported_geometry": 8
+          },
+          "during": {
+            "tracker_states": {
+              "tracking": 163
+            },
+            "supported_geometry": 2
+          },
+          "post": {
+            "tracker_states": {
+              "tracking": 197
+            },
+            "supported_geometry": 4
+          }
+        },
+        "operational_evidence": []
+      },
+      {
+        "attempt": 3,
+        "requested_seed": 0,
+        "matched": 14,
+        "first_tracking_s": 0.0,
+        "phases": {
+          "pre": {
+            "tracker_states": {
+              "tracking": 380
+            },
+            "supported_geometry": 8
+          },
+          "during": {
+            "tracker_states": {
+              "tracking": 163
+            },
+            "supported_geometry": 2
+          },
+          "post": {
+            "tracker_states": {
+              "tracking": 197
+            },
+            "supported_geometry": 4
+          }
+        },
+        "operational_evidence": []
+      },
+      {
+        "attempt": 4,
+        "requested_seed": 0,
+        "matched": 14,
+        "first_tracking_s": 0.0,
+        "phases": {
+          "pre": {
+            "tracker_states": {
+              "tracking": 380
+            },
+            "supported_geometry": 8
+          },
+          "during": {
+            "tracker_states": {
+              "tracking": 163
+            },
+            "supported_geometry": 2
+          },
+          "post": {
+            "tracker_states": {
+              "tracking": 197
+            },
+            "supported_geometry": 4
+          }
+        },
+        "operational_evidence": []
+      },
+      {
+        "attempt": 5,
+        "requested_seed": 0,
+        "matched": 14,
+        "first_tracking_s": 0.0,
+        "phases": {
+          "pre": {
+            "tracker_states": {
+              "tracking": 380
+            },
+            "supported_geometry": 8
+          },
+          "during": {
+            "tracker_states": {
+              "tracking": 163
+            },
+            "supported_geometry": 2
+          },
+          "post": {
+            "tracker_states": {
+              "tracking": 197
+            },
+            "supported_geometry": 4
+          }
+        },
+        "operational_evidence": []
+      }
+    ],
+    "VGGT-SLAM": [
+      {
+        "attempt": 1,
+        "requested_seed": 0,
+        "matched": 39,
+        "first_tracking_s": null,
+        "phases": {
+          "pre": {
+            "tracker_states": null,
+            "supported_geometry": 22
+          },
+          "during": {
+            "tracker_states": null,
+            "supported_geometry": 5
+          },
+          "post": {
+            "tracker_states": null,
+            "supported_geometry": 12
+          }
+        },
+        "operational_evidence": []
+      },
+      {
+        "attempt": 2,
+        "requested_seed": 0,
+        "matched": 39,
+        "first_tracking_s": null,
+        "phases": {
+          "pre": {
+            "tracker_states": null,
+            "supported_geometry": 22
+          },
+          "during": {
+            "tracker_states": null,
+            "supported_geometry": 5
+          },
+          "post": {
+            "tracker_states": null,
+            "supported_geometry": 12
+          }
+        },
+        "operational_evidence": []
+      },
+      {
+        "attempt": 3,
+        "requested_seed": 0,
+        "matched": 39,
+        "first_tracking_s": null,
+        "phases": {
+          "pre": {
+            "tracker_states": null,
+            "supported_geometry": 22
+          },
+          "during": {
+            "tracker_states": null,
+            "supported_geometry": 5
+          },
+          "post": {
+            "tracker_states": null,
+            "supported_geometry": 12
+          }
+        },
+        "operational_evidence": []
+      },
+      {
+        "attempt": 4,
+        "requested_seed": 0,
+        "matched": 39,
+        "first_tracking_s": null,
+        "phases": {
+          "pre": {
+            "tracker_states": null,
+            "supported_geometry": 22
+          },
+          "during": {
+            "tracker_states": null,
+            "supported_geometry": 5
+          },
+          "post": {
+            "tracker_states": null,
+            "supported_geometry": 12
+          }
+        },
+        "operational_evidence": []
+      },
+      {
+        "attempt": 5,
+        "requested_seed": 0,
+        "matched": 39,
+        "first_tracking_s": null,
+        "phases": {
+          "pre": {
+            "tracker_states": null,
+            "supported_geometry": 22
+          },
+          "during": {
+            "tracker_states": null,
+            "supported_geometry": 5
+          },
+          "post": {
+            "tracker_states": null,
+            "supported_geometry": 12
+          }
+        },
+        "operational_evidence": []
+      }
+    ]
+  },
+  "policy": "Operational recovery requires a native tracker state. Supported post-attenuation geometry and exports are reported separately. The fixed request seed does not control ORB-SLAM3."
+}

@@ -1,0 +1,160 @@
+{
+  "cohorts": {
+    "('baseline', 'MASt3R-SLAM')": 83,
+    "('baseline', 'ORB-SLAM3')": 83,
+    "('baseline', 'VGGT-SLAM')": 81,
+    "('diagnostic', 'ORB-SLAM3')": 9,
+    "('diagnostic', 'VGGT-SLAM')": 9,
+    "('diagnostic', 'MASt3R-SLAM')": 9
+  },
+  "paired_pass": {
+    "(False, False)": 121,
+    "(False, True)": 6,
+    "(True, True)": 4
+  },
+  "median_gain": 9,
+  "matched_higher": 117,
+  "risk_difference": -0.017647058823529415,
+  "interval": [
+    -0.08181818181818182,
+    0.028877005347593566
+  ],
+  "winner": {
+    "timestamp": 4538.326180458,
+    "matches": 101,
+    "checks": [
+      {
+        "nonfinite": 0,
+        "depth_first": 91,
+        "depth_second": 0,
+        "reprojection_first": 0,
+        "reprojection_second": 0,
+        "accepted": 0,
+        "accepted_non_infinite": 0,
+        "parallax_deg": 0.0
+      },
+      {
+        "nonfinite": 0,
+        "depth_first": 0,
+        "depth_second": 0,
+        "reprojection_first": 2,
+        "reprojection_second": 0,
+        "accepted": 89,
+        "accepted_non_infinite": 80,
+        "parallax_deg": 1.15572
+      },
+      {
+        "nonfinite": 0,
+        "depth_first": 0,
+        "depth_second": 91,
+        "reprojection_first": 0,
+        "reprojection_second": 0,
+        "accepted": 0,
+        "accepted_non_infinite": 0,
+        "parallax_deg": 0.0
+      },
+      {
+        "nonfinite": 0,
+        "depth_first": 82,
+        "depth_second": 0,
+        "reprojection_first": 0,
+        "reprojection_second": 0,
+        "accepted": 9,
+        "accepted_non_infinite": 0,
+        "parallax_deg": 0.0
+      }
+    ],
+    "model": "F",
+    "scores": [
+      734.698,
+      995.853
+    ],
+    "ratio": 0.424546,
+    "inliers": [
+      81,
+      91
+    ],
+    "good": [
+      0,
+      89,
+      0,
+      9
+    ],
+    "angles_deg": [
+      0.0,
+      1.15572,
+      0.0,
+      0.0
+    ],
+    "minimum_good": 81,
+    "winner": 1,
+    "failed_conditions": [],
+    "accepted_matches": 80,
+    "translation_t21": [
+      0.485394,
+      -0.0313922,
+      0.873732
+    ]
+  },
+  "local_median_cm": 7.077065023652295,
+  "late": [
+    22,
+    29,
+    30,
+    26,
+    26
+  ],
+  "ceiling_2": {
+    "MASt3R-SLAM": [
+      {
+        "exported_map": 0.11222989903678747
+      },
+      {
+        "exported_map": 0.11975548685411048
+      },
+      {
+        "exported_map": 0.11975548685411048
+      },
+      {
+        "exported_map": 0.11975548685411048
+      },
+      {
+        "exported_map": 0.11969995186205636
+      }
+    ],
+    "ORB-SLAM3": [
+      {
+        "map_0": 0.24763076010469728
+      },
+      {
+        "map_0": 0.25788391442599257
+      },
+      {
+        "map_0": 0.33263797953621804
+      },
+      {
+        "map_0": 0.3102251515626528
+      },
+      {
+        "map_0": 0.07428707269779428
+      }
+    ],
+    "VGGT-SLAM": [
+      {
+        "graph": 0.4378318881361004
+      },
+      {
+        "graph": 0.4378318881361004
+      },
+      {
+        "graph": 0.4378318881361004
+      },
+      {
+        "graph": 0.4378318881361004
+      },
+      {
+        "graph": 0.4378318881361004
+      }
+    ]
+  }
+}

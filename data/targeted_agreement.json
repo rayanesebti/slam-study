@@ -1,0 +1,140 @@
+[
+  {
+    "model": "MASt3R-SLAM",
+    "sequence": "camera_shake_1",
+    "observer": "final_gpu/runs/targeted-mechanisms/camera_shake_1/MASt3R-SLAM-attempt-1",
+    "baseline": "runs/development-20261206/MASt3R-SLAM/camera_shake_1",
+    "same_source_and_settings": true,
+    "baseline_exports": 43,
+    "observer_exports": 43,
+    "same_export_keys": false,
+    "tracker_state_mismatches": 0,
+    "pose_differences": null
+  },
+  {
+    "model": "MASt3R-SLAM",
+    "sequence": "ceiling_1",
+    "observer": "final_gpu/runs/targeted-mechanisms/ceiling_1/MASt3R-SLAM-attempt-1",
+    "baseline": "runs/development-20261206/MASt3R-SLAM/ceiling_1",
+    "same_source_and_settings": true,
+    "baseline_exports": 82,
+    "observer_exports": 82,
+    "same_export_keys": true,
+    "tracker_state_mismatches": 0,
+    "pose_differences": {
+      "center_max_native": 0.0,
+      "rotation_max_deg": 0.0
+    }
+  },
+  {
+    "model": "VGGT-SLAM",
+    "sequence": "plant_scene_1_brightness_0p8",
+    "observer": "final_gpu/runs/targeted-mechanisms/plant_scene_1_brightness_0p8/VGGT-SLAM-attempt-1",
+    "baseline": "final_gpu/runs/screening/plant_scene_1_brightness_0p8/VGGT-SLAM",
+    "same_source_and_settings": true,
+    "baseline_exports": 41,
+    "observer_exports": 41,
+    "same_export_keys": true,
+    "tracker_state_mismatches": null,
+    "pose_differences": {
+      "center_max_native": 0.0,
+      "rotation_max_deg": 0.0
+    }
+  },
+  {
+    "model": "MASt3R-SLAM",
+    "sequence": "plant_scene_1_brightness_0p9",
+    "observer": "final_gpu/runs/targeted-mechanisms/plant_scene_1_brightness_0p9/MASt3R-SLAM-attempt-1",
+    "baseline": "final_gpu/runs/screening/plant_scene_1_brightness_0p9/MASt3R-SLAM",
+    "same_source_and_settings": true,
+    "baseline_exports": 15,
+    "observer_exports": 15,
+    "same_export_keys": true,
+    "tracker_state_mismatches": 0,
+    "pose_differences": {
+      "center_max_native": 0.0,
+      "rotation_max_deg": 0.0
+    }
+  },
+  {
+    "model": "ORB-SLAM3",
+    "sequence": "plant_scene_1_brightness_0p9",
+    "observer": "final_gpu/runs/targeted-mechanisms/plant_scene_1_brightness_0p9/ORB-SLAM3-attempt-1",
+    "baseline": "final_gpu/runs/screening/plant_scene_1_brightness_0p9/ORB-SLAM3",
+    "same_source_and_settings": true,
+    "baseline_exports": 71,
+    "observer_exports": 68,
+    "same_export_keys": false,
+    "tracker_state_mismatches": 1,
+    "pose_differences": null
+  },
+  {
+    "model": "VGGT-SLAM",
+    "sequence": "plant_scene_1_brightness_0p9",
+    "observer": "final_gpu/runs/targeted-mechanisms/plant_scene_1_brightness_0p9/VGGT-SLAM-attempt-1",
+    "baseline": "final_gpu/runs/screening/plant_scene_1_brightness_0p9/VGGT-SLAM",
+    "same_source_and_settings": true,
+    "baseline_exports": 42,
+    "observer_exports": 42,
+    "same_export_keys": true,
+    "tracker_state_mismatches": null,
+    "pose_differences": {
+      "center_max_native": 0.0,
+      "rotation_max_deg": 0.0
+    }
+  },
+  {
+    "model": "MASt3R-SLAM",
+    "sequence": "plant_scene_1_brightness_window_late_0p6",
+    "observer": "final_gpu/runs/targeted-mechanisms/plant_scene_1_brightness_window_late_0p6/MASt3R-SLAM-attempt-1",
+    "baseline": "final_gpu/runs/screening/plant_scene_1_brightness_window_late_0p6/MASt3R-SLAM",
+    "same_source_and_settings": true,
+    "baseline_exports": 15,
+    "observer_exports": 15,
+    "same_export_keys": true,
+    "tracker_state_mismatches": 0,
+    "pose_differences": {
+      "center_max_native": 0.0,
+      "rotation_max_deg": 0.0
+    }
+  },
+  {
+    "model": "VGGT-SLAM",
+    "sequence": "plant_scene_1_brightness_window_late_0p6",
+    "observer": "final_gpu/runs/targeted-mechanisms/plant_scene_1_brightness_window_late_0p6/VGGT-SLAM-attempt-1",
+    "baseline": "final_gpu/runs/screening/plant_scene_1_brightness_window_late_0p6/VGGT-SLAM",
+    "same_source_and_settings": true,
+    "baseline_exports": 43,
+    "observer_exports": 43,
+    "same_export_keys": true,
+    "tracker_state_mismatches": null,
+    "pose_differences": {
+      "center_max_native": 0.0,
+      "rotation_max_deg": 0.0
+    }
+  },
+  {
+    "model": "ORB-SLAM3",
+    "sequence": "plant_scene_1_brightness_0p8",
+    "observer": "final_gpu/runs/targeted-checkrt/plant_scene_1_brightness_0p8/ORB-SLAM3",
+    "baseline": "final_gpu/runs/screening/plant_scene_1_brightness_0p8/ORB-SLAM3",
+    "same_source_and_settings": true,
+    "baseline_exports": 0,
+    "observer_exports": 0,
+    "same_export_keys": true,
+    "tracker_state_mismatches": 0,
+    "pose_differences": null
+  },
+  {
+    "model": "ORB-SLAM3",
+    "sequence": "plant_scene_1_brightness_0p9",
+    "observer": "final_gpu/runs/targeted-checkrt/plant_scene_1_brightness_0p9/ORB-SLAM3",
+    "baseline": "final_gpu/runs/screening/plant_scene_1_brightness_0p9/ORB-SLAM3",
+    "same_source_and_settings": true,
+    "baseline_exports": 71,
+    "observer_exports": 71,
+    "same_export_keys": false,
+    "tracker_state_mismatches": 0,
+    "pose_differences": null
+  }
+]

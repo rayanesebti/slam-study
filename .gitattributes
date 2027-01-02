@@ -1,0 +1,5 @@
+# Retain frozen evidence, mixed line endings and content hashes on Windows.
+* -text
+*.pdf binary
+*.ttf binary
+*.png binary

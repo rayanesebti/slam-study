@@ -1,0 +1,6 @@
+sequence,dark,fail_dark,other,fail_other,difference
+camera_shake_3,2,2,3,3,0.0
+ceiling_2,11,7,17,10,0.048128342245989275
+einstein_global_light_changes_2,6,0,1,0,0.0
+plant_scene_1,11,4,2,1,-0.13636363636363635
+sofa_shake,6,6,3,3,0.0

@@ -1,0 +1,66 @@
+{
+  "gt_tolerance_s": 0.01,
+  "source_tolerance_s": 1e-05,
+  "reference_s": 10,
+  "min_alignment_poses": 4,
+  "min_alignment_span_m": 0.05,
+  "min_alignment_singular_ratio": 0.001,
+  "rpe_seconds": [
+    0.5,
+    1,
+    5,
+    10
+  ],
+  "rpe_meters": [
+    0.5,
+    1,
+    1.5,
+    2
+  ],
+  "pair_time_tolerance_s": 0.2,
+  "pair_distance_tolerance_m": 0.1,
+  "max_pose_gap_s": 1.0,
+  "min_gt_travel_m": 0.03,
+  "window_seconds": [
+    2,
+    5,
+    10
+  ],
+  "window_step_s": 0.5,
+  "min_window_poses": 5,
+  "min_window_span_fraction": 0.6,
+  "accuracy_position_m": [
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "accuracy_orientation_deg": [
+    5,
+    10,
+    20
+  ],
+  "initialization_delay_s": 1.0,
+  "loss_min_s": 0.5,
+  "recovery_s": 0.5,
+  "persistence_s": 0.5,
+  "recovery_ratio": 0.7,
+  "inaccurate_position_m": 0.2,
+  "inaccurate_orientation_deg": 10,
+  "rotation_rpe_deg": 5,
+  "translation_rpe_ratio": 0.2,
+  "rotation_drift_deg_s": 2,
+  "translation_drift_m_s": 0.04,
+  "scale_change_ratio": 0.2,
+  "scale_fit_max_residual_m": 0.05,
+  "freeze_ratio": 0.05,
+  "freeze_min_gt_angle_deg": 5,
+  "jump_position_m": 0.15,
+  "jump_orientation_deg": 12,
+  "jitter_position_m_s": 0.35,
+  "jitter_orientation_deg_s": 25,
+  "stationary_position_m": 0.01,
+  "stationary_orientation_deg": 2,
+  "spurious_position_m": 0.05,
+  "spurious_orientation_deg": 8
+}

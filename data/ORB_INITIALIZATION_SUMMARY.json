@@ -1,0 +1,112 @@
+{
+  "camera_shake_1": {
+    "kept_inputs": 304,
+    "frame_features_ge101": 295,
+    "median_features": 964.0,
+    "match_attempts": 157,
+    "correspondence_max": 230.0,
+    "below100": 132,
+    "reconstruction_calls": 25,
+    "accepted_inits": [
+      114.0
+    ],
+    "homography_ratios": [
+      0.377583,
+      0.353743,
+      0.32105,
+      0.357397,
+      0.342641,
+      0.428027,
+      0.31061,
+      0.264396,
+      0.422676,
+      0.406354,
+      0.327681,
+      0.352236,
+      0.110834,
+      0.122412,
+      0.0963838,
+      0.396932,
+      0.319373,
+      0.402191,
+      0.394499,
+      0.344936,
+      0.258395,
+      0.447984,
+      0.17737,
+      0.291752,
+      0.428982
+    ],
+    "homography_attempts": 0,
+    "fundamental_attempts": 25
+  },
+  "sofa_shake": {
+    "kept_inputs": 500,
+    "frame_features_ge101": 253,
+    "median_features": 103.0,
+    "match_attempts": 119,
+    "correspondence_max": 119.0,
+    "below100": 118,
+    "reconstruction_calls": 1,
+    "accepted_inits": [],
+    "homography_ratios": [
+      0.372805
+    ],
+    "homography_attempts": 0,
+    "fundamental_attempts": 1
+  },
+  "plant_scene_1_brightness_0p8": {
+    "kept_inputs": 740,
+    "frame_features_ge101": 715,
+    "median_features": 373.0,
+    "match_attempts": 363,
+    "correspondence_max": 140.0,
+    "below100": 347,
+    "reconstruction_calls": 16,
+    "accepted_inits": [],
+    "homography_ratios": [
+      0.440972,
+      0.439663,
+      0.403357,
+      0.416005,
+      0.45075,
+      0.415082,
+      0.408661,
+      0.438218,
+      0.406799,
+      0.443011,
+      0.455979,
+      0.452643,
+      0.451405,
+      0.460937,
+      0.465248,
+      0.434936
+    ],
+    "homography_attempts": 0,
+    "fundamental_attempts": 16
+  },
+  "camera_shake_3": {
+    "kept_inputs": 250,
+    "frame_features_ge101": 212,
+    "median_features": 496.0,
+    "match_attempts": 107,
+    "correspondence_max": 149.0,
+    "below100": 99,
+    "reconstruction_calls": 8,
+    "accepted_inits": [
+      127.0
+    ],
+    "homography_ratios": [
+      0.310512,
+      0.436915,
+      0.40489,
+      0.431764,
+      0.427993,
+      0.463237,
+      0.426683,
+      0.395192
+    ],
+    "homography_attempts": 0,
+    "fundamental_attempts": 8
+  }
+}

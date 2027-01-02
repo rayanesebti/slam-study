@@ -1,0 +1,283 @@
+{
+  "results": [
+    {
+      "sequence": "targeted_planar_low",
+      "model": "MASt3R-SLAM",
+      "coverage": {
+        "input_frames": 180,
+        "gt_evaluable_inputs": 180,
+        "exported_unique_input_frames": 1,
+        "exported_gt_evaluable_inputs": 1,
+        "export_fraction": 0.005555555555555556,
+        "expected_output_count": null,
+        "gt_evaluable_expected_outputs": null,
+        "expected_output_coverage": null,
+        "tracker_states": {
+          "tracking": 180
+        },
+        "tracked_state_fraction": 1.0,
+        "first_tracking_time_s": 0.0,
+        "classified_loss_events": 0,
+        "unrecovered_loss_onset_s": null,
+        "longest_classified_loss_s": null,
+        "first_export_time_s": 0.0,
+        "longest_inter_export_gap_s": null
+      },
+      "position_views": {
+        "exported_map": {
+          "ape_m": {
+            "count": 0,
+            "rmse": null,
+            "median": null,
+            "p95": null,
+            "maximum": null
+          },
+          "reason": "insufficient matched poses"
+        }
+      },
+      "adjacent_export_rotation": {}
+    },
+    {
+      "sequence": "targeted_planar_low",
+      "model": "ORB-SLAM3",
+      "coverage": {
+        "input_frames": 180,
+        "gt_evaluable_inputs": 180,
+        "exported_unique_input_frames": 8,
+        "exported_gt_evaluable_inputs": 8,
+        "export_fraction": 0.044444444444444446,
+        "expected_output_count": null,
+        "gt_evaluable_expected_outputs": null,
+        "expected_output_coverage": null,
+        "tracker_states": {
+          "initializing": 9,
+          "tracking": 171
+        },
+        "tracked_state_fraction": 0.95,
+        "first_tracking_time_s": 0.36000000000001364,
+        "classified_loss_events": 0,
+        "unrecovered_loss_onset_s": null,
+        "longest_classified_loss_s": null,
+        "first_export_time_s": 0.0,
+        "longest_inter_export_gap_s": 3.67999999999995
+      },
+      "position_views": {
+        "map_0": {
+          "ape_m": {
+            "count": 0,
+            "rmse": null,
+            "median": null,
+            "p95": null,
+            "maximum": null
+          },
+          "reason": "insufficient GT translation"
+        }
+      },
+      "adjacent_export_rotation": {
+        "map_0": {
+          "pairs": 1,
+          "median_deg": 0.02807025488963944,
+          "rmse_deg": 0.02807025488963944
+        }
+      }
+    },
+    {
+      "sequence": "targeted_planar_rotation",
+      "model": "MASt3R-SLAM",
+      "coverage": {
+        "input_frames": 180,
+        "gt_evaluable_inputs": 180,
+        "exported_unique_input_frames": 1,
+        "exported_gt_evaluable_inputs": 1,
+        "export_fraction": 0.005555555555555556,
+        "expected_output_count": null,
+        "gt_evaluable_expected_outputs": null,
+        "expected_output_coverage": null,
+        "tracker_states": {
+          "tracking": 180
+        },
+        "tracked_state_fraction": 1.0,
+        "first_tracking_time_s": 0.0,
+        "classified_loss_events": 0,
+        "unrecovered_loss_onset_s": null,
+        "longest_classified_loss_s": null,
+        "first_export_time_s": 0.0,
+        "longest_inter_export_gap_s": null
+      },
+      "position_views": {
+        "exported_map": {
+          "ape_m": {
+            "count": 0,
+            "rmse": null,
+            "median": null,
+            "p95": null,
+            "maximum": null
+          },
+          "reason": "insufficient matched poses"
+        }
+      },
+      "adjacent_export_rotation": {}
+    },
+    {
+      "sequence": "targeted_planar_rotation",
+      "model": "ORB-SLAM3",
+      "coverage": {
+        "input_frames": 180,
+        "gt_evaluable_inputs": 180,
+        "exported_unique_input_frames": 5,
+        "exported_gt_evaluable_inputs": 5,
+        "export_fraction": 0.027777777777777776,
+        "expected_output_count": null,
+        "gt_evaluable_expected_outputs": null,
+        "expected_output_coverage": null,
+        "tracker_states": {
+          "initializing": 6,
+          "tracking": 174
+        },
+        "tracked_state_fraction": 0.9666666666666667,
+        "first_tracking_time_s": 0.2400000000000091,
+        "classified_loss_events": 0,
+        "unrecovered_loss_onset_s": null,
+        "longest_classified_loss_s": null,
+        "first_export_time_s": 0.0,
+        "longest_inter_export_gap_s": 6.1200000000000045
+      },
+      "position_views": {
+        "map_0": {
+          "ape_m": {
+            "count": 0,
+            "rmse": null,
+            "median": null,
+            "p95": null,
+            "maximum": null
+          },
+          "reason": "insufficient GT translation"
+        }
+      },
+      "adjacent_export_rotation": {
+        "map_0": {
+          "pairs": 1,
+          "median_deg": 0.015015556421652204,
+          "rmse_deg": 0.015015556421652204
+        }
+      }
+    },
+    {
+      "sequence": "targeted_planar_translation_control",
+      "model": "MASt3R-SLAM",
+      "coverage": {
+        "input_frames": 180,
+        "gt_evaluable_inputs": 180,
+        "exported_unique_input_frames": 1,
+        "exported_gt_evaluable_inputs": 1,
+        "export_fraction": 0.005555555555555556,
+        "expected_output_count": null,
+        "gt_evaluable_expected_outputs": null,
+        "expected_output_coverage": null,
+        "tracker_states": {
+          "tracking": 180
+        },
+        "tracked_state_fraction": 1.0,
+        "first_tracking_time_s": 0.0,
+        "classified_loss_events": 0,
+        "unrecovered_loss_onset_s": null,
+        "longest_classified_loss_s": null,
+        "first_export_time_s": 0.0,
+        "longest_inter_export_gap_s": null
+      },
+      "position_views": {
+        "exported_map": {
+          "ape_m": {
+            "count": 0,
+            "rmse": null,
+            "median": null,
+            "p95": null,
+            "maximum": null
+          },
+          "reason": "insufficient matched poses"
+        }
+      },
+      "adjacent_export_rotation": {}
+    },
+    {
+      "sequence": "targeted_planar_translation_control",
+      "model": "ORB-SLAM3",
+      "coverage": {
+        "input_frames": 180,
+        "gt_evaluable_inputs": 180,
+        "exported_unique_input_frames": 16,
+        "exported_gt_evaluable_inputs": 16,
+        "export_fraction": 0.08888888888888889,
+        "expected_output_count": null,
+        "gt_evaluable_expected_outputs": null,
+        "expected_output_coverage": null,
+        "tracker_states": {
+          "initializing": 74,
+          "tracking": 106
+        },
+        "tracked_state_fraction": 0.5888888888888889,
+        "first_tracking_time_s": 2.9600000000000364,
+        "classified_loss_events": 0,
+        "unrecovered_loss_onset_s": null,
+        "longest_classified_loss_s": null,
+        "first_export_time_s": 0.0,
+        "longest_inter_export_gap_s": 2.9600000000000364
+      },
+      "position_views": {
+        "map_0": {
+          "ape_m": {
+            "count": 16,
+            "rmse": 0.01867642277274221,
+            "median": 0.015563705722628326,
+            "p95": 0.0316029406831295,
+            "maximum": 0.033557289235597684
+          },
+          "reason": null
+        }
+      },
+      "adjacent_export_rotation": {
+        "map_0": {
+          "pairs": 11,
+          "median_deg": 0.4443511476396679,
+          "rmse_deg": 0.5183708799569701
+        }
+      }
+    },
+    {
+      "sequence": "targeted_planar_translation_control",
+      "model": "VGGT-SLAM",
+      "coverage": {
+        "input_frames": 180,
+        "gt_evaluable_inputs": 180,
+        "exported_unique_input_frames": 7,
+        "exported_gt_evaluable_inputs": 7,
+        "export_fraction": 0.03888888888888889,
+        "expected_output_count": 7,
+        "gt_evaluable_expected_outputs": 7,
+        "expected_output_coverage": 1.0,
+        "tracker_states": null,
+        "tracked_state_fraction": null,
+        "first_tracking_time_s": null,
+        "classified_loss_events": null,
+        "unrecovered_loss_onset_s": null,
+        "longest_classified_loss_s": null,
+        "first_export_time_s": 0.0,
+        "longest_inter_export_gap_s": 1.8799999999999955
+      },
+      "position_views": {
+        "graph": {
+          "ape_m": {
+            "count": 7,
+            "rmse": 0.018609881745823315,
+            "median": 0.014413923177597845,
+            "p95": 0.027510574247324667,
+            "maximum": 0.03011351138973638
+          },
+          "reason": null
+        }
+      },
+      "adjacent_export_rotation": {}
+    }
+  ],
+  "policy": "Secondary diagnostic. Compare adjacent same-map exports at exact GT times, with gaps <=0.30 s and no recorded non-tracking states. Rotation increments are independent of world gauge. VGGT exposes no native tracking states. The original frozen evaluation is unchanged."
+}

@@ -1,14 +1,19 @@
-"""Build the report and tables in a fresh folder from the included numerical evidence."""
+"""Offline build and regression check. Run with a standard, non-optimized Python."""
+import hashlib,os,sys
 from pathlib import Path
-import hashlib, sys, subprocess, tempfile, zipfile
-root=Path(__file__).resolve().parent
-for row in (root/'SHA256SUMS').read_text().splitlines():
-    expected, name=row.split('  ',1)
-    if hashlib.sha256((root/name).read_bytes()).hexdigest()!=expected:
-        raise ValueError(f'Checksum mismatch for {name}')
-target=Path(tempfile.mkdtemp(prefix='replay-',dir=root))
-with zipfile.ZipFile(root/'slam-study.zip') as package:
-    package.extractall(target)
-study=target/'slam-study'
-subprocess.run([sys.executable,'reproduce.py',*sys.argv[1:]],cwd=study,check=True)
-print('Rebuilt report', study/'paper/SLAM_report.pdf')
+if not __debug__:raise RuntimeError('Disable Python -O so verification is active')
+os.chdir(Path(__file__).resolve().parent)
+sys.path.insert(0,str(Path('src').resolve()))
+Path('paper/figures').mkdir(parents=True,exist_ok=True)
+for row in Path('data/inputs.sha256').read_text().splitlines():
+ h,name=row.split('  ',1)
+ if hashlib.sha256(Path(name).read_bytes()).hexdigest()!=h:raise ValueError(name)
+from verify import check
+check()
+import paper
+assert paper.num==8
+print('paper/SLAM_report.pdf rebuilt from included evidence.')
+import figures
+if '--poses' in sys.argv:
+    from replay import check as replay_poses
+    replay_poses()

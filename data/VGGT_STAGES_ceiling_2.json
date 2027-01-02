@@ -1,0 +1,2039 @@
+{
+  "sequence": "ceiling_2",
+  "submaps": [
+    {
+      "submap": 0,
+      "source_ids": [
+        0,
+        11,
+        16,
+        23,
+        32,
+        35,
+        39,
+        57,
+        61,
+        84,
+        112,
+        128,
+        143,
+        152,
+        163,
+        169,
+        173
+      ],
+      "matched": 17,
+      "cost_before": 4.831952791670865e-26,
+      "cost_after": 4.831952791670865e-26,
+      "loop_inputs": 0,
+      "loop_candidates": [],
+      "export_center_delta_max": 2.5438405243138006e-16,
+      "export_rotation_delta_deg_max": 1.8967015906786265e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.04863250999310125,
+              "median": 0.03549619623827294,
+              "p95": 0.08207824596190304,
+              "maximum": 0.11153828888670846
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 3.9624415962483397,
+              "median": 3.8895026893068514,
+              "p95": 4.945392162593484,
+              "maximum": 5.900008947935632
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.048632497592057275,
+              "median": 0.03549622424984933,
+              "p95": 0.08207826781330249,
+              "maximum": 0.11153810960766349
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 3.967650447522976,
+              "median": 3.902582369110724,
+              "p95": 4.912615323089698,
+              "maximum": 5.901547928944582
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.6159407797100538,
+              "median": 0.7174286330789189,
+              "p95": 0.7415541805380436,
+              "maximum": 0.7503557495431681
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 12.19295178160076,
+              "median": 10.552418385001744,
+              "p95": 16.11117865080879,
+              "maximum": 16.66515434247101
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.048632497592057275,
+              "median": 0.03549622424984933,
+              "p95": 0.08207826781330249,
+              "maximum": 0.11153810960766349
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 3.967650447522976,
+              "median": 3.902582369110724,
+              "p95": 4.912615323089698,
+              "maximum": 5.901547928944582
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.6159407797100538,
+              "median": 0.7174286330789189,
+              "p95": 0.7415541805380436,
+              "maximum": 0.7503557495431681
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 12.19295178160076,
+              "median": 10.552418385001744,
+              "p95": 16.11117865080879,
+              "maximum": 16.66515434247101
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.53125,
+        0.734375,
+        1.234375
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.296875,
+        2.75
+      ]
+    },
+    {
+      "submap": 17,
+      "source_ids": [
+        173,
+        185,
+        200,
+        204,
+        210,
+        214,
+        217,
+        221,
+        225,
+        230,
+        244,
+        248,
+        256,
+        263,
+        269,
+        273,
+        283
+      ],
+      "matched": 17,
+      "cost_before": 9.1628410315026e-26,
+      "cost_after": 9.1628410315026e-26,
+      "loop_inputs": 0,
+      "loop_candidates": [],
+      "export_center_delta_max": 3.3294039310609014e-16,
+      "export_rotation_delta_deg_max": 1.5682585931161477e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.062039355987793934,
+              "median": 0.05113818608927891,
+              "p95": 0.10759643199125278,
+              "maximum": 0.1309066707464643
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 9.840688974735242,
+              "median": 9.893599188308743,
+              "p95": 11.647499299558294,
+              "maximum": 11.798939708560884
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.054441674783477854,
+              "median": 0.04671762930365807,
+              "p95": 0.09077739282068195,
+              "maximum": 0.11681828555353031
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 7.6219935839040875,
+              "median": 7.122660497216986,
+              "p95": 10.591164553819967,
+              "maximum": 11.034742220452591
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.11802657977579324,
+              "median": 0.10897541665214787,
+              "p95": 0.16849823589177348,
+              "maximum": 0.21158338518295336
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 8.527124520452446,
+              "median": 8.162799434975598,
+              "p95": 11.112952956223358,
+              "maximum": 13.074639093356751
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.054441674783477854,
+              "median": 0.04671762930365807,
+              "p95": 0.09077739282068195,
+              "maximum": 0.11681828555353031
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 7.6219935839040875,
+              "median": 7.122660497216986,
+              "p95": 10.591164553819967,
+              "maximum": 11.034742220452591
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.11802657977579324,
+              "median": 0.10897541665214787,
+              "p95": 0.16849823589177348,
+              "maximum": 0.21158338518295336
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 8.527124520452446,
+              "median": 8.162799434975598,
+              "p95": 11.112952956223358,
+              "maximum": 13.074639093356751
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.5625,
+        0.7109375,
+        0.90234375
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        3.0,
+        4.25
+      ]
+    },
+    {
+      "submap": 34,
+      "source_ids": [
+        283,
+        297,
+        305,
+        310,
+        315,
+        326,
+        332,
+        336,
+        340,
+        344,
+        347,
+        350,
+        353,
+        355,
+        359,
+        364,
+        369
+      ],
+      "matched": 17,
+      "cost_before": 9.68261185561666,
+      "cost_after": 0.21323222301770764,
+      "loop_inputs": 2,
+      "loop_candidates": [
+        {
+          "similarity_score": 0.9093838334083557,
+          "query_submap_id": 34,
+          "query_submap_frame": 15,
+          "detected_submap_id": 0,
+          "detected_submap_frame": 16
+        }
+      ],
+      "export_center_delta_max": 4.50764482183758e-16,
+      "export_rotation_delta_deg_max": 2.4687743253023645e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.10338019112043942,
+              "median": 0.10045377427540177,
+              "p95": 0.1482270478632546,
+              "maximum": 0.1500431468530653
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 23.311421559023536,
+              "median": 22.811564791546687,
+              "p95": 25.15687684544463,
+              "maximum": 25.23121988920939
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.09480123693669458,
+              "median": 0.09216211977784454,
+              "p95": 0.13525937077857972,
+              "maximum": 0.15280311732104138
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 19.80618077681391,
+              "median": 19.98821413372191,
+              "p95": 21.81571003594362,
+              "maximum": 21.823715046753268
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.15803819404685013,
+              "median": 0.15315808199127237,
+              "p95": 0.20862290053476032,
+              "maximum": 0.2508308143250885
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 7.930982406015951,
+              "median": 6.922861528883598,
+              "p95": 12.039007981503984,
+              "maximum": 13.07463909335673
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.07652824704214177,
+              "median": 0.07515479301264098,
+              "p95": 0.11278273086328162,
+              "maximum": 0.11286458060111769
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 17.769872733108265,
+              "median": 17.34279756360722,
+              "p95": 23.036876086988652,
+              "maximum": 23.828242943155377
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.17719301861609102,
+              "median": 0.1703129787299799,
+              "p95": 0.26651533428312724,
+              "maximum": 0.281590663944702
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 9.882422913850688,
+              "median": 9.841933681676268,
+              "p95": 13.4992900744343,
+              "maximum": 14.183401450162975
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.71875,
+        0.91796875,
+        1.1484375
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.4375,
+        2.75
+      ]
+    },
+    {
+      "submap": 53,
+      "source_ids": [
+        369,
+        377,
+        382,
+        387,
+        391,
+        397,
+        401,
+        405,
+        412,
+        423,
+        427,
+        434,
+        437,
+        440,
+        443,
+        446,
+        449
+      ],
+      "matched": 17,
+      "cost_before": 8.155161351106395,
+      "cost_after": 0.6396835390559361,
+      "loop_inputs": 2,
+      "loop_candidates": [
+        {
+          "similarity_score": 0.694639265537262,
+          "query_submap_id": 53,
+          "query_submap_frame": 8,
+          "detected_submap_id": 17,
+          "detected_submap_frame": 16
+        }
+      ],
+      "export_center_delta_max": 3.267180239406185e-16,
+      "export_rotation_delta_deg_max": 1.9493064114495756e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.11984850756902259,
+              "median": 0.12020327900989158,
+              "p95": 0.15420997030262984,
+              "maximum": 0.15774805839695996
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 9.208410516206465,
+              "median": 8.688214928758113,
+              "p95": 10.947158917769709,
+              "maximum": 11.070553534229623
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.0911051881071091,
+              "median": 0.08986276013670412,
+              "p95": 0.11865758845193373,
+              "maximum": 0.12360732583694044
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 12.264129123908182,
+              "median": 12.372574663422085,
+              "p95": 14.863477562893598,
+              "maximum": 16.17787910542294
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.15623340268990044,
+              "median": 0.10245589472698513,
+              "p95": 0.2601056704415742,
+              "maximum": 0.26735052127361963
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 15.974867241554437,
+              "median": 15.371220722555083,
+              "p95": 19.280529129808126,
+              "maximum": 20.424969777523486
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.09038412107965522,
+              "median": 0.08831097779591164,
+              "p95": 0.11853631711256163,
+              "maximum": 0.12460618154299959
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 11.13889219026844,
+              "median": 11.009597062023778,
+              "p95": 12.910823226798971,
+              "maximum": 14.279075568475994
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.12740456373794423,
+              "median": 0.1083781520276062,
+              "p95": 0.20062325390993738,
+              "maximum": 0.20636081642220935
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 14.131615288253679,
+              "median": 13.535494383417761,
+              "p95": 17.056366441195458,
+              "maximum": 18.23390953569353
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.609375,
+        0.78515625,
+        0.96484375
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        2.25,
+        2.71875
+      ]
+    },
+    {
+      "submap": 72,
+      "source_ids": [
+        449,
+        461,
+        473,
+        479,
+        491,
+        496,
+        501,
+        505,
+        508,
+        511,
+        514,
+        517,
+        521,
+        529,
+        535,
+        549,
+        553
+      ],
+      "matched": 17,
+      "cost_before": 2.03276385076568,
+      "cost_after": 0.7032409917034783,
+      "loop_inputs": 2,
+      "loop_candidates": [
+        {
+          "similarity_score": 0.8211803436279297,
+          "query_submap_id": 72,
+          "query_submap_frame": 10,
+          "detected_submap_id": 17,
+          "detected_submap_frame": 16
+        }
+      ],
+      "export_center_delta_max": 5.112227434820833e-16,
+      "export_rotation_delta_deg_max": 2.2150000270119762e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.101687504547358,
+              "median": 0.09060980580734451,
+              "p95": 0.1610110567540374,
+              "maximum": 0.20056605746317996
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 9.094059600381582,
+              "median": 8.782345965179836,
+              "p95": 11.179130578856658,
+              "maximum": 12.444215172014433
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.08109167796598538,
+              "median": 0.06867095554765101,
+              "p95": 0.14243155765101884,
+              "maximum": 0.1436797508682388
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 13.752032082810027,
+              "median": 13.953085188114823,
+              "p95": 15.991846167956854,
+              "maximum": 17.480493627558154
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.20394160328913635,
+              "median": 0.14066424239409758,
+              "p95": 0.34224142082388526,
+              "maximum": 0.3431462740382987
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 14.883036933676658,
+              "median": 15.13018397146378,
+              "p95": 18.76972396429343,
+              "maximum": 18.802907008456824
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.08742473918354142,
+              "median": 0.0773516582744489,
+              "p95": 0.14834501667185715,
+              "maximum": 0.1657681026233765
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 14.45993481742239,
+              "median": 14.787141305061082,
+              "p95": 16.48705359329787,
+              "maximum": 18.0710700370829
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.272544434482819,
+              "median": 0.20560496297372044,
+              "p95": 0.4350784012614419,
+              "maximum": 0.43711453939402006
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 14.779615369592339,
+              "median": 15.172535030146767,
+              "p95": 18.225699035088127,
+              "maximum": 18.262560246819753
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.75,
+        1.03125,
+        1.3515625
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.1875,
+        1.65625
+      ]
+    },
+    {
+      "submap": 91,
+      "source_ids": [
+        553,
+        555,
+        558,
+        562,
+        570,
+        574,
+        578,
+        585,
+        589,
+        592,
+        604,
+        608,
+        611,
+        616,
+        623,
+        635,
+        647
+      ],
+      "matched": 17,
+      "cost_before": 10.663122496735532,
+      "cost_after": 1.172630760262033,
+      "loop_inputs": 2,
+      "loop_candidates": [
+        {
+          "similarity_score": 0.7181078195571899,
+          "query_submap_id": 91,
+          "query_submap_frame": 10,
+          "detected_submap_id": 17,
+          "detected_submap_frame": 16
+        }
+      ],
+      "export_center_delta_max": 4.746933783963145e-16,
+      "export_rotation_delta_deg_max": 2.2281624332363746e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.06574826463077123,
+              "median": 0.05188869557799649,
+              "p95": 0.1128698495000751,
+              "maximum": 0.11619841554625854
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 17.539466620998212,
+              "median": 16.64149806997507,
+              "p95": 23.097252204032543,
+              "maximum": 23.383380732052533
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.06238620251488358,
+              "median": 0.055718554514421155,
+              "p95": 0.10001015874834861,
+              "maximum": 0.10813231435557033
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 21.770397933428292,
+              "median": 20.356074565068987,
+              "p95": 28.72959183312901,
+              "maximum": 28.986653251175472
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.2706895148361938,
+              "median": 0.26534934628954315,
+              "p95": 0.3512853148176498,
+              "maximum": 0.36965254098174366
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 12.343948592404372,
+              "median": 10.79705633567614,
+              "p95": 19.399804893712098,
+              "maximum": 20.036298211977137
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.05357926019909883,
+              "median": 0.03985438007820571,
+              "p95": 0.07906095981229784,
+              "maximum": 0.0834533779807242
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 19.723435807469777,
+              "median": 17.98487400443361,
+              "p95": 25.309922139966126,
+              "maximum": 25.35769293725173
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.16815092974956658,
+              "median": 0.14831006837032037,
+              "p95": 0.25974512710781567,
+              "maximum": 0.29038611659074925
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 14.222698300759316,
+              "median": 12.97456022204294,
+              "p95": 21.491440481938913,
+              "maximum": 22.114091384464846
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.609375,
+        0.73828125,
+        0.96484375
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        2.3125,
+        3.09375
+      ]
+    },
+    {
+      "submap": 110,
+      "source_ids": [
+        647,
+        655,
+        672,
+        683,
+        695,
+        702,
+        721,
+        728,
+        736,
+        745,
+        749,
+        752,
+        755,
+        759,
+        766,
+        770,
+        772
+      ],
+      "matched": 17,
+      "cost_before": 7.23198049595819,
+      "cost_after": 1.4011507706991397,
+      "loop_inputs": 2,
+      "loop_candidates": [
+        {
+          "similarity_score": 0.6699724793434143,
+          "query_submap_id": 110,
+          "query_submap_frame": 8,
+          "detected_submap_id": 72,
+          "detected_submap_frame": 9
+        }
+      ],
+      "export_center_delta_max": 4.883423751465251e-16,
+      "export_rotation_delta_deg_max": 1.6979515609425243e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.07321338580340717,
+              "median": 0.05603325085651563,
+              "p95": 0.13014377990613582,
+              "maximum": 0.13866565637827083
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 14.212764118806218,
+              "median": 14.328836777730022,
+              "p95": 15.924852307657224,
+              "maximum": 16.44688510316159
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.06782886927172682,
+              "median": 0.05557566150597963,
+              "p95": 0.11506610255527186,
+              "maximum": 0.12258516341537802
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 14.152507169979238,
+              "median": 16.22011326757538,
+              "p95": 18.280619808535043,
+              "maximum": 18.844375634508957
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.2558383321748082,
+              "median": 0.2529405630835146,
+              "p95": 0.30967318777710084,
+              "maximum": 0.3299870480134936
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 14.670623306988183,
+              "median": 14.383942623565304,
+              "p95": 17.7622439846519,
+              "maximum": 17.811794577464436
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.06297060079336946,
+              "median": 0.05338281777969891,
+              "p95": 0.10584398371008295,
+              "maximum": 0.11102661411905744
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 16.30188083065304,
+              "median": 17.533357632644993,
+              "p95": 19.70754865482653,
+              "maximum": 20.28445804789407
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.2111975626034967,
+              "median": 0.19721441838183704,
+              "p95": 0.277846952123325,
+              "maximum": 0.2978867453744954
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 15.859445575567172,
+              "median": 14.938479554542624,
+              "p95": 18.909738092062955,
+              "maximum": 18.997559885808634
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.79296875,
+        1.0078125,
+        1.21875
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.328125,
+        2.15625
+      ]
+    },
+    {
+      "submap": 129,
+      "source_ids": [
+        772,
+        775,
+        777,
+        779,
+        786,
+        790,
+        798,
+        809,
+        813,
+        820,
+        838,
+        852,
+        862,
+        865,
+        869,
+        875,
+        878
+      ],
+      "matched": 17,
+      "cost_before": 13.24031421071191,
+      "cost_after": 1.8552744357286024,
+      "loop_inputs": 2,
+      "loop_candidates": [
+        {
+          "similarity_score": 0.898780345916748,
+          "query_submap_id": 129,
+          "query_submap_frame": 0,
+          "detected_submap_id": 0,
+          "detected_submap_frame": 13
+        }
+      ],
+      "export_center_delta_max": 4.871083751574258e-16,
+      "export_rotation_delta_deg_max": 2.3551225321989225e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.043270951224322764,
+              "median": 0.04006782349025205,
+              "p95": 0.06250469427665516,
+              "maximum": 0.06257181672521396
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 4.284177525718982,
+              "median": 4.172844433392752,
+              "p95": 6.374239060066725,
+              "maximum": 6.395051999390265
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.05368231620209011,
+              "median": 0.05364792632557782,
+              "p95": 0.08292821971610762,
+              "maximum": 0.08324579225498471
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 4.307846500612257,
+              "median": 3.826835434152997,
+              "p95": 5.9479036511831564,
+              "maximum": 7.194303299026179
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.4071925672814312,
+              "median": 0.290071296891205,
+              "p95": 0.5975178289107429,
+              "maximum": 0.6198727530513707
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 20.101550939196866,
+              "median": 19.65543750466864,
+              "p95": 22.345228226474763,
+              "maximum": 23.092179115663484
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.057968078274220416,
+              "median": 0.06000569042673145,
+              "p95": 0.08771682798282497,
+              "maximum": 0.08804492762006928
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 3.889841960920307,
+              "median": 3.797736646265973,
+              "p95": 5.7759343132367515,
+              "maximum": 6.738274354626969
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.22504356310588,
+              "median": 0.2071617824741591,
+              "p95": 0.30772805960059435,
+              "maximum": 0.32783750058725775
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 15.019157509978251,
+              "median": 15.008496430682413,
+              "p95": 16.876912062930963,
+              "maximum": 17.54691676031623
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.59375,
+        0.76953125,
+        1.296875
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.0546875,
+        2.8125
+      ]
+    },
+    {
+      "submap": 148,
+      "source_ids": [
+        878,
+        887,
+        893,
+        896,
+        899,
+        909,
+        913,
+        922,
+        923,
+        925,
+        929,
+        952,
+        959,
+        960,
+        980,
+        989,
+        994
+      ],
+      "matched": 17,
+      "cost_before": 1.8552744357286024,
+      "cost_after": 1.855274409514017,
+      "loop_inputs": 0,
+      "loop_candidates": [],
+      "export_center_delta_max": 4.965068306494546e-16,
+      "export_rotation_delta_deg_max": 3.4677528036489816e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.07077065023652296,
+              "median": 0.05908770207541494,
+              "p95": 0.10974487646422054,
+              "maximum": 0.15638743204801583
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 12.43108058783696,
+              "median": 12.887882801806205,
+              "p95": 13.57022187704393,
+              "maximum": 13.640237143137679
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.08277913225619213,
+              "median": 0.06073127083104947,
+              "p95": 0.1379744462455815,
+              "maximum": 0.20807267238104118
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 13.139941681547706,
+              "median": 11.305654442403787,
+              "p95": 17.151211103787634,
+              "maximum": 17.51794096334527
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.2271063626101764,
+              "median": 0.24276022504013134,
+              "p95": 0.3074263304913294,
+              "maximum": 0.3397954859851832
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 13.410807343550706,
+              "median": 12.266399250363685,
+              "p95": 16.313945408548733,
+              "maximum": 16.709410888584692
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.08277918381175416,
+              "median": 0.06073130537837272,
+              "p95": 0.13797456516955137,
+              "maximum": 0.20807280700673916
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 13.139956910624667,
+              "median": 11.305671319249905,
+              "p95": 17.151229955328713,
+              "maximum": 17.51795746883877
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.2271072964846243,
+              "median": 0.24276100430692696,
+              "p95": 0.30742698322111417,
+              "maximum": 0.33979679044959943
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 13.410818571862881,
+              "median": 12.266401119694711,
+              "p95": 16.31396107878202,
+              "maximum": 16.70942410412313
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.7421875,
+        0.93359375,
+        1.296875
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.0,
+        1.578125
+      ]
+    },
+    {
+      "submap": 165,
+      "source_ids": [
+        994,
+        1000,
+        1008,
+        1009,
+        1015,
+        1018,
+        1034,
+        1037,
+        1045,
+        1046,
+        1054,
+        1060,
+        1067,
+        1071,
+        1074,
+        1083,
+        1085
+      ],
+      "matched": 17,
+      "cost_before": 1.855274409514017,
+      "cost_after": 1.855274409514017,
+      "loop_inputs": 0,
+      "loop_candidates": [],
+      "export_center_delta_max": 1.0114613123884174e-15,
+      "export_rotation_delta_deg_max": 4.290802851313339e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.062016958242252535,
+              "median": 0.0678246049152485,
+              "p95": 0.09112362008919773,
+              "maximum": 0.09301213243571382
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 14.069342799468552,
+              "median": 14.09120994037339,
+              "p95": 15.18154479243897,
+              "maximum": 15.870446849087642
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.07299354751003842,
+              "median": 0.07874313808583008,
+              "p95": 0.10626489776871975,
+              "maximum": 0.10921487152727306
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 13.293123050080425,
+              "median": 13.361696740027426,
+              "p95": 15.382776630238721,
+              "maximum": 16.063861639884166
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.26652103934902893,
+              "median": 0.261296756685068,
+              "p95": 0.3357760249229659,
+              "maximum": 0.33979679044959715
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 11.912003478021175,
+              "median": 12.051633138481117,
+              "p95": 12.804711938195814,
+              "maximum": 12.843164795049178
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.07299354751003842,
+              "median": 0.07874313808583008,
+              "p95": 0.10626489776871975,
+              "maximum": 0.10921487152727306
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 13.293123050080425,
+              "median": 13.361696740027426,
+              "p95": 15.382776630238721,
+              "maximum": 16.063861639884166
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.26652103934902893,
+              "median": 0.261296756685068,
+              "p95": 0.3357760249229659,
+              "maximum": 0.33979679044959715
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 11.912003478021175,
+              "median": 12.051633138481117,
+              "p95": 12.804711938195814,
+              "maximum": 12.843164795049178
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.5859375,
+        0.72265625,
+        0.94921875
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.0078125,
+        2.03125
+      ]
+    },
+    {
+      "submap": 182,
+      "source_ids": [
+        1085,
+        1089,
+        1093,
+        1096,
+        1103,
+        1104,
+        1106,
+        1107,
+        1114,
+        1121,
+        1126,
+        1135,
+        1139,
+        1147,
+        1152,
+        1156,
+        1162
+      ],
+      "matched": 17,
+      "cost_before": 1.855274409514017,
+      "cost_after": 1.855274409514017,
+      "loop_inputs": 0,
+      "loop_candidates": [],
+      "export_center_delta_max": 1.231296898486158e-15,
+      "export_rotation_delta_deg_max": 3.753189290973471e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.1848700802343318,
+              "median": 0.1541040045047913,
+              "p95": 0.26764062717964804,
+              "maximum": 0.27254726841099425
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 34.39986906691401,
+              "median": 27.60934191547028,
+              "p95": 47.420849806303025,
+              "maximum": 49.751603728858946
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.1845742069559484,
+              "median": 0.15184163584588406,
+              "p95": 0.2681381689063975,
+              "maximum": 0.2701264261296755
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 34.151834576069106,
+              "median": 26.511044588699896,
+              "p95": 48.408826330521414,
+              "maximum": 50.6755365539391
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.46238732975338165,
+              "median": 0.46236447126797375,
+              "p95": 0.5708524809174155,
+              "maximum": 0.5714866728690055
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 38.49638007231962,
+              "median": 16.251870364822516,
+              "p95": 58.06176040688126,
+              "maximum": 60.972396833185364
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.1845742069559484,
+              "median": 0.15184163584588406,
+              "p95": 0.2681381689063975,
+              "maximum": 0.2701264261296755
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 34.151834576069106,
+              "median": 26.511044588699896,
+              "p95": 48.408826330521414,
+              "maximum": 50.6755365539391
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.46238732975338165,
+              "median": 0.46236447126797375,
+              "p95": 0.5708524809174155,
+              "maximum": 0.5714866728690055
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 38.49638007231962,
+              "median": 16.251870364822516,
+              "p95": 58.06176040688126,
+              "maximum": 60.972396833185364
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.609375,
+        0.6953125,
+        0.796875
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "submap": 199,
+      "source_ids": [
+        1162,
+        1170,
+        1184,
+        1198,
+        1206,
+        1214,
+        1217,
+        1226,
+        1235,
+        1243,
+        1245,
+        1249,
+        1264,
+        1268,
+        1276,
+        1280,
+        1282
+      ],
+      "matched": 17,
+      "cost_before": 340.19957039382496,
+      "cost_after": 6.896384889109334,
+      "loop_inputs": 2,
+      "loop_candidates": [
+        {
+          "similarity_score": 0.7795397043228149,
+          "query_submap_id": 199,
+          "query_submap_frame": 7,
+          "detected_submap_id": 129,
+          "detected_submap_frame": 11
+        }
+      ],
+      "export_center_delta_max": 5.661048867003676e-16,
+      "export_rotation_delta_deg_max": 4.111912623151999e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.10610569963743961,
+              "median": 0.10214858164672848,
+              "p95": 0.16658488467141422,
+              "maximum": 0.16807503077639327
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 63.853621201123545,
+              "median": 63.96666035227932,
+              "p95": 65.46762831978599,
+              "maximum": 65.75325178518239
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.10678937653988604,
+              "median": 0.10258637322389053,
+              "p95": 0.16696515775825158,
+              "maximum": 0.1691605653448164
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 67.90174094786882,
+              "median": 68.5851178547835,
+              "p95": 70.33266511191306,
+              "maximum": 70.62785207816538
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.8942702230371109,
+              "median": 0.9148498612451444,
+              "p95": 1.075702978555018,
+              "maximum": 1.0962535628084722
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 57.68851731509251,
+              "median": 57.622907827020995,
+              "p95": 64.88385746772892,
+              "maximum": 65.38180845328048
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.10662522675360409,
+              "median": 0.1130250188274371,
+              "p95": 0.153091299057734,
+              "maximum": 0.17144820424312476
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 73.51112957391352,
+              "median": 74.59711550499152,
+              "p95": 76.76874418151613,
+              "maximum": 77.36020692636951
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.4348820075456882,
+              "median": 0.3926996806860024,
+              "p95": 0.5575221255448601,
+              "maximum": 0.5704345499059514
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 10.041850957397818,
+              "median": 9.722428397486949,
+              "p95": 13.74118506759848,
+              "maximum": 14.014507151504043
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.48046875,
+        0.59375,
+        0.75
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.0,
+        1.4375
+      ]
+    },
+    {
+      "submap": 218,
+      "source_ids": [
+        1282,
+        1297,
+        1307,
+        1313,
+        1321,
+        1327,
+        1334,
+        1341,
+        1349,
+        1368,
+        1373,
+        1377,
+        1387,
+        1394,
+        1405,
+        1411,
+        1414
+      ],
+      "matched": 17,
+      "cost_before": 1111.8124172953223,
+      "cost_after": 1111.8124172953223,
+      "loop_inputs": 2,
+      "loop_candidates": [
+        {
+          "similarity_score": 0.9222248792648315,
+          "query_submap_id": 218,
+          "query_submap_frame": 12,
+          "detected_submap_id": 182,
+          "detected_submap_frame": 16
+        }
+      ],
+      "export_center_delta_max": 7.364386412590295e-16,
+      "export_rotation_delta_deg_max": 5.034552840114874e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.3860421817445451,
+              "median": 0.32959924935531537,
+              "p95": 0.6426522150657034,
+              "maximum": 0.81774214906527
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 177.00489468158656,
+              "median": 177.22399045604627,
+              "p95": 179.370371896045,
+              "maximum": 179.85438106240713
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.3864778359391275,
+              "median": 0.33100539690364267,
+              "p95": 0.6445777193226471,
+              "maximum": 0.8216626049568391
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 175.10886858185717,
+              "median": 174.8558023492913,
+              "p95": 177.9907622258449,
+              "maximum": 178.75803860379904
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.7463278544790851,
+              "median": 0.4657392732715279,
+              "p95": 1.2705769137123584,
+              "maximum": 1.5366679249233555
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 98.51826356595309,
+              "median": 16.06339922135717,
+              "p95": 172.31275302325557,
+              "maximum": 173.2695690721566
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.3864778359391275,
+              "median": 0.33100539690364267,
+              "p95": 0.6445777193226471,
+              "maximum": 0.8216626049568391
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 175.10886858185717,
+              "median": 174.8558023492913,
+              "p95": 177.9907622258449,
+              "maximum": 178.75803860379904
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.7463278544790851,
+              "median": 0.4657392732715279,
+              "p95": 1.2705769137123584,
+              "maximum": 1.5366679249233555
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 98.51826356595309,
+              "median": 16.06339922135717,
+              "p95": 172.31275302325557,
+              "maximum": 173.2695690721566
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.5234375,
+        0.61328125,
+        0.8046875
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.0,
+        1.0859375
+      ]
+    },
+    {
+      "submap": 237,
+      "source_ids": [
+        1414,
+        1427,
+        1432,
+        1458,
+        1462,
+        1465,
+        1471,
+        1486,
+        1489,
+        1492,
+        1500,
+        1501,
+        1502,
+        1503,
+        1504,
+        1511,
+        1512
+      ],
+      "matched": 17,
+      "cost_before": 2015.8644488982625,
+      "cost_after": 2015.8644488982625,
+      "loop_inputs": 2,
+      "loop_candidates": [
+        {
+          "similarity_score": 0.8535961508750916,
+          "query_submap_id": 237,
+          "query_submap_frame": 9,
+          "detected_submap_id": 165,
+          "detected_submap_frame": 9
+        }
+      ],
+      "export_center_delta_max": 5.087681048627601e-16,
+      "export_rotation_delta_deg_max": 5.4656747174072726e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.05229626093319048,
+              "median": 0.027601167988490046,
+              "p95": 0.09146225710274741,
+              "maximum": 0.1611349417790923
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 40.31062043434817,
+              "median": 40.369001263761966,
+              "p95": 40.71850004902963,
+              "maximum": 40.93790559456756
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.05307321057986706,
+              "median": 0.029621957762067552,
+              "p95": 0.08801944071444807,
+              "maximum": 0.16533077761381218
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 41.700176898874155,
+              "median": 40.78217203755896,
+              "p95": 46.82043062454663,
+              "maximum": 47.184050309538435
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.9659092985752086,
+              "median": 0.980858557622967,
+              "p95": 1.0239174453556101,
+              "maximum": 1.0724962763764592
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 174.38922766503285,
+              "median": 175.25537427197366,
+              "p95": 177.28653906457407,
+              "maximum": 177.77452886264388
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.05307321057986706,
+              "median": 0.029621957762067552,
+              "p95": 0.08801944071444807,
+              "maximum": 0.16533077761381218
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 41.700176898874155,
+              "median": 40.78217203755896,
+              "p95": 46.82043062454663,
+              "maximum": 47.184050309538435
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 17,
+              "rmse": 0.9659092985752086,
+              "median": 0.980858557622967,
+              "p95": 1.0239174453556101,
+              "maximum": 1.0724962763764592
+            },
+            "orientation_deg": {
+              "count": 17,
+              "rmse": 174.38922766503285,
+              "median": 175.25537427197366,
+              "p95": 177.28653906457407,
+              "maximum": 177.77452886264388
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.68359375,
+        0.890625,
+        1.0859375
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.015625,
+        1.78125
+      ]
+    },
+    {
+      "submap": 256,
+      "source_ids": [
+        1512,
+        1515,
+        1524,
+        1528,
+        1532
+      ],
+      "matched": 5,
+      "cost_before": 3336.935079292143,
+      "cost_after": 3336.935079292143,
+      "loop_inputs": 2,
+      "loop_candidates": [
+        {
+          "similarity_score": 0.921733558177948,
+          "query_submap_id": 256,
+          "query_submap_frame": 3,
+          "detected_submap_id": 182,
+          "detected_submap_frame": 1
+        }
+      ],
+      "export_center_delta_max": 1.6653345369377348e-16,
+      "export_rotation_delta_deg_max": 2.4119644357566336e-14,
+      "metrics": {
+        "local": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 5,
+              "rmse": 0.008489969390598862,
+              "median": 0.00901439807066202,
+              "p95": 0.010913292166787828,
+              "maximum": 0.011168371425444355
+            },
+            "orientation_deg": {
+              "count": 5,
+              "rmse": 22.184841941890312,
+              "median": 22.312536923808658,
+              "p95": 22.615938832056464,
+              "maximum": 22.665122106685416
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": null
+        },
+        "registered": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 5,
+              "rmse": 0.009039021047301046,
+              "median": 0.006561291634868046,
+              "p95": 0.013945853153189969,
+              "maximum": 0.0151904305257408
+            },
+            "orientation_deg": {
+              "count": 5,
+              "rmse": 33.81312906556392,
+              "median": 33.86626794852828,
+              "p95": 34.47536310196102,
+              "maximum": 34.49150652772974
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 5,
+              "rmse": 0.9719551068696355,
+              "median": 0.9797045498820057,
+              "p95": 1.0017384278320496,
+              "maximum": 1.0021041872663479
+            },
+            "orientation_deg": {
+              "count": 5,
+              "rmse": 178.8348779446191,
+              "median": 178.95538764625329,
+              "p95": 179.37547982369819,
+              "maximum": 179.3934571513491
+            }
+          }
+        },
+        "optimized": {
+          "per_stage_fit": {
+            "translation_m": {
+              "count": 5,
+              "rmse": 0.009039021047301046,
+              "median": 0.006561291634868046,
+              "p95": 0.013945853153189969,
+              "maximum": 0.0151904305257408
+            },
+            "orientation_deg": {
+              "count": 5,
+              "rmse": 33.81312906556392,
+              "median": 33.86626794852828,
+              "p95": 34.47536310196102,
+              "maximum": 34.49150652772974
+            }
+          },
+          "fit_issue": null,
+          "fixed_final_fit": {
+            "translation_m": {
+              "count": 5,
+              "rmse": 0.9719551068696355,
+              "median": 0.9797045498820057,
+              "p95": 1.0017384278320496,
+              "maximum": 1.0021041872663479
+            },
+            "orientation_deg": {
+              "count": 5,
+              "rmse": 178.8348779446191,
+              "median": 178.95538764625329,
+              "p95": 179.37547982369819,
+              "maximum": 179.3934571513491
+            }
+          }
+        }
+      },
+      "sampled_depth_quantiles": [
+        0.65234375,
+        0.82421875,
+        1.0390625
+      ],
+      "sampled_confidence_quantiles": [
+        1.0,
+        1.0078125,
+        1.9140625
+      ]
+    }
+  ],
+  "caution": "Local fits use separate submap gauges. Fixed-fit staged APE uses the final run's Sim(3); it is retrospective. No causal inference from changes in fitted error alone."
+}

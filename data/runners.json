@@ -1,0 +1,26 @@
+{
+  "ORB-SLAM3": {
+    "commit": "4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4",
+    "requires_cuda": false,
+    "timeout_s": 600
+  },
+  "MASt3R-SLAM": {
+    "commit": "e6f4e3d474fad0e11f561482012be864ba8c3f17",
+    "requires_cuda": true,
+    "image_size": 384,
+    "keyframe_capacity": 512,
+    "timeout_s": 1200
+  },
+  "VGGT-SLAM": {
+    "version": "2.0",
+    "commit": "35327ac28b7d193df9ccc39ba6346052bb6f1207",
+    "requires_cuda": true,
+    "submap_size": 16,
+    "overlap": 1,
+    "max_loops": 1,
+    "min_disparity_px": 50,
+    "confidence_percentile": 25,
+    "loop_threshold": 0.95,
+    "timeout_s": 1200
+  }
+}
